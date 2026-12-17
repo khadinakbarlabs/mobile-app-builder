@@ -1,13 +1,23 @@
-# Privacy policy
+# Mobile App Builder privacy policy
 
-Effective date: October 4, 2026
+Updated December 7, 2026
 
-Mobile App Builder is a native instruction and reference package. It has no plugin-owned backend, account system, database, telemetry SDK, automatic account access or declared network connection. Its readable helpers only print a plan or read a prepared local catalog when explicitly requested. Installing the plugin does not start research or read credentials.
+Khadin Akbar Ventures LLC publishes Mobile App Builder, a package of app development instructions, templates, and on-request local tools. The publisher does not operate a separate account system, database, or telemetry service for the plugin.
 
-The host and any tools the user explicitly connects process prompts and authorized project files under their own terms and access controls. Workflows can guide development in a consuming app, package installation, provider APIs, builds, analytics or store operations within the user's scope. Credentials and user data for that consuming app are separate from plugin installation; do not paste them into chat, source, public logs, screenshots or issue reports.
+## Data used and why
 
-Research may use public sources and user-provided exports without a connected account. The optional Mobile App Builder Research integration is separately installed and has its own declared research-service endpoint, sensitive user configuration and privacy disclosure. Core does not read existing environment tokens, CLI stores or credential files to authenticate it.
+- The host processes prompts, app details, files, screenshots, and reports you share to answer your request. Local tools can read selected app manifests or report files and write outputs to the folder you choose.
+- For external research, you can connect the official Apify server through ChatGPT, use a signed-in Apify CLI session, or upload an existing Actor export. Approved runs send the selected queries, public URLs, app IDs, market, and sample settings to Apify. Results can include listings, reviews, public ads, search results, and public creator profiles. Those sources may contain public names, handles, and review text.
+- Other services you explicitly use for your app, such as build, analytics, or store tools, receive the files or settings needed for the authorized action. Keep credentials and private data within the provider's sign-in or account settings.
 
-User-directed research can collect app listings, reviews, ad examples, search results and professional creator profiles, including personal data in public sources. Keep raw data in the consuming user's controlled and ignored research folder, collect only what is necessary and permitted, minimize retention, and redact shared summaries. Provider/source terms and the AI host's own policies apply. No plugin-owned retention schedule or cloud research storage is supplied.
+## Recipients and retention
 
-Installing a plugin or configuring an account does not authorize paid research, private data collection or outreach. The owner's selected source, scope, account and budget remain explicit. Report privacy or security concerns through the source repository's support and security process without disclosing credentials or personal data.
+ChatGPT or your coding host handles the conversation, attachments, and tool output under its own retention rules. Apify manages sign-in and retains run records and datasets in your Apify account according to its storage rules and account settings. Apify also offers a setting for sharing run data with Actor developers. [ChatGPT chat retention](https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt) · [Apify retention](https://docs.apify.com/actors/running/runs-and-builds#data-retention) · [Apify privacy settings](https://docs.apify.com/account/settings)
+
+The plugin has no publisher-run storage for conversations, project files, or research copies. Files saved locally or in your workspace stay under your control until you remove them or your workspace retention rules apply.
+
+## Your controls
+
+You can sign out of the Apify CLI with `apify logout`, delete chats through the host, and manage run sharing and stored results in Apify Console. Manage each copy where it was saved. You choose what to share and review the information sent to Apify and the estimated run cost before authorizing a run. [Apify Console](https://console.apify.com/)
+
+Send privacy questions through [support](SUPPORT.md). Use the [private security reporting process](SECURITY.md) for sensitive reports.

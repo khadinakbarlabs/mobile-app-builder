@@ -1,0 +1,6287 @@
+{
+ "category": "social-media",
+ "title": "Social media",
+ "snapshot": "2026-12-17",
+ "count": 133,
+ "actors": [
+  {
+   "actor": "khadinakbar/instagram-highlights-scraper",
+   "title": "Instagram Highlights Scraper - Stories & Media",
+   "what": "Scrape Instagram highlights by username or link with this no-login scraper: every saved story with image and video URLs, time posted, caption and links.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "usernames",
+    "highlightIds",
+    "includeActiveStories",
+    "includeStatusRows",
+    "includeHighlights",
+    "includeStories",
+    "maxHighlightsPerUser",
+    "maxStoriesPerHighlight"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "instagram"
+    ],
+    "highlightIds": [
+     "18142207969557132"
+    ],
+    "includeActiveStories": false,
+    "includeStatusRows": false,
+    "includeHighlights": true,
+    "includeStories": true,
+    "maxHighlightsPerUser": 20,
+    "maxStoriesPerHighlight": 100
+   },
+   "keyOutput": [
+    "recordType",
+    "highlightId",
+    "highlightTitle",
+    "highlightUrl",
+    "position",
+    "mediaId",
+    "storyId",
+    "shortcode",
+    "storyUrl",
+    "mediaType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "story-item",
+    "usd": 0.003
+   },
+   "users30d": 793,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-highlights-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-trending-hashtags-scraper",
+   "title": "TikTok Trending Hashtags Scraper",
+   "what": "Get TikTok Creative Center trending hashtags for 60+ countries.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "timePeriod",
+    "timePeriods",
+    "country",
+    "countries",
+    "industry",
+    "industries",
+    "maxResults",
+    "allIndustryLists"
+   ],
+   "exampleInput": {
+    "timePeriod": "7",
+    "timePeriods": [],
+    "country": "US",
+    "countries": [],
+    "industry": "All Industries",
+    "industries": [],
+    "maxResults": 100,
+    "allIndustryLists": true
+   },
+   "keyOutput": [
+    "record_type",
+    "rank",
+    "rank_diff",
+    "rank_diff_type",
+    "hashtag_name",
+    "hashtag_id",
+    "post_count",
+    "video_views",
+    "is_new_to_top100",
+    "is_promoted"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "hashtag-extracted",
+    "usd": 0.002
+   },
+   "users30d": 193,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-trending-hashtags-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-twitter-search-scraper",
+   "title": "X Twitter Search Scraper - Tweets, People & Media",
+   "what": "Search X (Twitter) by keyword, hashtag, user or advanced search.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "queries",
+    "searchType",
+    "sinceDate",
+    "untilDate",
+    "language",
+    "minLikes"
+   ],
+   "exampleInput": {
+    "queries": [
+     "ai agents"
+    ],
+    "searchType": "Latest",
+    "sinceDate": "2026-01-01",
+    "untilDate": "2026-02-01",
+    "language": "en",
+    "minLikes": 100,
+    "minRetweets": 10,
+    "minReplies": 5
+   },
+   "keyOutput": [
+    "recordType",
+    "searchQuery",
+    "searchType",
+    "position",
+    "tweetId",
+    "tweetUrl",
+    "text",
+    "createdAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "x-search-result",
+    "usd": 0.002
+   },
+   "users30d": 92,
+   "role": true,
+   "playbooks": [
+    "buying-intent-posts",
+    "social-listening"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-twitter-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-user-search-scraper",
+   "title": "Instagram User Search Scraper",
+   "what": "Find public Instagram accounts by keyword and keep only the ones you want: filter by follower range, business or creator accounts, and verified status.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "searchQueries",
+    "maxResultsPerQuery",
+    "maxResults",
+    "minimumFollowers",
+    "maximumFollowers",
+    "verifiedOnly",
+    "accountType",
+    "includePrivateProfiles"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "fitness coach"
+    ],
+    "maxResultsPerQuery": 20,
+    "maxResults": 100,
+    "minimumFollowers": 0,
+    "maximumFollowers": 0,
+    "verifiedOnly": false,
+    "accountType": "any",
+    "includePrivateProfiles": false
+   },
+   "keyOutput": [
+    "userId",
+    "username",
+    "fullName",
+    "profileUrl",
+    "biography",
+    "bioLinks",
+    "externalUrl",
+    "profilePicUrl",
+    "followerCount",
+    "followingCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "user-found",
+    "usd": 0.004
+   },
+   "users30d": 74,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-user-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-profile-scraper",
+   "title": "Pinterest Profile Scraper: Followers, Boards, Pins",
+   "what": "Scrape public Pinterest profiles by username or URL: followers, pins, boards, bio, website, verification and recent pins.",
+   "subcategory": "pinterest profile",
+   "keyInput": [
+    "usernames",
+    "username",
+    "maxItems",
+    "includeBoards",
+    "includePins"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "marthastewart"
+    ],
+    "username": "marthastewart",
+    "maxItems": 100,
+    "includeBoards": true,
+    "includePins": true
+   },
+   "keyOutput": [
+    "username",
+    "fullName",
+    "userId",
+    "profileUrl",
+    "about",
+    "seoDescription",
+    "followerCount",
+    "followingCount",
+    "pinCount",
+    "boardCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.0025
+   },
+   "users30d": 39,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/telegram-channel-scraper",
+   "title": "Telegram Channels Scraper: Messages, Contacts & Leads",
+   "what": "Scrape public Telegram channel messages with every email and link in each post pulled out for you, plus views, reactions and media.",
+   "subcategory": "telegram channel",
+   "keyInput": [
+    "channels",
+    "postUrls",
+    "searchQuery",
+    "maxMessagesPerChannel",
+    "includeChannelInfo",
+    "channelDetailsOnly",
+    "includeMedia",
+    "includeReactions"
+   ],
+   "exampleInput": {
+    "channels": [
+     "durov",
+     "telegram"
+    ],
+    "maxMessagesPerChannel": 100,
+    "includeChannelInfo": true,
+    "channelDetailsOnly": false,
+    "includeMedia": true,
+    "includeReactions": true
+   },
+   "keyOutput": [
+    "record_type",
+    "channel_username",
+    "channel_title",
+    "channel_url",
+    "channel_description",
+    "is_verified",
+    "avatar_url",
+    "subscriber_count",
+    "photo_count",
+    "video_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "message",
+    "usd": 0.0004
+   },
+   "users30d": 39,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/telegram-channel-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-posts-scraper",
+   "title": "LinkedIn Posts Scraper",
+   "what": "Scrape public LinkedIn posts from keyword searches, company feeds or exact post URLs.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "searchQueries",
+    "companyUrls",
+    "postUrls",
+    "profileUrls",
+    "authorCompanyUrls",
+    "mentioningPersonUrls",
+    "mentioningCompanyUrls",
+    "authorJobTitle"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "ai agents"
+    ],
+    "companyUrls": [],
+    "postUrls": []
+   },
+   "keyOutput": [
+    "sourceType",
+    "sourceInput",
+    "postUrl",
+    "postId",
+    "publishedAt",
+    "text",
+    "authorName",
+    "authorUrl",
+    "authorImage",
+    "authorFollowers"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.004
+   },
+   "users30d": 35,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/douyin-search-scraper",
+   "title": "Douyin Search Scraper - 抖音 Videos by Keyword",
+   "what": "Scrape Douyin (China TikTok / 抖音) video search results by keyword.",
+   "subcategory": "keywords",
+   "keyInput": [
+    "searchQueries",
+    "maxResults",
+    "sortBy",
+    "publishTime",
+    "duration"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "美食"
+    ],
+    "maxResults": 50,
+    "sortBy": "relevance",
+    "publishTime": "unlimited",
+    "duration": "any"
+   },
+   "keyOutput": [
+    "awemeId",
+    "title",
+    "videoPageUrl",
+    "videoUrl",
+    "coverUrl",
+    "duration",
+    "playCount",
+    "likeCount",
+    "commentCount",
+    "shareCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-found",
+    "usd": 0.006
+   },
+   "users30d": 31,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/douyin-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-profile-scraper",
+   "title": "TikTok Profile Scraper — Followers, Bio & Influencer Score",
+   "what": "Get TikTok profile data by username: followers, hearts, videos, bio link, verification and a 0–80 Influencer Score to rank creators.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "profiles",
+    "usernames",
+    "startUrls",
+    "maxResults",
+    "searchKeywords",
+    "maxProfilesPerKeyword"
+   ],
+   "exampleInput": {
+    "profiles": [
+     "example.creator",
+     "sample.studio"
+    ],
+    "maxResults": 10,
+    "maxProfilesPerKeyword": 20,
+    "maxProfilesPerHashtag": 20
+   },
+   "keyOutput": [
+    "username",
+    "display_name",
+    "bio",
+    "bio_link",
+    "follower_count",
+    "following_count",
+    "heart_count",
+    "video_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-profile",
+    "usd": 0.003
+   },
+   "users30d": 30,
+   "role": true,
+   "playbooks": [
+    "tiktok-creator-discovery",
+    "social-presence-competitor-audit"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-hashtag-scraper",
+   "title": "Instagram Hashtag Posts Scraper",
+   "what": "Scrape public Instagram posts and Reels by hashtag, with co-hashtags already parsed into a list plus likes, comments, views, author and post URL.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "hashtags",
+    "keywords",
+    "hashtagsPerKeyword",
+    "startUrls",
+    "feed",
+    "maxPostsPerHashtag"
+   ],
+   "exampleInput": {
+    "hashtags": [
+     "fitness"
+    ],
+    "datePosted": "last-week",
+    "mediaType": "all",
+    "maxPostsPerHashtag": 50,
+    "maxProviderPages": 60,
+    "minimumLikes": 0
+   },
+   "keyOutput": [
+    "hashtag",
+    "post_id",
+    "shortcode",
+    "post_url",
+    "caption",
+    "caption_hashtags",
+    "mentions",
+    "tagged_users"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "apify-default-dataset-item",
+    "usd": 0.003
+   },
+   "users30d": 29,
+   "role": true,
+   "playbooks": [
+    "tiktok-vs-category-content",
+    "hashtag-brand-tag-lookalike-creators"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-hashtag-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-posts-scraper",
+   "title": "LinkedIn Company Posts Scraper",
+   "what": "Scrape public LinkedIn company posts by company URL or slug, with a posted-since date filter applied before billing.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "companyUrls"
+   ],
+   "keyInput": [
+    "companyUrls",
+    "maxPosts",
+    "startPage",
+    "maxPagesPerCompany",
+    "includeCompanyProfile",
+    "enrichPosts",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "companyUrls": [
+     "https://www.linkedin.com/company/shopify"
+    ],
+    "maxPosts": 100,
+    "startPage": 1,
+    "maxPagesPerCompany": 1,
+    "includeCompanyProfile": true,
+    "enrichPosts": false,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "companyUrl",
+    "companyId",
+    "companyName",
+    "companyHandle",
+    "companyLinkedInUrl",
+    "companyDescription",
+    "companyFollowers",
+    "companyEmployeeCount",
+    "companyWebsite",
+    "companyIndustry"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.004
+   },
+   "users30d": 28,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/telegram-keyword-search-scraper",
+   "title": "Telegram Keyword Search: Channels, Groups & Posts",
+   "what": "Search public Telegram channels, groups and messages by keyword for community discovery and brand monitoring.",
+   "subcategory": "keywords",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "maxResultsPerQuery",
+    "includeTypes",
+    "language"
+   ],
+   "exampleInput": {
+    "queries": [
+     "bitcoin"
+    ],
+    "maxResultsPerQuery": 5,
+    "includeTypes": [
+     "channel",
+     "group",
+     "message"
+    ]
+   },
+   "keyOutput": [
+    "query",
+    "type",
+    "title",
+    "username",
+    "url",
+    "snippet",
+    "memberCount",
+    "messageDate",
+    "messageId",
+    "score"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-found",
+    "usd": 0.0022
+   },
+   "users30d": 28,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/telegram-keyword-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-profile-search-scraper",
+   "title": "LinkedIn Profile Search Scraper",
+   "what": "Search public LinkedIn profiles by keyword, job title, location, company and school, one row per person with name, headline, company and profile URL.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "keywords",
+    "queries",
+    "jobTitle",
+    "pastJobTitle",
+    "seniority",
+    "location",
+    "currentCompany",
+    "pastCompany"
+   ],
+   "exampleInput": {
+    "keywords": "head of growth",
+    "queries": [
+     "ml engineer",
+     "data scientist"
+    ],
+    "jobTitle": "product manager",
+    "pastJobTitle": "founder",
+    "location": "San Francisco Bay Area",
+    "currentCompany": "Stripe",
+    "pastCompany": "Google"
+   },
+   "keyOutput": [
+    "query",
+    "fullName",
+    "firstName",
+    "lastName",
+    "headline",
+    "location",
+    "profileUrl",
+    "publicIdentifier",
+    "snippet",
+    "currentCompany"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-found",
+    "usd": 0.0065
+   },
+   "users30d": 25,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-profile-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-keyword-search-scraper",
+   "title": "Instagram Keyword Search Scraper: Profiles by City",
+   "what": "Find public Instagram profiles by niche, brand, profession or local-business keyword.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "keywords",
+    "locations",
+    "maxResultsPerKeyword",
+    "minimumFollowers",
+    "maximumFollowers",
+    "verifiedOnly",
+    "onlyWithContact",
+    "contactType"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "fitness coach"
+    ],
+    "maxResultsPerKeyword": 50,
+    "minimumFollowers": 0,
+    "maximumFollowers": 0,
+    "verifiedOnly": false,
+    "onlyWithContact": false,
+    "contactType": "any"
+   },
+   "keyOutput": [
+    "profileId",
+    "username",
+    "fullName",
+    "profileUrl",
+    "biography",
+    "publicEmail",
+    "publicPhone",
+    "hasContact",
+    "bioLinks",
+    "externalUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "instagram-profile-found",
+    "usd": 0.003
+   },
+   "users30d": 21,
+   "playbooks": [
+    "instagram-creator-discovery"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-keyword-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-profile-scraper",
+   "title": "Instagram Profile & Email Scraper: Contacts, Stats",
+   "what": "Extract public emails and phone numbers from Instagram profiles by username or URL.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "scrapeRecentPosts",
+    "maxRecentPosts"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "humansofny",
+     "natgeo"
+    ],
+    "scrapeRecentPosts": true,
+    "maxRecentPosts": 12
+   },
+   "keyOutput": [
+    "username",
+    "fullName",
+    "userId",
+    "biography",
+    "followersCount",
+    "followingCount",
+    "postsCount",
+    "isVerified",
+    "isPrivate",
+    "isBusinessAccount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.004
+   },
+   "users30d": 21,
+   "playbooks": [
+    "dead-social-local-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-posts-comments-scraper",
+   "title": "Reddit Posts, Comments & Subreddit Analytics Scraper",
+   "what": "Scrape public Reddit posts, comments, search results and subreddit stats as structured JSON for research, AI and brand monitoring.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "subredditUrls",
+    "searchQuery",
+    "withinSubreddit",
+    "postUrls",
+    "maxPosts",
+    "maxCommentsPerPost",
+    "commentDepthLimit",
+    "postDateLimit"
+   ],
+   "exampleInput": {
+    "subredditUrls": [
+     "https://reddit.com/r/MachineLearning"
+    ],
+    "searchQuery": "artificial intelligence trends 2026",
+    "postUrls": [
+     "https://www.reddit.com/r/programming/comments/1s7xp78/joins_are_not_expensive/"
+    ],
+    "maxPosts": 25,
+    "maxCommentsPerPost": 25,
+    "commentDepthLimit": 10
+   },
+   "keyOutput": [
+    "type",
+    "id",
+    "title",
+    "body",
+    "author",
+    "subreddit",
+    "subreddit_subscribers",
+    "score",
+    "upvote_ratio",
+    "num_comments"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-found",
+    "usd": 0.0015
+   },
+   "users30d": 21,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-posts-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-followers-scraper",
+   "title": "Instagram Followers & Following Scraper, No Login",
+   "what": "Export the followers or following list of a public Instagram account: username, full name, profile URL, verified and private flags.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "mode",
+    "maxResults",
+    "enrichProfiles"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "nasa"
+    ],
+    "mode": "following",
+    "maxResults": 1,
+    "enrichProfiles": false
+   },
+   "keyOutput": [
+    "username",
+    "full_name",
+    "instagram_id",
+    "profile_url",
+    "profile_pic_url",
+    "is_private",
+    "is_verified",
+    "relationship",
+    "source_username",
+    "biography"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-follower",
+    "usd": 0.0008
+   },
+   "users30d": 19,
+   "leaveEmpty": [
+    "sessionCookie"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-followers-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-search-scraper",
+   "title": "LinkedIn Post Search Scraper - Keyword Monitor",
+   "what": "Search public LinkedIn posts by one or many keywords.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "query"
+   ],
+   "keyInput": [
+    "query",
+    "datePosted",
+    "maxResults",
+    "maxProviderPages",
+    "startCursor",
+    "includeComments",
+    "outputMode"
+   ],
+   "exampleInput": {
+    "query": "ai agents",
+    "datePosted": "last-week",
+    "maxResults": 50,
+    "maxProviderPages": 60,
+    "includeComments": true,
+    "outputMode": "full"
+   },
+   "keyOutput": [
+    "postUrl",
+    "postId",
+    "searchQuery",
+    "datePosted",
+    "publishedAt",
+    "description",
+    "authorName",
+    "authorUrl",
+    "authorFollowers",
+    "authorImage"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-found",
+    "usd": 0.003
+   },
+   "users30d": 19,
+   "playbooks": [
+    "linkedin-topic-engagers",
+    "buying-intent-posts"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/search-bluesky-posts",
+   "title": "Bluesky Post Search Scraper",
+   "what": "Search public Bluesky posts by keyword, phrase, author, hashtag, language and date (up to 1,000 per query), read account feeds and reply threads, and export profiles and follower lists.",
+   "subcategory": "search bluesky posts",
+   "keyInput": [
+    "searchQuery",
+    "searchQueries",
+    "exactPhrase",
+    "excludeWords",
+    "sort",
+    "maxResults",
+    "since",
+    "until"
+   ],
+   "exampleInput": {
+    "searchQuery": "artificial intelligence",
+    "searchQueries": [],
+    "exactPhrase": "open source",
+    "excludeWords": [],
+    "sort": "latest",
+    "maxResults": 5,
+    "since": "2026-07-01",
+    "until": "2026-07-15"
+   },
+   "keyOutput": [
+    "rank",
+    "postUrl",
+    "text",
+    "authorHandle",
+    "authorDisplayName",
+    "createdAt",
+    "likeCount",
+    "repostCount",
+    "replyCount",
+    "quoteCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.0012
+   },
+   "users30d": 17,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/search-bluesky-posts"
+  },
+  {
+   "actor": "khadinakbar/linkedin-groups-scraper",
+   "title": "LinkedIn Groups Scraper",
+   "what": "Search public LinkedIn groups by keyword or fetch a group URL: name, member count, description, admins, optional posts and free deduped admin/poster lead rows.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "searchKeywords",
+    "groupUrls",
+    "maxGroups",
+    "enrichGroups",
+    "includePosts",
+    "maxPostsPerGroup"
+   ],
+   "exampleInput": {
+    "searchKeywords": "Sales Operations",
+    "groupUrls": [
+     "https://www.linkedin.com/groups/1898033/"
+    ],
+    "maxGroups": 1,
+    "enrichGroups": true,
+    "includePosts": false,
+    "maxPostsPerGroup": 10
+   },
+   "keyOutput": [
+    "recordType",
+    "clearReason",
+    "groupId",
+    "groupUrl",
+    "groupName",
+    "memberCount",
+    "memberCountText",
+    "summary",
+    "description",
+    "rules"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "group-found",
+    "usd": 0.01
+   },
+   "users30d": 16,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-groups-scraper"
+  },
+  {
+   "actor": "khadinakbar/vk-groups-scraper",
+   "title": "VK Groups Scraper",
+   "what": "Get public VK (VKontakte) communities, groups and public pages with members count, contacts and links.",
+   "subcategory": "vk groups",
+   "keyInput": [
+    "targets",
+    "searchQueries",
+    "maxGroups",
+    "maxGroupsPerSearch",
+    "includeRawData",
+    "saveHtmlSnapshot"
+   ],
+   "exampleInput": {
+    "targets": [
+     "vk",
+     "vkvideo",
+     "kinopoisk"
+    ],
+    "searchQueries": [],
+    "maxGroups": 50,
+    "maxGroupsPerSearch": 25,
+    "includeRawData": false,
+    "saveHtmlSnapshot": false
+   },
+   "keyOutput": [
+    "groupId",
+    "screenName",
+    "groupUrl",
+    "name",
+    "description",
+    "status",
+    "activity",
+    "type",
+    "isClosed",
+    "accessStatus"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "group-scraped",
+    "usd": 0.003
+   },
+   "users30d": 16,
+   "leaveEmpty": [
+    "vkAccessToken"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/vk-groups-scraper"
+  },
+  {
+   "actor": "khadinakbar/discord-all-in-one-scraper",
+   "title": "Discord Server Scraper — Invite Resolver & Directory Search",
+   "what": "Resolve Discord invite links in bulk to server profiles (member and online counts, creation date, flags, features), or search Top.gg and Disboard by keyword.",
+   "subcategory": "discord",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "inviteUrls",
+    "searchQuery",
+    "categories",
+    "maxResults",
+    "includeProfiles",
+    "minMembers",
+    "maxMembers"
+   ],
+   "exampleInput": {
+    "mode": "resolve",
+    "inviteUrls": [
+     "discord-developers",
+     "python"
+    ],
+    "searchQuery": "anime",
+    "maxResults": 100
+   },
+   "keyOutput": [
+    "status",
+    "reason",
+    "serverId",
+    "serverName",
+    "description",
+    "about",
+    "inviteCode",
+    "vanityUrl",
+    "inviteUrl",
+    "serverUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "server-resolved",
+    "usd": 0.004
+   },
+   "users30d": 15,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/discord-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-posts-scraper",
+   "title": "Instagram Posts Scraper – Profiles, Hashtags & URLs",
+   "what": "Extract Instagram posts from profiles, hashtags and post URLs, with caption, likes, comments, post type, media URLs, mentions, tagged users and date.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "instagramUsernames",
+    "hashtags",
+    "directPostUrls",
+    "maxPostsPerTarget",
+    "onlyPostsNewerThan",
+    "postTypes"
+   ],
+   "exampleInput": {
+    "instagramUsernames": [
+     "natgeo"
+    ],
+    "hashtags": [],
+    "directPostUrls": [],
+    "maxPostsPerTarget": 50,
+    "includeRecentComments": true
+   },
+   "keyOutput": [
+    "id",
+    "shortcode",
+    "url",
+    "post_type",
+    "caption",
+    "hashtags",
+    "mentions",
+    "accessibility_caption"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-post",
+    "usd": 0.0012
+   },
+   "users30d": 12,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-profile-posts-scraper",
+   "title": "LinkedIn Profile Posts Scraper: Full History",
+   "what": "Scrape a person's public LinkedIn posts by profile link, handle or ID: up to 1,000 each with text, date, reactions, comments, shares and media.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "maxPostsPerProfile",
+    "postedAfter",
+    "maxAgeDays",
+    "postedBefore",
+    "minReactions",
+    "minComments",
+    "contentType"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.linkedin.com/in/alex-morgan/"
+    ],
+    "maxPostsPerProfile": 20,
+    "minReactions": 0,
+    "minComments": 0
+   },
+   "keyOutput": [
+    "profileInput",
+    "profileUrl",
+    "authorName",
+    "authorHeadline",
+    "authorLocation",
+    "authorImage",
+    "authorFollowers",
+    "postUrl",
+    "postId",
+    "activityType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.001
+   },
+   "users30d": 11,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-profile-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-tweet-scraper",
+   "title": "X Tweet Scraper: Accounts, Hashtags & Tweet Links",
+   "what": "Scrape tweets from X (Twitter) by search query, hashtag, username or tweet URL.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "searchQuery",
+    "hashtags",
+    "handles",
+    "startUrls",
+    "mentioning",
+    "tweetIds",
+    "repliesToTweets",
+    "quotesOfTweets"
+   ],
+   "exampleInput": {
+    "searchQuery": "artificial intelligence lang:en",
+    "hashtags": [
+     "AI",
+     "MachineLearning",
+     "ChatGPT"
+    ],
+    "handles": [
+     "elonmusk",
+     "OpenAI",
+     "sama"
+    ],
+    "startUrls": [],
+    "mentioning": "OpenAI",
+    "tweetIds": [
+     "20"
+    ],
+    "repliesToTweets": [
+     "1790000000000000000"
+    ],
+    "quotesOfTweets": [
+     "1790000000000000000"
+    ]
+   },
+   "keyOutput": [
+    "tweet_id",
+    "text",
+    "full_text",
+    "author_handle",
+    "author_name",
+    "author_id",
+    "author_followers",
+    "author_following",
+    "author_verified",
+    "created_at"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "apify-default-dataset-item",
+    "usd": 0.002
+   },
+   "users30d": 11,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-tweet-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-profile-details-scraper",
+   "title": "LinkedIn Profile Details Scraper",
+   "what": "Scrape public LinkedIn profile details by profile URL or handle: name, about summary, location, follower and connection counts, work experience, education and published articles.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "maxProfiles",
+    "outputMode",
+    "includeRawData",
+    "compareWithLastRun",
+    "forgetSnapshots"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.linkedin.com/in/alex-morgan/"
+    ],
+    "maxProfiles": 10,
+    "outputMode": "full",
+    "includeRawData": false,
+    "compareWithLastRun": false,
+    "forgetSnapshots": false
+   },
+   "keyOutput": [
+    "profileInput",
+    "profileUrl",
+    "publicId",
+    "fullName",
+    "firstName",
+    "lastName",
+    "about",
+    "location",
+    "currentCompany",
+    "connectionsCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.01
+   },
+   "users30d": 10,
+   "playbooks": [
+    "linkedin-profile-by-url"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-profile-details-scraper"
+  },
+  {
+   "actor": "khadinakbar/meta-threads-profile-posts-scraper",
+   "title": "Threads Scraper: Profile Posts, Media & Stats",
+   "what": "Pull the latest public posts from any list of Threads profiles.",
+   "subcategory": "meta threads profile",
+   "keyInput": [
+    "usernames",
+    "maxPostsPerProfile",
+    "includeProfileInfo"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "zuck"
+    ],
+    "maxPostsPerProfile": 30,
+    "includeProfileInfo": true
+   },
+   "keyOutput": [
+    "type",
+    "username",
+    "postId",
+    "postUrl",
+    "text",
+    "publishedAt",
+    "likeCount",
+    "replyCount",
+    "repostCount",
+    "quoteCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.003
+   },
+   "users30d": 10,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/meta-threads-profile-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-search-scraper",
+   "title": "Pinterest Search Scraper — Pins, Boards & Ideas",
+   "what": "Search Pinterest by keyword or Pinterest search URL and get pins, boards and users as one structured JSON dataset with images, links, hashtags, video flags and counts when Pinterest provides them.",
+   "subcategory": "pinterest search",
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "resultTypes",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "home office setup"
+    ],
+    "resultTypes": [
+     "pins"
+    ],
+    "maxResults": 1
+   },
+   "keyOutput": [
+    "result_type",
+    "query",
+    "url",
+    "title",
+    "name",
+    "username",
+    "full_name",
+    "save_count",
+    "follower_count",
+    "pin_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 10,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-group-members-scraper",
+   "title": "Facebook Group Members Scraper — Admins, Active Members",
+   "what": "Extract the active, visible members of public Facebook groups from recent post and comment authors, with name, profile URL, activity counts and an engagement score.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "groupUrls",
+    "groupIds",
+    "maxMembers",
+    "maxPostsPerGroup",
+    "includeCommenters",
+    "deepComments",
+    "sortBy",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "groupUrls": [
+     "https://www.facebook.com/groups/vegrecipes"
+    ],
+    "groupIds": [
+     "198591470769811"
+    ],
+    "maxMembers": 1,
+    "maxPostsPerGroup": 1,
+    "includeCommenters": true,
+    "deepComments": false,
+    "sortBy": "RECENT_ACTIVITY",
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "memberId",
+    "name",
+    "shortName",
+    "profileUrl",
+    "activityType",
+    "postCount",
+    "commentCount",
+    "reactionsReceived",
+    "firstSeenAt",
+    "lastActiveAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "member-found",
+    "usd": 0.006
+   },
+   "users30d": 9,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-group-members-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-following-scraper",
+   "title": "Instagram Following & Followers List Scraper",
+   "what": "Export the following and followers lists of an Instagram profile as structured JSON, with username, full name, verified and private flags, and profile URL for each account.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "listType",
+    "maxResults",
+    "enrichProfiles"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "nasa"
+    ],
+    "listType": "following",
+    "maxResults": 1,
+    "enrichProfiles": false
+   },
+   "keyOutput": [
+    "sourceUsername",
+    "listType",
+    "username",
+    "fullName",
+    "userId",
+    "isPrivate",
+    "isVerified",
+    "profilePicUrl",
+    "profileUrl",
+    "scrapedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.0007
+   },
+   "users30d": 8,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-following-scraper"
+  },
+  {
+   "actor": "khadinakbar/snapchat-spotlight-scraper",
+   "title": "Snapchat Spotlight Scraper",
+   "what": "Scrape Snapchat Spotlight videos from the trending feed by country or from Spotlight URLs, with views, shares, boosts, recommends, comments, creator, sound, AI caption, hashtags and video download URL.",
+   "subcategory": "snapchat spotlight",
+   "keyInput": [
+    "mode",
+    "spotlightUrls",
+    "usernames",
+    "country",
+    "maxResults",
+    "includeRawData",
+    "includeTopComments"
+   ],
+   "exampleInput": {
+    "mode": "trending",
+    "spotlightUrls": [],
+    "usernames": [],
+    "country": "US",
+    "maxResults": 25,
+    "includeRawData": false,
+    "includeTopComments": true
+   },
+   "keyOutput": [
+    "recordType",
+    "status",
+    "mode",
+    "country",
+    "spotlightId",
+    "spotlightUrl",
+    "creatorUsername",
+    "creatorName",
+    "creatorUrl",
+    "creatorFollowerCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "spotlight-video-scraped",
+    "usd": 0.0025
+   },
+   "users30d": 8,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/snapchat-spotlight-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-followers-scraper",
+   "title": "Facebook Followers Scraper — Page Follower Counts & Growth",
+   "what": "Track public Facebook page follower counts and growth in bulk: handles, ids or URLs, optional page details and contacts, change since last run.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "pageUrls"
+   ],
+   "keyInput": [
+    "pageUrls",
+    "includeContactDetails",
+    "includeBusinessHours"
+   ],
+   "exampleInput": {
+    "pageUrls": [
+     "https://www.facebook.com/Microsoft",
+     "https://www.facebook.com/cocacola"
+    ],
+    "includeContactDetails": true,
+    "includeBusinessHours": false
+   },
+   "keyOutput": [
+    "pageUrl",
+    "name",
+    "pageId",
+    "adLibraryPageId",
+    "followerCount",
+    "likeCount",
+    "category",
+    "isBusinessPageActive",
+    "adStatus",
+    "creationDate"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page-tracked",
+    "usd": 0.004
+   },
+   "users30d": 7,
+   "playbooks": [
+    "dead-social-local-leads",
+    "social-presence-competitor-audit"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-followers-scraper"
+  },
+  {
+   "actor": "khadinakbar/whatsapp-group-link-search-scraper",
+   "title": "WhatsApp Group Link Search Scraper",
+   "what": "Find public WhatsApp group and channel invite links by keyword.",
+   "subcategory": "whatsapp group link",
+   "keyInput": [
+    "keywords",
+    "country",
+    "language",
+    "category",
+    "includeChannels",
+    "maxGroups",
+    "enrichPreview"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "gardening"
+    ],
+    "country": "US",
+    "includeChannels": false,
+    "maxGroups": 5,
+    "enrichPreview": false
+   },
+   "keyOutput": [
+    "inviteUrl",
+    "inviteCode",
+    "linkType",
+    "groupName",
+    "previewDescription",
+    "previewImageUrl",
+    "inviteAvailable",
+    "keyword",
+    "country",
+    "searchQuery"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "group-link-found",
+    "usd": 0.01
+   },
+   "users30d": 7,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/whatsapp-group-link-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-tweet-engagement-scraper",
+   "title": "X Tweet Engagement Scraper - Replies, Quotes & Retweeters",
+   "what": "Collect replies, quote tweets and retweeters of up to 50 X (Twitter) posts in one run.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "tweetUrls"
+   ],
+   "keyInput": [
+    "tweetUrls",
+    "engagementTypes",
+    "rankingMode",
+    "maxItems",
+    "minLikes",
+    "minAuthorFollowers",
+    "maxPagesPerType",
+    "dedupeItems"
+   ],
+   "exampleInput": {
+    "tweetUrls": [
+     "https://x.com/OpenAI/status/2065225362544726371"
+    ],
+    "engagementTypes": [
+     "reply",
+     "quote",
+     "retweet"
+    ],
+    "rankingMode": "Relevance",
+    "maxItems": 100,
+    "minLikes": 0,
+    "minAuthorFollowers": 0,
+    "maxPagesPerType": 3,
+    "dedupeItems": true
+   },
+   "keyOutput": [
+    "engagementType",
+    "parentTweetId",
+    "parentTweetUrl",
+    "position",
+    "tweetId",
+    "tweetUrl",
+    "text",
+    "createdAt",
+    "language",
+    "conversationId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "engagement-item",
+    "usd": 0.0032
+   },
+   "users30d": 7,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-tweet-engagement-scraper"
+  },
+  {
+   "actor": "khadinakbar/discord-username-checker",
+   "title": "Discord Username Availability Checker",
+   "what": "Bulk-check Discord username availability through Discord's signup API.",
+   "subcategory": "discord username checker",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "novanex",
+     "coolname_23",
+     "gamer.zone"
+    ]
+   },
+   "keyOutput": [
+    "username",
+    "requestedUsername",
+    "status",
+    "available",
+    "taken",
+    "reason",
+    "checkedAt",
+    "errorCode"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "username-checked",
+    "usd": 0.006
+   },
+   "users30d": 6,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/discord-username-checker"
+  },
+  {
+   "actor": "khadinakbar/facebook-post-search-scraper",
+   "title": "Facebook Post Search — Keyword & Video Monitor",
+   "what": "Search Facebook videos and reels by keyword with no URLs, or watch public pages, profiles and groups for posts that match your words.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "searchTerms",
+    "startUrls"
+   ],
+   "keyInput": [
+    "searchTerms",
+    "startUrls",
+    "matchMode",
+    "matchFields",
+    "caseSensitive",
+    "useRegex",
+    "resultsLimit",
+    "maxPostsScannedPerSource"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "mars",
+     "moon"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.facebook.com/NASA"
+     }
+    ],
+    "matchMode": "any",
+    "matchFields": [
+     "text"
+    ],
+    "caseSensitive": false,
+    "useRegex": false,
+    "resultsLimit": 50,
+    "maxPostsScannedPerSource": 60
+   },
+   "keyOutput": [
+    "sourceUrl",
+    "postUrl",
+    "postId",
+    "authorName",
+    "authorUrl",
+    "text",
+    "matchedTerms",
+    "matchedFields",
+    "timestamp",
+    "timestampText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-matched",
+    "usd": 0.006
+   },
+   "users30d": 6,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-post-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-details-scraper",
+   "title": "LinkedIn Post Details Scraper: Get Post by URL",
+   "what": "Paste LinkedIn post links, get one row per post: text, author, likes, comments with dates, video transcript.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxPosts",
+    "includeCommentsPreview",
+    "maxCommentsPreview",
+    "includeTranscript",
+    "outputMode",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+    ],
+    "maxPosts": 10,
+    "includeCommentsPreview": true,
+    "maxCommentsPreview": 10,
+    "includeTranscript": true,
+    "outputMode": "full",
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "postInput",
+    "postUrl",
+    "postId",
+    "postKind",
+    "title",
+    "headline",
+    "text",
+    "publishedAt",
+    "authorName",
+    "authorUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.008
+   },
+   "users30d": 6,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-details-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-likes-scraper",
+   "title": "Facebook Likes & Reactions Scraper",
+   "what": "Facebook post and reel URLs to one row each: total reactions, split by type (like, love, care, haha, wow, sad, angry), comments, shares, views, date, author.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.facebook.com/WBBPosts/posts/pfbid02j21mpxEygikxxqKh3AaQxsct5vByRpuZVTgpBMELoKArJT6oJjvek8Y3TdRdDgvYl"
+    ],
+    "maxResults": 10
+   },
+   "keyOutput": [
+    "recordType",
+    "postUrl",
+    "postId",
+    "reactionCount",
+    "source",
+    "scrapedAt",
+    "postType",
+    "reactionsByType",
+    "dominantReaction",
+    "reactionShares"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "reaction-scraped",
+    "usd": 0.01
+   },
+   "users30d": 5,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-likes-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-scraper",
+   "title": "Pinterest Scraper — Pins, Boards & Profiles",
+   "what": "Scrape Pinterest pins from searches, boards, profiles and pin links, with full-size image, video link, saves, hashtags, outbound link, board, creator and date.",
+   "subcategory": "pinterest",
+   "keyInput": [
+    "searchQueries",
+    "boardUrls",
+    "pinUrls",
+    "profileUrls",
+    "maxPins"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "minimalist kitchen design"
+    ],
+    "boardUrls": [
+     "https://www.pinterest.com/pinterest/official-news/"
+    ],
+    "pinUrls": [
+     "https://www.pinterest.com/pin/241294492639523463/"
+    ],
+    "profileUrls": [
+     "https://www.pinterest.com/pinterest/"
+    ],
+    "maxPins": 25
+   },
+   "keyOutput": [
+    "pin_id",
+    "title",
+    "description",
+    "pin_url",
+    "image_url",
+    "image_width",
+    "image_height",
+    "dominant_color",
+    "is_video",
+    "video_url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "pin-scraped",
+    "usd": 0.001
+   },
+   "users30d": 5,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-search-scraper",
+   "title": "Reddit Search Scraper",
+   "what": "Search public Reddit posts by keyword, phrase or subreddit, with title, body, subreddit, author, score, comment count and date.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "searchQuery",
+    "queries",
+    "withinSubreddit",
+    "withinSubreddits",
+    "maxResults",
+    "sortBy",
+    "timeFilter",
+    "postDateLimit"
+   ],
+   "exampleInput": {
+    "searchQuery": "artificial intelligence trends",
+    "queries": [
+     "notion vs obsidian",
+     "obsidian sync pricing"
+    ],
+    "withinSubreddit": "learnpython",
+    "withinSubreddits": [
+     "learnpython",
+     "MachineLearning"
+    ],
+    "maxResults": 25,
+    "sortBy": "relevance",
+    "timeFilter": "month",
+    "postDateLimit": "2026-01-01"
+   },
+   "keyOutput": [
+    "type",
+    "redditId",
+    "title",
+    "body",
+    "author",
+    "subreddit",
+    "score",
+    "commentCount",
+    "engagementScore",
+    "url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "search-result-found",
+    "usd": 0.00099
+   },
+   "users30d": 5,
+   "playbooks": [
+    "buying-intent-posts",
+    "keyword-demand-research",
+    "social-listening"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-posts-scraper",
+   "title": "Facebook Posts Scraper",
+   "what": "Scrape public Facebook page, profile, group and post URLs into structured post records with text, media, links and engagement counts.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "resultsLimit",
+    "maxPostsPerSource",
+    "scrapeDetails",
+    "onlyPostsNewerThan",
+    "onlyPostsOlderThan",
+    "includeRawHtml"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.facebook.com/NASA"
+     }
+    ],
+    "resultsLimit": 50,
+    "maxPostsPerSource": 25,
+    "scrapeDetails": true,
+    "onlyPostsNewerThan": "2026-01-01",
+    "onlyPostsOlderThan": "2026-06-01",
+    "includeRawHtml": false
+   },
+   "keyOutput": [
+    "sourceUrl",
+    "postUrl",
+    "postId",
+    "authorName",
+    "authorUrl",
+    "text",
+    "timestamp",
+    "timestampText",
+    "reactionsCount",
+    "commentsCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.003
+   },
+   "users30d": 4,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/twitter-profile-followers-scraper",
+   "title": "X (Twitter) Followers & Following Scraper",
+   "what": "Export X (Twitter) followers and following lists plus profiles in bulk: username, bio, follower count, verified type, location and website, with the source account on every row.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "usernames",
+    "startUrls",
+    "mode",
+    "maxFollowersPerUser",
+    "maxFollowingPerUser",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "elonmusk"
+    ],
+    "startUrls": [],
+    "mode": "profiles",
+    "maxFollowersPerUser": 200,
+    "maxFollowingPerUser": 200,
+    "maxResults": 1000
+   },
+   "keyOutput": [
+    "record_type",
+    "user_id",
+    "username",
+    "display_name",
+    "bio",
+    "follower_count",
+    "following_count",
+    "tweet_count",
+    "verified",
+    "is_blue_verified"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "follower-record",
+    "usd": 0.0004
+   },
+   "users30d": 4,
+   "playbooks": [
+    "social-presence-competitor-audit"
+   ],
+   "leaveEmpty": [
+    "authToken",
+    "csrfToken"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/twitter-profile-followers-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-twitter-quote-tweets-scraper",
+   "title": "X (Twitter) Quote Tweets Scraper",
+   "what": "Scrape the public quote tweets of any X (Twitter) post URL or numeric ID, up to 50 posts per run.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "tweetUrls"
+   ],
+   "keyInput": [
+    "tweetUrls",
+    "maxQuotesPerTweet",
+    "sortBy",
+    "minLikes",
+    "minAuthorFollowers",
+    "language",
+    "verifiedOnly",
+    "dateFrom"
+   ],
+   "exampleInput": {
+    "tweetUrls": [
+     "https://x.com/OpenAI/status/2065225362544726371"
+    ],
+    "maxQuotesPerTweet": 100,
+    "sortBy": "newest",
+    "minLikes": 0,
+    "minAuthorFollowers": 0,
+    "verifiedOnly": false
+   },
+   "keyOutput": [
+    "recordType",
+    "targetTweetId",
+    "targetTweetUrl",
+    "quoteTweetId",
+    "tweetUrl",
+    "text",
+    "createdAt",
+    "language",
+    "sourceClient",
+    "conversationId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "quote-scraped",
+    "usd": 0.0024
+   },
+   "users30d": 4,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-twitter-quote-tweets-scraper"
+  },
+  {
+   "actor": "khadinakbar/douyin-comments-scraper",
+   "title": "Douyin Comments Scraper - Video Comment Threads & Replies",
+   "what": "Scrape public Douyin (抖音) video comments and nested replies from URLs, share links or aweme IDs, one flat row per comment for China-market social listening.",
+   "subcategory": "douyin comments",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "maxComments",
+    "maxVideos",
+    "includeReplies",
+    "maxRepliesPerComment",
+    "onlyNewSinceLastRun"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.douyin.com/video/7577614489533680959"
+    ],
+    "maxComments": 50,
+    "maxVideos": 5,
+    "includeReplies": true,
+    "maxRepliesPerComment": 3,
+    "onlyNewSinceLastRun": false
+   },
+   "keyOutput": [
+    "commentId",
+    "text",
+    "likeCount",
+    "replyCount",
+    "createTime",
+    "createTimeUnix",
+    "ipLabel",
+    "authorNickname",
+    "authorUid",
+    "authorSecUserId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.002
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/douyin-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-group-posts-scraper",
+   "title": "Facebook Group Posts Scraper",
+   "what": "Scrape public Facebook group posts by group URL or ID, with post text, author, reaction, comment and share counts, media URLs, top comments and pagination cursors.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "groupUrls",
+    "groupIds",
+    "maxPosts",
+    "sortBy",
+    "postedAfter",
+    "postedBefore",
+    "onlyNewPosts",
+    "includeKeywords"
+   ],
+   "exampleInput": {
+    "groupUrls": [
+     "https://www.facebook.com/groups/homemakingtips/"
+    ],
+    "maxPosts": 100,
+    "sortBy": "RECENT_ACTIVITY",
+    "onlyNewPosts": false
+   },
+   "keyOutput": [
+    "recordType",
+    "groupUrl",
+    "groupId",
+    "groupSlug",
+    "groupName",
+    "groupMembers",
+    "groupPrivacy",
+    "sourceInput",
+    "postId",
+    "postUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.0045
+   },
+   "users30d": 3,
+   "playbooks": [
+    "buying-intent-posts"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-group-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-user-comments-reactions-scraper",
+   "title": "LinkedIn Profile Comments & Reactions Scraper",
+   "what": "Scrape the comments and reactions a LinkedIn profile left on other people's posts: comment text, reaction type, timestamps and original post context.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "profiles"
+   ],
+   "keyInput": [
+    "profiles",
+    "scrapeType",
+    "commentsLimit",
+    "reactionsLimit",
+    "maxResults",
+    "postedLimit",
+    "dateFrom",
+    "dateTo"
+   ],
+   "exampleInput": {
+    "profiles": [
+     "https://www.linkedin.com/in/alex-morgan/"
+    ],
+    "scrapeType": "comments",
+    "commentsLimit": 25,
+    "reactionsLimit": 100,
+    "maxResults": 100,
+    "postedLimit": "any",
+    "dateFrom": "2026-01-01",
+    "dateTo": "2026-06-30"
+   },
+   "keyOutput": [
+    "recordType",
+    "profileUrl",
+    "profileHandle",
+    "profileName",
+    "profileHeadline",
+    "activityUrl",
+    "activityId",
+    "commentText",
+    "actionText",
+    "reactionType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "activity-item",
+    "usd": 0.0013
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-user-comments-reactions-scraper"
+  },
+  {
+   "actor": "khadinakbar/threads-search-scraper",
+   "title": "Threads Search Scraper",
+   "what": "Search Meta Threads by keyword for public posts or by username for profiles.",
+   "subcategory": "threads search",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "searchType",
+    "maxResults",
+    "maxResultsPerQuery",
+    "startDate",
+    "endDate"
+   ],
+   "exampleInput": {
+    "queries": [
+     "ai agents"
+    ],
+    "searchType": "posts",
+    "maxResults": 100,
+    "maxResultsPerQuery": 25,
+    "startDate": "2026-01-01",
+    "endDate": "2026-06-30"
+   },
+   "keyOutput": [
+    "text",
+    "authorUsername",
+    "authorFullName",
+    "likeCount",
+    "replyCount",
+    "repostCount",
+    "quoteCount",
+    "takenAt",
+    "url",
+    "query"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.0022
+   },
+   "users30d": 3,
+   "role": true,
+   "playbooks": [
+    "tiktok-vs-category-content"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/threads-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-hashtag-scraper",
+   "title": "TikTok Hashtag Scraper - Video Analytics",
+   "what": "Scrape public TikTok hashtag videos: views, likes, comments, shares, saves, engagement rate, creator bio emails, hashtag totals, dates and ad flags.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "hashtags",
+    "hashtagUrls",
+    "maxVideosPerHashtag",
+    "region",
+    "minViews",
+    "minLikes"
+   ],
+   "exampleInput": {
+    "hashtags": [
+     "fitness",
+     "booktok"
+    ],
+    "hashtagUrls": [
+     "https://www.tiktok.com/tag/skincare"
+    ],
+    "maxVideosPerHashtag": 10,
+    "region": "US",
+    "minViews": 0,
+    "minLikes": 0,
+    "minComments": 0,
+    "minShares": 0
+   },
+   "keyOutput": [
+    "hashtag",
+    "provider",
+    "resultPosition",
+    "page",
+    "isPhotoPost",
+    "videoId",
+    "videoUrl",
+    "caption"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "hashtag-video-found",
+    "usd": 0.0012
+   },
+   "users30d": 3,
+   "role": true,
+   "playbooks": [
+    "tiktok-vs-category-content",
+    "tiktok-creator-discovery"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-hashtag-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-search-scraper",
+   "title": "TikTok Search Scraper - [Videos, Hashtags & Users]",
+   "what": "Scrape TikTok keyword, top, hashtag and user search results in one run: videos, creators, captions, engagement metrics and profile URLs.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "searchQueries",
+    "searchType",
+    "keywordQueries",
+    "topQueries",
+    "hashtags",
+    "userQueries"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "nike running"
+    ],
+    "searchType": "keyword",
+    "keywordQueries": [],
+    "topQueries": [],
+    "hashtags": [],
+    "userQueries": [],
+    "maxResultsPerQuery": 1,
+    "maxPagesPerQuery": 1
+   },
+   "keyOutput": [
+    "recordType",
+    "searchType",
+    "query",
+    "hashtag",
+    "resultPosition",
+    "page",
+    "cursor",
+    "contentType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "search-result-scraped",
+    "usd": 0.0012
+   },
+   "users30d": 3,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-twitter-replies-scraper",
+   "title": "X (Twitter) Replies Scraper - Tweet Replies, No Login",
+   "what": "Export public replies to X (Twitter) posts from tweet URLs or IDs.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "tweetUrls"
+   ],
+   "keyInput": [
+    "tweetUrls",
+    "rankingMode",
+    "maxReplies",
+    "maxDepth",
+    "minLikes",
+    "minViews",
+    "minReplies",
+    "minRetweets"
+   ],
+   "exampleInput": {
+    "tweetUrls": [
+     "https://x.com/OpenAI/status/2065225362544726371"
+    ],
+    "rankingMode": "Relevance",
+    "maxReplies": 30,
+    "maxDepth": 1,
+    "minLikes": 0,
+    "minViews": 0,
+    "minReplies": 0,
+    "minRetweets": 0
+   },
+   "keyOutput": [
+    "parentTweetId",
+    "parentTweetUrl",
+    "rankingMode",
+    "position",
+    "replyId",
+    "replyUrl",
+    "text",
+    "createdAt",
+    "language",
+    "conversationId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "x-reply-scraped",
+    "usd": 0.002
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-twitter-replies-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-twitter-trends-scraper",
+   "title": "X Twitter Trends Scraper - Country Trends API",
+   "what": "Scrape current X (Twitter) trends worldwide or by country, with position, hashtag and cashtag flags, hourly snapshot, 8-hour rank history and ready X search links.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "locations"
+   ],
+   "keyInput": [
+    "locations",
+    "maxTrendsPerLocation",
+    "dedupeTrends",
+    "includeRankHistory"
+   ],
+   "exampleInput": {
+    "locations": [
+     "worldwide",
+     "united-states"
+    ],
+    "maxTrendsPerLocation": 50,
+    "dedupeTrends": true,
+    "includeRankHistory": true
+   },
+   "keyOutput": [
+    "locationName",
+    "locationSlug",
+    "locationWoeid",
+    "snapshotAt",
+    "snapshotHourUtc",
+    "position",
+    "trendName",
+    "trendKeyword",
+    "trendType",
+    "isHashtag"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "trend-scraped",
+    "usd": 0.0005
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-twitter-trends-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-groups-scraper",
+   "title": "Facebook Groups Scraper",
+   "what": "Public Facebook group reports and posts by group URL or ID.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "groupUrls",
+    "groupIds",
+    "maxPosts",
+    "maxPostsPerGroup",
+    "includeGroupProfile",
+    "sortBy",
+    "concurrency",
+    "startCursor"
+   ],
+   "exampleInput": {
+    "groupUrls": [
+     "https://www.facebook.com/groups/homemakingtips/"
+    ],
+    "maxPosts": 20,
+    "includeGroupProfile": true,
+    "sortBy": "RECENT_ACTIVITY",
+    "concurrency": 4
+   },
+   "keyOutput": [
+    "recordType",
+    "groupUrl",
+    "groupId",
+    "groupSlug",
+    "sourceInput",
+    "postId",
+    "postUrl",
+    "text",
+    "authorName",
+    "authorId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.004
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-groups-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-groups-search-scraper",
+   "title": "Facebook Groups Search Scraper — Exact Members",
+   "what": "Facebook group finder: search by keyword or link and get every group with its exact member count and public or private label, plus activity and contacts from the description.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "searchQueries",
+    "groupUrls",
+    "trackGroups",
+    "trackingName",
+    "maxResultsPerQuery",
+    "exactDetails",
+    "countryCode",
+    "location"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "real estate investors"
+    ],
+    "groupUrls": [
+     "https://www.facebook.com/groups/startups.texas/"
+    ],
+    "trackGroups": [
+     "https://www.facebook.com/groups/startups.texas/",
+     "1248313253326186"
+    ],
+    "trackingName": "default",
+    "maxResultsPerQuery": 10,
+    "exactDetails": true,
+    "countryCode": "US",
+    "location": "Austin"
+   },
+   "keyOutput": [
+    "searchQuery",
+    "rank",
+    "groupName",
+    "groupUrl",
+    "groupId",
+    "groupSlug",
+    "description",
+    "memberCount",
+    "visibility",
+    "source"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "group-found",
+    "usd": 0.0013
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-groups-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-page-scraper",
+   "title": "Facebook Page Scraper",
+   "what": "Turn public Facebook page URLs, handles or IDs into clean rows: name, category, email, phone, website, address, followers, likes, rating and social links.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "startUrls",
+    "pages",
+    "resultsLimit",
+    "findEmailOnWebsite",
+    "onlyWithContacts",
+    "requireEmail",
+    "includeFailedPages",
+    "includePosts"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.facebook.com/NASA"
+     },
+     {
+      "url": "https://www.facebook.com/bluebottlecoffee"
+     },
+     {
+      "url": "https://www.facebook.com/mantraindianfolsom"
+     }
+    ],
+    "pages": [
+     "NASA",
+     "bluebottlecoffee"
+    ],
+    "resultsLimit": 100,
+    "findEmailOnWebsite": true,
+    "onlyWithContacts": false,
+    "requireEmail": false,
+    "includeFailedPages": true,
+    "includePosts": false
+   },
+   "keyOutput": [
+    "recordType",
+    "sourceUrl",
+    "pageUrl",
+    "pageId",
+    "pageName",
+    "username",
+    "category",
+    "intro",
+    "about",
+    "website"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page-scraped",
+    "usd": 0.01
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-page-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-user-posts-scraper",
+   "title": "Facebook User Posts Scraper — Profile Timeline",
+   "what": "Get recent public posts from Facebook profiles and pages.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "maxPostsPerProfile",
+    "resultsLimit",
+    "onlyPostsNewerThan",
+    "onlyPostsOlderThan",
+    "onlyNewSinceLastRun",
+    "includeTopComments"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.facebook.com/NASA"
+    ],
+    "maxPostsPerProfile": 3,
+    "resultsLimit": 50,
+    "onlyNewSinceLastRun": false,
+    "includeTopComments": true
+   },
+   "keyOutput": [
+    "profileUrl",
+    "postUrl",
+    "postId",
+    "authorName",
+    "authorUrl",
+    "authorId",
+    "text",
+    "timestamp",
+    "timestampText",
+    "reactionsCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.003
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-user-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-account-age-checker",
+   "title": "Instagram Account Age Checker",
+   "what": "Estimate Instagram account age from usernames or profile URLs, with estimated created date, age in days and years, user ID and confidence.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "maxItems",
+    "includeProfileContext"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "natgeo"
+    ],
+    "maxItems": 50,
+    "includeProfileContext": true
+   },
+   "keyOutput": [
+    "inputUsername",
+    "username",
+    "userId",
+    "profileUrl",
+    "fullName",
+    "isPrivate",
+    "isVerified",
+    "isJoinedRecently",
+    "followerCount",
+    "followingCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "age-estimated",
+    "usd": 0.015
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-account-age-checker"
+  },
+  {
+   "actor": "khadinakbar/instagram-likes-scraper",
+   "title": "Instagram Likes Scraper - Likers + Like Counts (No Login)",
+   "what": "Get the people who liked any public Instagram post or Reel (username, name, profile link, verified and private flags), or just its like counts and engagement.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "postUrls",
+    "startUrls",
+    "scrapeMode",
+    "maxResults",
+    "onlyNewLikers",
+    "verifiedOnly",
+    "includePostMetadata",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.instagram.com/p/DLDXI0fylTC/"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.instagram.com/p/DLDXI0fylTC/"
+     }
+    ],
+    "scrapeMode": "like_counts",
+    "maxResults": 100,
+    "onlyNewLikers": false,
+    "verifiedOnly": false,
+    "includePostMetadata": true,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "record_type",
+    "provider",
+    "input_url",
+    "post_url",
+    "media_id",
+    "shortcode",
+    "owner_username",
+    "owner_id",
+    "owner_full_name",
+    "owner_profile_url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-post-likes",
+    "usd": 0.005
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-likes-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-reposts-scraper",
+   "title": "Instagram Reposts Scraper - Reposts Tab, Original Author",
+   "what": "Read the Reposts tab of public Instagram profiles: original author, caption, plays, likes, shares and how many accounts reposted it.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "mode",
+    "usernames",
+    "userIds",
+    "maxRepostsPerProfile",
+    "maxTotalItems",
+    "includeRawData",
+    "postUrls",
+    "maxPostsPerProfile"
+   ],
+   "exampleInput": {
+    "mode": "reposts",
+    "usernames": [
+     "natgeo"
+    ],
+    "userIds": [
+     "787132"
+    ],
+    "maxRepostsPerProfile": 50,
+    "maxTotalItems": 500,
+    "includeRawData": false,
+    "postUrls": [
+     "https://www.instagram.com/p/DLDXI0fylTC/"
+    ],
+    "maxPostsPerProfile": 12
+   },
+   "keyOutput": [
+    "sourceProfile",
+    "sourceProfileUrl",
+    "postId",
+    "shortcode",
+    "postUrl",
+    "caption",
+    "isRepost",
+    "isCollab",
+    "isCaptionCredit",
+    "matchedSignals"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "repost-found",
+    "usd": 0.0025
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-reposts-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-analytics-scraper",
+   "title": "LinkedIn Post Analytics Scraper",
+   "what": "Score public LinkedIn posts from URLs: reactions, comments, engagement rate vs followers, media type, author and change since last run.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxItems",
+    "includeTranscript",
+    "compareWithLastRun"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/",
+     "https://www.linkedin.com/posts/microsoft-events_microsoft-build-has-arrived-in-seattle-and-ugcPost-7329991434395160578-GnK7"
+    ],
+    "includeTranscript": false,
+    "compareWithLastRun": true
+   },
+   "keyOutput": [
+    "outcome",
+    "postUrl",
+    "resolvedPostUrl",
+    "postId",
+    "postText",
+    "postTextPreview",
+    "publishedAt",
+    "daysSincePosted",
+    "authorName",
+    "authorUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-analytics",
+    "usd": 0.0075
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-analytics-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-subreddit-search-scraper",
+   "title": "Reddit Subreddit Search Scraper",
+   "what": "Find public Reddit communities by keyword.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "queries",
+    "maxSubreddits",
+    "minSubscribers",
+    "sort",
+    "includeNsfw",
+    "responseFormat"
+   ],
+   "exampleInput": {
+    "queries": [
+     "machine learning",
+     "AI safety"
+    ],
+    "maxSubreddits": 25,
+    "minSubscribers": 1000,
+    "sort": "relevance",
+    "includeNsfw": false,
+    "responseFormat": "concise"
+   },
+   "keyOutput": [
+    "recordType",
+    "subreddit",
+    "subredditName",
+    "subredditUrl",
+    "title",
+    "publicDescription",
+    "subscribers",
+    "activeUsers",
+    "subredditType",
+    "isNsfw"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "subreddit-found",
+    "usd": 0.01
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-subreddit-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/skool-community-scraper",
+   "title": "Skool Community Scraper",
+   "what": "Scrape Skool.com communities without a login, with pricing, member counts, owner lead details and keyword discovery.",
+   "subcategory": "skool community",
+   "keyInput": [
+    "mode",
+    "communityUrls",
+    "searchQueries",
+    "category",
+    "priceType",
+    "language",
+    "minMembers",
+    "maxMembers"
+   ],
+   "exampleInput": {
+    "mode": "communities",
+    "communityUrls": [
+     "new-society"
+    ],
+    "searchQueries": [
+     "ai automation",
+     "real estate"
+    ],
+    "priceType": "all",
+    "language": "all"
+   },
+   "keyOutput": [
+    "type",
+    "slug",
+    "url",
+    "id",
+    "name",
+    "description",
+    "landingPageDescription",
+    "category",
+    "membersCount",
+    "adminsCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "community-scraped",
+    "usd": 0.005
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/skool-community-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-user-search-scraper",
+   "title": "TikTok User Search Scraper - Creator Profiles",
+   "what": "Search TikTok users by keyword and extract public creator profiles with handles, bios, follower counts, verification, avatars and profile URLs.",
+   "subcategory": "tiktok",
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "maxProfilesPerQuery",
+    "maxPagesPerQuery",
+    "maxTotalProfiles",
+    "minFollowerCount",
+    "maxFollowerCount"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "Taylor Swift"
+    ],
+    "maxProfilesPerQuery": 10,
+    "maxPagesPerQuery": 1,
+    "maxTotalProfiles": 50,
+    "minFollowerCount": 0,
+    "maxFollowerCount": 0,
+    "verifiedOnly": false,
+    "excludePrivateAccounts": false
+   },
+   "keyOutput": [
+    "recordType",
+    "searchType",
+    "query",
+    "resultPosition",
+    "page",
+    "cursor",
+    "userId",
+    "userSecUid"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.002
+   },
+   "users30d": 2,
+   "role": true,
+   "playbooks": [
+    "tiktok-creator-discovery"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-user-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-twitter-profile-scraper",
+   "title": "X (Twitter) Profile Scraper - Bio, Followers & Verified",
+   "what": "Bulk-enrich up to 100 X (Twitter) handles, @handles or profile URLs per run.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "profiles"
+   ],
+   "keyInput": [
+    "profiles",
+    "includeTweets",
+    "maxTweetsPerProfile",
+    "dedupeProfiles"
+   ],
+   "exampleInput": {
+    "profiles": [
+     "openai",
+     "apify"
+    ],
+    "includeTweets": false,
+    "maxTweetsPerProfile": 10,
+    "dedupeProfiles": true
+   },
+   "keyOutput": [
+    "recordType",
+    "inputProfile",
+    "userId",
+    "username",
+    "name",
+    "bio",
+    "profileUrl",
+    "location",
+    "websiteUrl",
+    "avatarUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "x-profile-scraped",
+    "usd": 0.004
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-twitter-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/xiaohongshu-search-scraper",
+   "title": "RedNote Xiaohongshu Search Scraper",
+   "what": "Search RedNote (Xiaohongshu) notes by keyword with an authorized session and return structured note cards with titles, creators, images, likes, URLs, and scrape time.",
+   "subcategory": "xiaohongshu search",
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "maxResultsPerQuery",
+    "sortBy",
+    "noteType",
+    "timeRange",
+    "includeFullText",
+    "includeComments",
+    "maxNotesForComments"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "护肤"
+    ],
+    "maxResultsPerQuery": 20,
+    "sortBy": "relevance",
+    "noteType": "all",
+    "timeRange": "any",
+    "includeFullText": false,
+    "includeComments": false,
+    "maxNotesForComments": 5
+   },
+   "keyOutput": [
+    "recordType",
+    "id",
+    "sourceUrl",
+    "searchQuery",
+    "resultPosition",
+    "page",
+    "title",
+    "captionSnippet",
+    "noteType",
+    "likesCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "search-result",
+    "usd": 0.0046
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/xiaohongshu-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/discord-message-scraper",
+   "title": "Discord Message Scraper",
+   "what": "Scrape Discord channels, whole servers and threads with your own bot token via the official API.",
+   "subcategory": "discord message",
+   "requiredInput": [
+    "channels"
+   ],
+   "keyInput": [
+    "channels",
+    "tokenType",
+    "maxMessagesPerChannel",
+    "newestFirst",
+    "beforeDate",
+    "afterDate",
+    "beforeMessageId",
+    "afterMessageId"
+   ],
+   "exampleInput": {
+    "channels": [
+     "112233445566778899"
+    ],
+    "tokenType": "bot",
+    "maxMessagesPerChannel": 1000,
+    "newestFirst": true
+   },
+   "keyOutput": [
+    "messageId",
+    "channelId",
+    "channelName",
+    "guildId",
+    "authorId",
+    "authorUsername",
+    "authorGlobalName",
+    "authorIsBot",
+    "content",
+    "timestamp"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "message-scraped",
+    "usd": 0.0003
+   },
+   "users30d": 1,
+   "leaveEmpty": [
+    "discordToken"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/discord-message-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-photos-scraper",
+   "title": "Facebook Photos Scraper",
+   "what": "Collect public Facebook Page photo galleries with pagination.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "startUrls",
+    "photoUrls",
+    "maxPhotos",
+    "maxPhotosPerPage",
+    "includeDetails",
+    "stopAtPhotoId",
+    "maxRequests"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://www.facebook.com/NASA"
+    ],
+    "maxPhotos": 100,
+    "maxPhotosPerPage": 50,
+    "includeDetails": false,
+    "maxRequests": 1500
+   },
+   "keyOutput": [
+    "photoId",
+    "photoUrl",
+    "sourceUrl",
+    "imageUrl",
+    "thumbnailUrl",
+    "width",
+    "height",
+    "altText",
+    "scrapedAt",
+    "caption"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "photo-scraped",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-photos-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-comments-scraper",
+   "title": "Instagram Comments Scraper — Posts & Reels, No Login",
+   "what": "Scrape public Instagram post and Reel comments from URLs: text, likes, time, commenter, reply count, mentions and hashtags.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "postUrls",
+    "startUrls",
+    "maxComments",
+    "maxPagesPerPost",
+    "initialCursor",
+    "outputMode",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.instagram.com/reel/DOq6eV6iIgD/"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.instagram.com/reel/DOq6eV6iIgD/"
+     }
+    ],
+    "maxComments": 100,
+    "maxPagesPerPost": 20,
+    "outputMode": "compact",
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "record_type",
+    "provider",
+    "input_url",
+    "post_url",
+    "shortcode",
+    "comment_id",
+    "text",
+    "created_at",
+    "comment_like_count",
+    "commenter_username"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-comment",
+    "usd": 0.0012
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/kuaishou-scraper",
+   "title": "Kuaishou Scraper: Videos, Users, Comments & Hot List",
+   "what": "Scrape Kuaishou (快手) videos by keyword or user, user search and profiles, video details by link, comments with replies, and the trending hot list.",
+   "subcategory": "kuaishou",
+   "keyInput": [
+    "mode",
+    "keywords",
+    "users",
+    "videos",
+    "maxResults",
+    "includeReplies",
+    "userVideoSort",
+    "userSort"
+   ],
+   "exampleInput": {
+    "mode": "searchVideos",
+    "keywords": [
+     "美食"
+    ],
+    "maxResults": 40,
+    "includeReplies": true,
+    "userVideoSort": "latest",
+    "userSort": "default"
+   },
+   "keyOutput": [
+    "recordType",
+    "rowId",
+    "sourceType",
+    "sourceInput",
+    "position",
+    "videoId",
+    "videoShortId",
+    "url",
+    "caption",
+    "hashtags"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page",
+    "usd": 0.075
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/kuaishou-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-engagers-scraper",
+   "title": "LinkedIn Post Engagers Scraper",
+   "what": "Get the people who commented on or reacted to public LinkedIn posts: names, profile URLs, headlines, comments and reaction types.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxEngagersPerPost",
+    "enrichProfiles",
+    "engagerTypes",
+    "maxPagesPerPost",
+    "headlineIncludeKeywords",
+    "headlineExcludeKeywords"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+    ],
+    "maxEngagersPerPost": 100,
+    "enrichProfiles": false,
+    "engagerTypes": "both",
+    "maxPagesPerPost": 5
+   },
+   "keyOutput": [
+    "engagerName",
+    "engagerProfileUrl",
+    "engagementType",
+    "commentText",
+    "commentPosition",
+    "postUrl",
+    "resolvedPostUrl",
+    "postId",
+    "postAuthorName",
+    "postAuthorUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "engager-found",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "playbooks": [
+    "linkedin-topic-engagers"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-engagers-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-reactions-scraper",
+   "title": "LinkedIn Post Reactions Scraper - Who Reacted",
+   "what": "Get the list of people who reacted to any public LinkedIn post: name, headline, profile link and reaction type.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "postUrls",
+    "mode",
+    "reactionTypes",
+    "maxReactorsPerPost",
+    "maxPosts",
+    "markRepeatReactors"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+    ],
+    "mode": "people",
+    "reactionTypes": [],
+    "maxReactorsPerPost": 100,
+    "maxPosts": 100,
+    "markRepeatReactors": false
+   },
+   "keyOutput": [
+    "recordType",
+    "targetKind",
+    "postUrl",
+    "postId",
+    "status",
+    "reactionTotal",
+    "commentCount",
+    "reactionsByType",
+    "reactorsReturned",
+    "reactorsFetched"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "reactor-profile-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-reactions-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-profile-reactions-scraper",
+   "title": "LinkedIn Profile Reactions Scraper",
+   "what": "Extract the posts a public LinkedIn profile reacted to (liked, celebrated, supported), with action type, post URL, author handle and text preview.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "maxReactionsPerProfile",
+    "maxResults",
+    "reactedFrom",
+    "reactedTo",
+    "reactionTypes",
+    "includeCommentLikes",
+    "postKeyword"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.linkedin.com/in/alex-morgan/"
+    ],
+    "maxReactionsPerProfile": 25,
+    "maxResults": 25,
+    "includeCommentLikes": true
+   },
+   "keyOutput": [
+    "profileUrl",
+    "profileHandle",
+    "profileName",
+    "reactionType",
+    "actionLabel",
+    "postUrl",
+    "postId",
+    "postAuthorHandle",
+    "postAuthorName",
+    "postTextPreview"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "reaction-scraped",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-profile-reactions-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-pins-scraper",
+   "title": "Pinterest Pins Scraper — Pin Details & Media",
+   "what": "Read exact public Pinterest pins from pin links, pin.it links or pin IDs.",
+   "subcategory": "pinterest pins",
+   "keyInput": [
+    "pinUrls",
+    "maxPins"
+   ],
+   "exampleInput": {
+    "pinUrls": [
+     "https://www.pinterest.com/pin/1125266656923168531/"
+    ],
+    "maxPins": 10
+   },
+   "keyOutput": [
+    "pinId",
+    "pinUrl",
+    "title",
+    "description",
+    "imageUrl",
+    "imageWidth",
+    "imageHeight",
+    "videoUrl",
+    "isVideo",
+    "saveCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "pin-scraped",
+    "usd": 0.0025
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-pins-scraper"
+  },
+  {
+   "actor": "khadinakbar/quora-scraper",
+   "title": "Quora Scraper",
+   "what": "Scrape Quora from a question, profile, space or topic URL, or a keyword, with the target type auto-detected.",
+   "subcategory": "quora",
+   "keyInput": [
+    "startUrls",
+    "maxItemsPerTarget"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://www.quora.com/What-is-the-best-way-to-learn-programming"
+    ],
+    "maxItemsPerTarget": 20
+   },
+   "keyOutput": [
+    "type",
+    "url",
+    "questionTitle",
+    "questionUrl",
+    "answerText",
+    "upvotes",
+    "views",
+    "createdAt",
+    "updatedAt",
+    "askedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "content-item",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "playbooks": [
+    "social-listening",
+    "keyword-to-page-plan"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/quora-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-archive-scraper",
+   "title": "Reddit Comment Search & Historical Archive Scraper",
+   "what": "Search Reddit comment text by keyword, even without a subreddit, and pull historical Reddit posts and comments by date, subreddit, user or post.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "subreddits",
+    "searchQueries",
+    "commentSearchQueries",
+    "postIds",
+    "usernames",
+    "startUrls",
+    "afterDate",
+    "beforeDate"
+   ],
+   "exampleInput": {
+    "subreddits": [
+     "MachineLearning"
+    ],
+    "searchQueries": [],
+    "commentSearchQueries": [],
+    "postIds": [],
+    "usernames": [],
+    "startUrls": [],
+    "afterDate": "2024-01-01",
+    "beforeDate": "2024-06-30"
+   },
+   "keyOutput": [
+    "type",
+    "documentId",
+    "chunkText",
+    "title",
+    "body",
+    "author",
+    "subreddit",
+    "score",
+    "numComments",
+    "createdAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "archived-item",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-archive-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-posts-scraper",
+   "title": "Reddit Posts Scraper — Subreddits, Search & Links",
+   "what": "Get Reddit posts from subreddit names, keyword searches and Reddit links in one form.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "subreddits",
+    "searchQueries",
+    "startUrls",
+    "sort",
+    "time",
+    "maxResults",
+    "includeComments",
+    "maxCommentsPerPost"
+   ],
+   "exampleInput": {
+    "subreddits": [
+     "programming"
+    ],
+    "searchQueries": [],
+    "startUrls": [],
+    "sort": "hot",
+    "time": "all",
+    "maxResults": 25,
+    "includeComments": false,
+    "maxCommentsPerPost": 20
+   },
+   "keyOutput": [
+    "title",
+    "author",
+    "subreddit",
+    "score",
+    "num_comments",
+    "flair",
+    "created_at",
+    "url",
+    "data_type"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-post",
+    "usd": 0.0018
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/sprinklr-alternative",
+   "title": "Reddit Conversation Monitor — Sprinklr Alternative",
+   "what": "Monitor public Reddit conversations for explicit brand or topic queries.",
+   "subcategory": "reddit",
+   "requiredInput": [
+    "watchQueries"
+   ],
+   "keyInput": [
+    "watchQueries",
+    "timeframe",
+    "sort",
+    "subreddits",
+    "onlyNewSinceLastRun",
+    "maxItems",
+    "excludeKeywords",
+    "responseFormat"
+   ],
+   "exampleInput": {
+    "watchQueries": [
+     "OpenAI"
+    ],
+    "timeframe": "week",
+    "sort": "new",
+    "subreddits": [],
+    "onlyNewSinceLastRun": false,
+    "maxItems": 50,
+    "excludeKeywords": [],
+    "responseFormat": "concise"
+   },
+   "keyOutput": [
+    "id",
+    "platform",
+    "title",
+    "text",
+    "matchedQueries",
+    "subreddit",
+    "author",
+    "publishedAt",
+    "sourceUrl",
+    "engagement"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "public-conversation-collected",
+    "usd": 0.003
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/sprinklr-alternative"
+  },
+  {
+   "actor": "khadinakbar/telegram-members-scraper",
+   "title": "Telegram Active Users Scraper",
+   "what": "Find active people in public Telegram groups and channels from the public preview.",
+   "subcategory": "telegram members",
+   "requiredInput": [
+    "groupUrls"
+   ],
+   "keyInput": [
+    "groupUrls",
+    "maxMembers",
+    "enrichProfiles",
+    "includeMentions",
+    "includeBots",
+    "includeChannels",
+    "activeInDays",
+    "minMessages"
+   ],
+   "exampleInput": {
+    "groupUrls": [
+     "https://t.me/designers"
+    ],
+    "maxMembers": 5,
+    "enrichProfiles": false,
+    "includeMentions": true,
+    "includeBots": false,
+    "includeChannels": false,
+    "activeInDays": 0,
+    "minMessages": 1
+   },
+   "keyOutput": [
+    "username",
+    "displayName",
+    "profileUrl",
+    "bio",
+    "photoUrl",
+    "isVerified",
+    "isBot",
+    "discoverySource",
+    "messagesSeen",
+    "lastActiveAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "member-found",
+    "usd": 0.003
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/telegram-members-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-comments-scraper",
+   "title": "TikTok Comments Scraper - Replies & Authors",
+   "what": "Scrape public TikTok video comments with replies, authors, likes, timestamps, pinned status, language and source video URL.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "postURLs",
+    "maxCommentsPerPost",
+    "maxTotalComments",
+    "includeReplies",
+    "maxRepliesPerComment",
+    "maxPagesPerPost",
+    "maxReplyPagesPerComment",
+    "minLikes"
+   ],
+   "exampleInput": {
+    "postURLs": [
+     "https://www.tiktok.com/@stoolpresidente/video/7623818255903329566"
+    ],
+    "maxCommentsPerPost": 10,
+    "maxTotalComments": 100,
+    "includeReplies": true,
+    "maxRepliesPerComment": 5,
+    "maxPagesPerPost": 5,
+    "maxReplyPagesPerComment": 3,
+    "minLikes": 0
+   },
+   "keyOutput": [
+    "comment_id",
+    "video_id",
+    "video_url",
+    "text",
+    "author_username",
+    "author_profile_url",
+    "author_nickname",
+    "author_id",
+    "author_sec_uid",
+    "author_avatar_url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment",
+    "usd": 0.0012
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-profile-mention-scraper",
+   "title": "TikTok Profile Mention Scraper — Who @Tagged This Creator",
+   "what": "Find public TikTok videos that @mention a profile.",
+   "subcategory": "tiktok",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "maxResultsPerProfile",
+    "maxSearchPages",
+    "onlyVerifiedMentions",
+    "onlyVideosNewerThan",
+    "includeAuthorStats"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "gymshark"
+    ],
+    "maxResultsPerProfile": 3,
+    "maxSearchPages": 5,
+    "onlyVerifiedMentions": true,
+    "includeAuthorStats": true
+   },
+   "keyOutput": [
+    "videoId",
+    "videoUrl",
+    "caption",
+    "createTime",
+    "diggCount",
+    "commentCount",
+    "shareCount",
+    "playCount",
+    "collectCount",
+    "coverUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "mention-found",
+    "usd": 0.0035
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-profile-mention-scraper"
+  },
+  {
+   "actor": "khadinakbar/truth-social-all-in-one-scraper",
+   "title": "Truth Social Scraper - Posts and Profiles",
+   "what": "Get public Truth Social posts and profiles by account or link: text, likes, re-truths, replies, media, pinned and edited flags, engagement rate and stock tickers.",
+   "subcategory": "truth social",
+   "keyInput": [
+    "query",
+    "startUrls",
+    "mode",
+    "maxResults",
+    "maxPostsPerAccount",
+    "sinceDate",
+    "untilDate",
+    "includeReplies"
+   ],
+   "exampleInput": {
+    "query": "realDonaldTrump",
+    "startUrls": [],
+    "mode": "auto",
+    "maxResults": 50,
+    "includeReplies": false
+   },
+   "keyOutput": [
+    "type",
+    "id",
+    "url",
+    "content",
+    "contentHtml",
+    "createdAt",
+    "language",
+    "authorUsername",
+    "authorDisplayName",
+    "authorId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.0035
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/truth-social-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-community-members-scraper",
+   "title": "X Community Members Scraper",
+   "what": "Scrape X (Twitter) Community members and community profiles, with handles, bios, followers, rules and creator.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "communities"
+   ],
+   "keyInput": [
+    "communities",
+    "includeActiveMembers",
+    "maxMembersPerCommunity",
+    "minFollowers",
+    "verifiedOnly",
+    "bioKeywords",
+    "includeFeaturedMembers",
+    "includeModerators"
+   ],
+   "exampleInput": {
+    "communities": [
+     "https://x.com/i/communities/1699807431709041070"
+    ],
+    "includeActiveMembers": true,
+    "maxMembersPerCommunity": 50,
+    "minFollowers": 0,
+    "verifiedOnly": false,
+    "includeFeaturedMembers": true,
+    "includeModerators": true
+   },
+   "keyOutput": [
+    "recordType",
+    "inputCommunity",
+    "communityId",
+    "communityUrl",
+    "name",
+    "description",
+    "memberCount",
+    "createdAt",
+    "isNsfw",
+    "joinPolicy"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "member-found",
+    "usd": 0.0012
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-community-members-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-following-scraper",
+   "title": "X (Twitter) Following Scraper - Accounts a User Follows",
+   "what": "Export the accounts a public X (Twitter) user follows, for one or many handles per run.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "usernames",
+    "startUrls",
+    "maxFollowingPerUser",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "natgeo"
+    ],
+    "startUrls": [
+     {
+      "url": "https://x.com/natgeo"
+     }
+    ],
+    "maxFollowingPerUser": 200,
+    "maxResults": 0
+   },
+   "keyOutput": [
+    "username",
+    "display_name",
+    "bio",
+    "follower_count",
+    "following_count",
+    "verified",
+    "is_blue_verified",
+    "location",
+    "website",
+    "created_at"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "following-found",
+    "usd": 0.0003
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-following-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-list-scraper",
+   "title": "X (Twitter) List Scraper — Members & Tweets",
+   "what": "Scrape X (Twitter) List members and timeline tweets by List URL or ID.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "lists"
+   ],
+   "keyInput": [
+    "lists",
+    "mode",
+    "maxMembersPerList",
+    "maxTweetsPerList",
+    "minFollowers",
+    "verifiedOnly",
+    "excludeRetweets",
+    "excludeReplies"
+   ],
+   "exampleInput": {
+    "lists": [
+     "https://x.com/i/lists/1130857490764091392"
+    ],
+    "mode": "both",
+    "maxMembersPerList": 25,
+    "maxTweetsPerList": 25,
+    "minFollowers": 0,
+    "verifiedOnly": false,
+    "excludeRetweets": false,
+    "excludeReplies": false
+   },
+   "keyOutput": [
+    "recordType",
+    "relation",
+    "inputList",
+    "listId",
+    "listUrl",
+    "userId",
+    "username",
+    "name",
+    "bio",
+    "location"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "member-found",
+    "usd": 0.0016
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-list-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-media-scraper",
+   "title": "X (Twitter) Media Scraper & Downloader",
+   "what": "Download photos, videos and GIFs from X (Twitter) tweets and profiles, with direct media URLs, author and metrics.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "handles",
+    "tweetUrls",
+    "searchQueries",
+    "maxItems",
+    "maxItemsPerInput",
+    "mediaTypes",
+    "sinceDate",
+    "untilDate"
+   ],
+   "exampleInput": {
+    "handles": [
+     "NASA"
+    ],
+    "maxItems": 20,
+    "mediaTypes": [
+     "photo",
+     "video",
+     "animated_gif"
+    ]
+   },
+   "keyOutput": [
+    "tweetUrl",
+    "tweetId",
+    "author",
+    "authorHandle",
+    "authorVerified",
+    "tweetText",
+    "tweetDate",
+    "tweetDateIso",
+    "language",
+    "hashtags"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "media-found",
+    "usd": 0.004
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-media-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-retweeters-scraper",
+   "title": "X (Twitter) Retweeters Scraper",
+   "what": "Scrape who retweeted any public X (Twitter) post: retweeter username, display name, bio, followers and verification status.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "tweetUrls",
+    "tweetIds",
+    "maxRetweetersPerTweet"
+   ],
+   "exampleInput": {
+    "tweetUrls": [
+     "https://x.com/NASA/status/1842633697437560908"
+    ],
+    "tweetIds": [
+     "1895656695831191692"
+    ],
+    "maxRetweetersPerTweet": 500
+   },
+   "keyOutput": [
+    "username",
+    "display_name",
+    "bio",
+    "follower_count",
+    "following_count",
+    "is_blue_verified",
+    "profile_url",
+    "tweet_url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "retweeter-found",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-retweeters-scraper"
+  },
+  {
+   "actor": "khadinakbar/xiaohongshu-user-profile-scraper",
+   "title": "Xiaohongshu (RedNote) User Profile Scraper",
+   "what": "Scrape public Xiaohongshu (RedNote) user profiles from URLs, share links or user IDs, with nickname, Red ID, bio, followers, likes, IP location and verification.",
+   "subcategory": "xiaohongshu user profile",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "exactCounts",
+    "includePosts",
+    "maxPostsPerProfile",
+    "maxProfiles"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.xiaohongshu.com/user/profile/65c381340000000011014d37"
+    ],
+    "exactCounts": false,
+    "includePosts": false,
+    "maxPostsPerProfile": 21,
+    "maxProfiles": 1
+   },
+   "keyOutput": [
+    "inputProfile",
+    "userId",
+    "redId",
+    "profileUrl",
+    "shareUrl",
+    "nickname",
+    "bio",
+    "gender",
+    "genderCode",
+    "ipLocation"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.01
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/xiaohongshu-user-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/beehiiv-newsletter-scraper",
+   "title": "Beehiiv Newsletter Scraper",
+   "what": "Scrape Beehiiv newsletters for posts, authors and newsletter metadata to support content discovery.",
+   "subcategory": "beehiiv newsletter",
+   "keyInput": [
+    "publicationUrls",
+    "postUrls",
+    "scrapeMode",
+    "maxPostsPerPublication",
+    "maxResults",
+    "publishedAfter",
+    "publishedBefore",
+    "titleKeyword"
+   ],
+   "exampleInput": {
+    "publicationUrls": [
+     {
+      "url": "https://aibreakfast.beehiiv.com"
+     }
+    ],
+    "scrapeMode": "metadata_posts",
+    "maxPostsPerPublication": 10,
+    "maxResults": 20
+   },
+   "keyOutput": [
+    "record_type",
+    "publication_url",
+    "publication_name",
+    "description",
+    "logo_url",
+    "cover_image_url",
+    "social_links",
+    "subscriber_claim",
+    "keywords",
+    "post_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-item",
+    "usd": 0.0015
+   },
+   "playbooks": [
+    "podcast-newsletter-sponsor-finder"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/beehiiv-newsletter-scraper"
+  },
+  {
+   "actor": "khadinakbar/brandwatch-alternative",
+   "title": "Brand vs Competitor Mention Monitor",
+   "what": "Compare your brand with up to five competitors across news, Reddit, Hacker News, YouTube and your own feeds.",
+   "subcategory": "brandwatch alternative",
+   "requiredInput": [
+    "brandName"
+   ],
+   "keyInput": [
+    "brandName",
+    "competitors",
+    "brandAliases",
+    "sources",
+    "lookbackDays",
+    "maxResults",
+    "onlyNewMentions",
+    "monitorName"
+   ],
+   "exampleInput": {
+    "brandName": "Figma",
+    "competitors": [
+     "Canva"
+    ],
+    "brandAliases": [],
+    "sources": [
+     "news",
+     "reddit",
+     "hackerNews"
+    ],
+    "lookbackDays": 7,
+    "maxResults": 20,
+    "onlyNewMentions": false,
+    "monitorName": "weekly design tools"
+   },
+   "keyOutput": [
+    "recordType",
+    "id",
+    "subject",
+    "brandName",
+    "matchedTerms",
+    "alsoMentions",
+    "source",
+    "contentType",
+    "title",
+    "text"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "mention-observed",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/brandwatch-alternative"
+  },
+  {
+   "actor": "khadinakbar/discord-member-scraper",
+   "title": "Discord Member & Role Audit: Roster Export via Your Own Bot",
+   "what": "Export your Discord server members with roles, powerful permissions, join dates and new joiners using your own bot.",
+   "subcategory": "discord member",
+   "requiredInput": [
+    "guildId"
+   ],
+   "keyInput": [
+    "guildId",
+    "confirmOwnServer",
+    "maxMembers",
+    "includeRoleNames",
+    "roleFilter",
+    "excludeBots",
+    "joinedAfter",
+    "joinedBefore"
+   ],
+   "exampleInput": {
+    "guildId": "974519864045756446",
+    "confirmOwnServer": false,
+    "maxMembers": 100,
+    "includeRoleNames": true,
+    "roleFilter": [],
+    "excludeBots": false
+   },
+   "keyOutput": [
+    "recordType",
+    "userId",
+    "username",
+    "globalName",
+    "displayName",
+    "nickname",
+    "isBot",
+    "avatarUrl",
+    "badges",
+    "accountCreatedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "member-scraped",
+    "usd": 0.0008
+   },
+   "leaveEmpty": [
+    "botToken"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/discord-member-scraper"
+  },
+  {
+   "actor": "khadinakbar/discord-server-scraper",
+   "title": "Discord Server Structure & Permissions Audit",
+   "what": "Export a Discord server with your bot token, including messages, members, channels, roles and full structure.",
+   "subcategory": "discord server",
+   "keyInput": [
+    "serverId",
+    "confirmOwnServer",
+    "inviteCode",
+    "sections",
+    "staleChannelDays",
+    "maxRecords"
+   ],
+   "exampleInput": {
+    "serverId": "613425648685547541",
+    "confirmOwnServer": false,
+    "inviteCode": "discord-developers",
+    "sections": [
+     "channels",
+     "roles",
+     "emojis"
+    ],
+    "staleChannelDays": 90,
+    "maxRecords": 500
+   },
+   "keyOutput": [
+    "recordType",
+    "id",
+    "name",
+    "channelType",
+    "everyoneCanView",
+    "everyoneCanWrite",
+    "daysSinceActivity",
+    "dangerousPowers",
+    "severity",
+    "text"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "structure-record",
+    "usd": 0.0006
+   },
+   "leaveEmpty": [
+    "botToken"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/discord-server-scraper"
+  },
+  {
+   "actor": "khadinakbar/douyin-hot-search-scraper",
+   "title": "Douyin Hot Search Scraper - 抖音热榜 Trending Topics",
+   "what": "Scrape Douyin (抖音) hot search: 7 live boards (hot, seeding, entertainment, social, challenge, rising, city) with rank, hot value, videos, cover and time.",
+   "subcategory": "douyin hot search",
+   "keyInput": [
+    "boards",
+    "maxResultsPerBoard",
+    "keyword",
+    "timeWindow",
+    "videoList",
+    "contentCategory",
+    "topicCategory",
+    "city"
+   ],
+   "exampleInput": {
+    "boards": [
+     "hotspot"
+    ],
+    "maxResultsPerBoard": 20,
+    "timeWindow": "24h",
+    "videoList": "all"
+   },
+   "keyOutput": [
+    "type",
+    "board",
+    "rank",
+    "position",
+    "maxRank",
+    "word",
+    "hotValue",
+    "viewCount",
+    "videoCount",
+    "discussVideoCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "hot-topic",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/douyin-hot-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/douyin-profile-scraper",
+   "title": "Douyin Profile Scraper",
+   "what": "Scrape public Douyin (抖音) creator profiles by profile link, v.douyin.com share link or sec_user_id.",
+   "subcategory": "douyin profile",
+   "requiredInput": [
+    "profileInputs"
+   ],
+   "keyInput": [
+    "profileInputs",
+    "includeRecentPosts",
+    "maxPostsPerProfile",
+    "maxProfiles"
+   ],
+   "exampleInput": {
+    "profileInputs": [
+     "https://www.douyin.com/user/MS4wLjABAAAAzr7yuba3gH6NHHWt-s-jxOu2TbAfMVU7eG6rXGHn3-U"
+    ],
+    "includeRecentPosts": false,
+    "maxPostsPerProfile": 20,
+    "maxProfiles": 25
+   },
+   "keyOutput": [
+    "itemType",
+    "input",
+    "secUserId",
+    "uid",
+    "shortId",
+    "nickname",
+    "signature",
+    "avatarUrl",
+    "profileUrl",
+    "followerCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.007
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/douyin-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-comments-scraper",
+   "title": "Facebook Comments Scraper — Posts & Reels",
+   "what": "Scrape public comments from Facebook post and reel URLs into clean records with author, text, timestamps, reactions and reply counts.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "postUrls",
+    "maxComments",
+    "maxCommentsPerPost",
+    "includeReactionBreakdown",
+    "url",
+    "commentView",
+    "commentsNewerThan",
+    "onlyNewComments"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.facebook.com/reel/753347914167361"
+    ],
+    "maxComments": 100,
+    "maxCommentsPerPost": 100,
+    "includeReactionBreakdown": false,
+    "url": "https://www.facebook.com/reel/753347914167361",
+    "commentView": "mostRelevant",
+    "commentsNewerThan": "7 days",
+    "onlyNewComments": false
+   },
+   "keyOutput": [
+    "postUrl",
+    "commentId",
+    "text",
+    "authorName",
+    "authorId",
+    "authorGender",
+    "createdAt",
+    "replyCount",
+    "reactionCount",
+    "reactions"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-hashtag-scraper",
+   "title": "Facebook Hashtag Scraper - Ad Library Search by Hashtag",
+   "what": "Search Meta Ad Library by hashtag and get matching ads, advertisers, creative assets, delivery details and landing pages.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "hashtags"
+   ],
+   "keyInput": [
+    "hashtags",
+    "maxResultsPerHashtag",
+    "countries",
+    "status",
+    "mediaType",
+    "searchType",
+    "sortBy",
+    "startDate"
+   ],
+   "exampleInput": {
+    "hashtags": [
+     "#blackfriday",
+     "#skincare"
+    ],
+    "maxResultsPerHashtag": 50,
+    "countries": [
+     "US"
+    ],
+    "status": "ACTIVE",
+    "mediaType": "ALL",
+    "searchType": "keyword_unordered",
+    "sortBy": "total_impressions",
+    "startDate": "2026-01-01"
+   },
+   "keyOutput": [
+    "recordType",
+    "inputHashtag",
+    "query",
+    "resultIndex",
+    "adArchiveId",
+    "adLibraryUrl",
+    "pageId",
+    "pageName",
+    "pageProfileUrl",
+    "isActive"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-found",
+    "usd": 0.0008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-hashtag-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-search-scraper",
+   "title": "Facebook Search Scraper",
+   "what": "Search Facebook by keyword across Events, Marketplace and the Ad Library (ads and advertisers) in one Actor.",
+   "subcategory": "facebook",
+   "requiredInput": [
+    "query"
+   ],
+   "keyInput": [
+    "query",
+    "searchType",
+    "maxResults",
+    "location",
+    "country",
+    "adStatus",
+    "adType"
+   ],
+   "exampleInput": {
+    "query": "coffee",
+    "searchType": "ads",
+    "maxResults": 50,
+    "location": "Austin, TX",
+    "country": "US",
+    "adStatus": "ACTIVE",
+    "adType": "ALL"
+   },
+   "keyOutput": [
+    "searchType",
+    "resultType",
+    "query",
+    "position",
+    "id",
+    "url",
+    "title",
+    "imageUrl",
+    "startTime",
+    "startTimestamp"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-found",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-forums-search-scraper",
+   "title": "Google Forums Search Scraper — Public Discussions",
+   "what": "Scrape Google's Forums tab: public discussion threads from Reddit, Quora, Stack Overflow and other forums, with community, comment and answer counts, dates, snippets, related threads and an agentSummary per row.",
+   "subcategory": "google forums search",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "countryCode",
+    "languageCode",
+    "device",
+    "maxResultsPerQuery",
+    "dateRange",
+    "includeAnswerPreviews",
+    "includeDomains"
+   ],
+   "exampleInput": {
+    "queries": [
+     "best project management software",
+     "how to learn javascript"
+    ],
+    "countryCode": "us",
+    "languageCode": "en",
+    "device": "desktop",
+    "maxResultsPerQuery": 20,
+    "dateRange": "anytime",
+    "includeAnswerPreviews": true,
+    "includeDomains": []
+   },
+   "keyOutput": [
+    "query",
+    "effectiveQuery",
+    "position",
+    "title",
+    "url",
+    "displayedUrl",
+    "domain",
+    "source",
+    "date",
+    "snippet"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "forum-search-page",
+    "usd": 0.01
+   },
+   "playbooks": [
+    "social-listening"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-forums-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/hacker-news-scraper",
+   "title": "Hacker News Scraper: Stories, Comments & Who Is Hiring Jobs",
+   "what": "Scrape Hacker News: front page lists (top, new, best, Ask, Show, jobs), story and comment search with date, points and comment filters, every comment of a story, user profiles, and the monthly Who is hiring thread as clean job rows.",
+   "subcategory": "hacker news",
+   "keyInput": [
+    "mode",
+    "maxItems",
+    "list",
+    "query",
+    "contentType",
+    "sortBy",
+    "dateFrom",
+    "dateTo"
+   ],
+   "exampleInput": {
+    "mode": "front-page",
+    "maxItems": 100,
+    "list": "top",
+    "query": "CRM",
+    "contentType": "story",
+    "sortBy": "relevance"
+   },
+   "keyOutput": [
+    "rowType",
+    "id",
+    "hnId",
+    "hnUrl",
+    "title",
+    "url",
+    "domain",
+    "author",
+    "points",
+    "commentsCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "item",
+    "usd": 0.0002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/hacker-news-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-location-posts-scraper",
+   "title": "Instagram Location Posts Scraper",
+   "what": "Get public Instagram posts geotagged at any place, or its local creators, by place name, location ID or URL: caption, owner, likes, date, media.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "locationUrls",
+    "locationIds",
+    "locationQueries",
+    "placesPerQuery",
+    "outputMode",
+    "creatorsPerPlace",
+    "feed",
+    "maxPostsPerTarget"
+   ],
+   "exampleInput": {
+    "locationUrls": [
+     "https://www.instagram.com/explore/locations/212988663/times-square-new-york-city/"
+    ],
+    "placesPerQuery": 1,
+    "outputMode": "posts",
+    "creatorsPerPlace": 20,
+    "feed": "recent",
+    "maxPostsPerTarget": 3
+   },
+   "keyOutput": [
+    "id",
+    "shortcode",
+    "url",
+    "post_type",
+    "caption",
+    "hashtags",
+    "mentions",
+    "accessibility_caption",
+    "like_count",
+    "comment_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-post",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-location-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-post-details-scraper",
+   "title": "Instagram Post and Reel Details API",
+   "what": "Get a public Instagram post or Reel by URL with caption, author, likes, comments, Instagram views, media.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxPosts",
+    "includeCommentsPreview",
+    "maxCommentsPreview",
+    "outputMode",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.instagram.com/p/DLNsnpUTdVS/"
+    ],
+    "maxPosts": 10,
+    "includeCommentsPreview": true,
+    "maxCommentsPreview": 10,
+    "outputMode": "full",
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "postInput",
+    "postUrl",
+    "postId",
+    "shortcode",
+    "postKind",
+    "caption",
+    "captionIsEdited",
+    "publishedAt",
+    "takenAtTimestamp",
+    "authorUsername"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-post-details-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-post-engagers-scraper",
+   "title": "Instagram Post Engagers Scraper",
+   "what": "Extract Instagram post engagers from public post and Reel URLs: commenter usernames, profile URLs, comments and optional follower enrichment.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "postUrls",
+    "startUrls",
+    "maxEngagersPerPost",
+    "maxPagesPerPost",
+    "initialCursor",
+    "enrichProfiles",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.instagram.com/reel/DOq6eV6iIgD/"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.instagram.com/reel/DOq6eV6iIgD/"
+     }
+    ],
+    "maxEngagersPerPost": 100,
+    "maxPagesPerPost": 20,
+    "enrichProfiles": false,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "record_type",
+    "provider",
+    "post_url",
+    "engager_username",
+    "engager_profile_url",
+    "comment_text",
+    "comment_created_at",
+    "enriched"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "engager-found",
+    "usd": 0.008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-post-engagers-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-profile-stats-scraper",
+   "title": "Instagram Profile Stats Scraper",
+   "what": "Bulk-scrape public Instagram follower, following and post counts from usernames, @handles or profile URLs.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "deduplicate",
+    "maxItems",
+    "maxRequestRetries",
+    "requestTimeoutSecs"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "natgeo",
+     "@nasa",
+     "https://www.instagram.com/instagram/"
+    ],
+    "deduplicate": true,
+    "maxItems": 500,
+    "maxRequestRetries": 2
+   },
+   "keyOutput": [
+    "input",
+    "username",
+    "profileUrl",
+    "followersCount",
+    "followingCount",
+    "postsCount",
+    "isPrivate",
+    "isVerified"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-stats-scraped",
+    "usd": 0.0035
+   },
+   "role": true,
+   "playbooks": [
+    "creator-vetting-report",
+    "social-presence-competitor-audit"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-profile-stats-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-tagged-posts-scraper",
+   "title": "Instagram Tagged Posts Scraper – Posts a Profile Is Tagged In",
+   "what": "Get public Instagram posts where a profile is tagged, newest first.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "usernames",
+    "userIds",
+    "maxPostsPerProfile",
+    "maxTotalItems",
+    "onlyPostsNewerThan",
+    "includeRawData",
+    "includeCoTaggedAccounts",
+    "onlyNewSinceLastRun"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "gymshark"
+    ],
+    "maxPostsPerProfile": 12,
+    "includeRawData": false,
+    "includeCoTaggedAccounts": false,
+    "onlyNewSinceLastRun": false
+   },
+   "keyOutput": [
+    "id",
+    "shortcode",
+    "url",
+    "post_type",
+    "caption",
+    "hashtags",
+    "mentions",
+    "like_count",
+    "comment_count",
+    "video_view_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tagged-post-scraped",
+    "usd": 0.0018
+   },
+   "playbooks": [
+    "hashtag-brand-tag-lookalike-creators"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-tagged-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/journalist-request-finder",
+   "title": "Journalist Request Finder: #JournoRequest & HARO",
+   "what": "Finds fresh journalist source requests in one list: #journorequest posts on X, Bluesky and Mastodon plus SourceBottle call-outs.",
+   "subcategory": "journalist request finder",
+   "keyInput": [
+    "topics",
+    "postedWithinHours",
+    "maxItems",
+    "sources",
+    "sourceBottleEditions",
+    "excludeWords"
+   ],
+   "exampleInput": {
+    "postedWithinHours": 48,
+    "maxItems": 50,
+    "sources": [
+     "x",
+     "sourcebottle",
+     "bluesky"
+    ],
+    "sourceBottleEditions": [
+     "AU",
+     "NZ",
+     "UK"
+    ],
+    "onlyWithEmail": false,
+    "includeClosed": false
+   },
+   "keyOutput": [
+    "id",
+    "type",
+    "source",
+    "url",
+    "title",
+    "text",
+    "outlet",
+    "requesterName"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "journalist-request",
+    "usd": 0.0016
+   },
+   "role": true,
+   "playbooks": [
+    "digital-pr-journalist-requests"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/journalist-request-finder"
+  },
+  {
+   "actor": "khadinakbar/lemon8-scraper",
+   "title": "Lemon8 Scraper: Posts, Hashtags, Comments & Profiles",
+   "what": "Scrape Lemon8 (US) posts by keyword or hashtag, full post details by link, comments with replies, user profiles with their posts, followers, following and trending keywords.",
+   "subcategory": "lemon8",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "searchQueries",
+    "searchType",
+    "hashtags",
+    "postUrls",
+    "users",
+    "includeReplies",
+    "includeUserPosts"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "searchQueries": [
+     "skincare routine"
+    ],
+    "searchType": "posts",
+    "includeReplies": true,
+    "includeUserPosts": true
+   },
+   "keyOutput": [
+    "rowId",
+    "recordType",
+    "sourceInput",
+    "position",
+    "lookupStatus",
+    "dataRoute",
+    "postId",
+    "detailLevel",
+    "url",
+    "postType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/lemon8-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-batch-profile-posts-scraper",
+   "title": "LinkedIn Batch Profile Posts Scraper",
+   "what": "Scrape recent public LinkedIn posts from a batch of person profiles for ABM monitoring, thought-leader cadence and competitor content research.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "windowDays",
+    "rankBy",
+    "monitorName",
+    "authoredOnly",
+    "topPostsCount",
+    "maxProfiles"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.linkedin.com/in/alex-morgan/",
+     "https://www.linkedin.com/in/alex-morgan/",
+     "https://www.linkedin.com/in/alex-morgan/"
+    ],
+    "windowDays": "30",
+    "rankBy": "engagement",
+    "authoredOnly": true,
+    "topPostsCount": 3,
+    "maxProfiles": 2000
+   },
+   "keyOutput": [
+    "profileUrl",
+    "profileHandle",
+    "name",
+    "headline",
+    "status",
+    "error",
+    "dataDepth",
+    "rank",
+    "rankedProfiles",
+    "rankBy"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scorecard",
+    "usd": 0.018
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-batch-profile-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-comment-replies-reactions-scraper",
+   "title": "LinkedIn Comment Replies & Reactions Scraper",
+   "what": "Extract LinkedIn comments, nested replies when public data includes them, and post reaction counts from post or comment URLs.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "startUrls",
+    "maxComments",
+    "includeReplies",
+    "maxRepliesPerComment",
+    "enrichProfiles",
+    "includeRawData",
+    "includeReactors"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+     }
+    ],
+    "maxComments": 10,
+    "includeReplies": true,
+    "maxRepliesPerComment": 25,
+    "enrichProfiles": false,
+    "includeRawData": false,
+    "includeReactors": false
+   },
+   "keyOutput": [
+    "recordType",
+    "inputUrl",
+    "postUrl",
+    "postId",
+    "requestedCommentUrn",
+    "postAuthorName",
+    "postAuthorUrl",
+    "postPublishedAt",
+    "postTextPreview",
+    "postLikeCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-comment-replies-reactions-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-comments-scraper",
+   "title": "LinkedIn Comments Scraper - [✅ No Cookies]",
+   "what": "Extract public LinkedIn post comments and replies with structured author, text, reaction, reply, provider, and run summary fields.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "startUrls",
+    "postUrls",
+    "maxComments",
+    "includeReplies",
+    "maxRepliesPerComment",
+    "metadataOnly",
+    "maxCommentsPerPost",
+    "postedLimit"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+     }
+    ],
+    "postUrls": [],
+    "maxComments": 100,
+    "includeReplies": false,
+    "maxRepliesPerComment": 25,
+    "metadataOnly": false,
+    "maxCommentsPerPost": 0,
+    "postedLimit": "any"
+   },
+   "keyOutput": [
+    "recordType",
+    "postUrl",
+    "postId",
+    "postText",
+    "postAuthorName",
+    "commentId",
+    "commentUrl",
+    "parentCommentId",
+    "threadLevel",
+    "text"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-fresh-profile-data-scraper",
+   "title": "LinkedIn Fresh Profile Data Scraper",
+   "what": "Scrape public LinkedIn profile data from profile URLs or handles: name, about, location, followers, affiliated organizations, education, articles and recent posts, with optional company-page enrichment.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "profileUrls"
+   ],
+   "keyInput": [
+    "profileUrls",
+    "maxProfiles",
+    "enrichCompany",
+    "outputMode",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.linkedin.com/in/alex-morgan/"
+    ],
+    "maxProfiles": 10,
+    "enrichCompany": false,
+    "outputMode": "full",
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "profileInput",
+    "profileUrl",
+    "publicId",
+    "fullName",
+    "firstName",
+    "lastName",
+    "about",
+    "location",
+    "currentCompanyName",
+    "currentCompanyUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.0115
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-fresh-profile-data-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-comments-engagements-scraper",
+   "title": "LinkedIn Post Comments & Engagements Scraper",
+   "what": "Paste public LinkedIn post or article URLs to get each visible comment (text, commenter name, profile URL) plus one engagement summary per post with likes, reactions, comments and shares.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxPosts",
+    "maxCommentsPerPost",
+    "outputMode",
+    "dedupeComments",
+    "includeReplies",
+    "maxRepliesPerComment",
+    "postedLimit"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/posts/shopify_you-can-now-spin-up-a-shopify-store-with-activity-7468347509124313090-gEpI"
+    ],
+    "maxPosts": 50,
+    "maxCommentsPerPost": 100,
+    "outputMode": "both",
+    "dedupeComments": true,
+    "includeReplies": false,
+    "maxRepliesPerComment": 25,
+    "postedLimit": "any"
+   },
+   "keyOutput": [
+    "recordType",
+    "postUrl",
+    "resolvedPostUrl",
+    "postId",
+    "postTitle",
+    "postText",
+    "datePublished",
+    "postAuthorName",
+    "postAuthorUrl",
+    "postAuthorFollowers"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-comments-engagements-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-profile-comments-scraper",
+   "title": "LinkedIn Profile Comments Scraper",
+   "what": "Give a LinkedIn profile URL and get the commenters on that person's recent posts, with name, headline, profile URL, comment text and reactions.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "maxPostsPerProfile",
+    "maxCommentsPerPost",
+    "maxResults",
+    "outputMode",
+    "dedupeComments",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.linkedin.com/pulse/being-father-has-made-me-better-leader-vice-versa-austen-allred/"
+     }
+    ],
+    "maxPostsPerProfile": 5,
+    "maxCommentsPerPost": 50,
+    "maxResults": 1000,
+    "outputMode": "comments",
+    "dedupeComments": true,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "recordType",
+    "sourceType",
+    "sourceProfileUrl",
+    "sourceProfileName",
+    "postUrl",
+    "resolvedPostUrl",
+    "postId",
+    "postTitle",
+    "postText",
+    "datePublished"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-profile-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-services-search-scraper",
+   "title": "LinkedIn Services Search Scraper",
+   "what": "Search LinkedIn service providers by keyword and location.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "keywords"
+   ],
+   "keyInput": [
+    "keywords",
+    "locations",
+    "maxResults",
+    "maxResultsPerSearch",
+    "findEmails"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "bookkeeping"
+    ],
+    "locations": [
+     "London"
+    ],
+    "maxResults": 20,
+    "maxResultsPerSearch": 1000,
+    "findEmails": false
+   },
+   "keyOutput": [
+    "id",
+    "name",
+    "headline",
+    "location",
+    "services",
+    "servicesCount",
+    "serviceMatch",
+    "summary",
+    "servicePageUrl",
+    "profileUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "provider-scraped",
+    "usd": 0.0019
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-services-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-boards-scraper",
+   "title": "Pinterest Boards Scraper — User Board Lists & Pins",
+   "what": "Scrape Pinterest boards by board URL or username.",
+   "subcategory": "pinterest boards",
+   "keyInput": [
+    "startUrls",
+    "usernames",
+    "mode",
+    "maxPinsPerBoard",
+    "maxBoardsPerUser",
+    "includeBoardPins",
+    "onlyWithOutboundLink"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://www.pinterest.com/nike/back-to-school/",
+     "https://www.pinterest.com/etsy/"
+    ],
+    "usernames": [],
+    "mode": "auto",
+    "maxPinsPerBoard": 50,
+    "maxBoardsPerUser": 50,
+    "includeBoardPins": false,
+    "onlyWithOutboundLink": false
+   },
+   "keyOutput": [
+    "dataType",
+    "board_id",
+    "name",
+    "description",
+    "board_url",
+    "pin_count",
+    "follower_count",
+    "section_count",
+    "cover_image_url",
+    "owner_username"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "pin-scraped",
+    "usd": 0.0025
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-boards-scraper"
+  },
+  {
+   "actor": "khadinakbar/pipixia-scraper",
+   "title": "Pipixia Scraper: Posts, Comments, Hashtags & Hot Lists",
+   "what": "Scrape Pipixia (皮皮虾) posts by keyword, hashtag or user, post details by link, comments, user profiles, following lists, hot boards and hot search words.",
+   "subcategory": "pipixia",
+   "keyInput": [
+    "mode",
+    "searchQueries",
+    "searchType",
+    "hashtags",
+    "hashtagSort",
+    "users",
+    "posts",
+    "maxItems"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "searchQueries": [
+     "搞笑"
+    ],
+    "searchType": "all",
+    "hashtagSort": "hot",
+    "maxItems": 50
+   },
+   "keyOutput": [
+    "rowId",
+    "recordType",
+    "mode",
+    "sourceInput",
+    "position",
+    "lookupStatus",
+    "id",
+    "url",
+    "postType",
+    "title"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pipixia-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-comments-scraper",
+   "title": "Reddit Comments Scraper",
+   "what": "Get all comments and replies from Reddit threads or a user's comment history.",
+   "subcategory": "reddit",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "mode",
+    "maxComments",
+    "sort",
+    "includeReplies",
+    "maxDepth",
+    "responseFormat",
+    "filterCommentsByKeyword"
+   ],
+   "exampleInput": {
+    "queries": [
+     "r/technology"
+    ],
+    "mode": "auto",
+    "maxComments": 1,
+    "sort": "top",
+    "includeReplies": true,
+    "maxDepth": 10,
+    "responseFormat": "concise",
+    "filterCommentsByKeyword": false
+   },
+   "keyOutput": [
+    "commentId",
+    "fullId",
+    "parentId",
+    "postId",
+    "subreddit",
+    "postTitle",
+    "postUrl",
+    "author",
+    "body",
+    "score"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-scraped",
+    "usd": 0.0013
+   },
+   "leaveEmpty": [
+    "redditClientId",
+    "redditClientSecret"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-comments-search-scraper",
+   "title": "Reddit Comments Search Scraper",
+   "what": "Search public Reddit comments by keyword and get clean, structured records for social listening and research.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "queries",
+    "subreddits",
+    "subreddit",
+    "author",
+    "maxComments",
+    "sort"
+   ],
+   "exampleInput": {
+    "queries": [
+     "gym",
+     "protein powder"
+    ],
+    "subreddits": [
+     "Fitness"
+    ],
+    "subreddit": "MachineLearning",
+    "author": "spez",
+    "maxComments": 50,
+    "sort": "relevance",
+    "time": "all",
+    "dateFrom": "2026-10-01"
+   },
+   "keyOutput": [
+    "recordType",
+    "commentId",
+    "commentUrl",
+    "body",
+    "author",
+    "authorUrl",
+    "subreddit",
+    "subredditUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "comment-found",
+    "usd": 0.0024
+   },
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-comments-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-media-downloader",
+   "title": "Reddit Media Downloader",
+   "what": "Download Reddit-hosted images, galleries, GIFs and video or audio streams from public post URLs.",
+   "subcategory": "reddit",
+   "requiredInput": [
+    "urls"
+   ],
+   "keyInput": [
+    "urls",
+    "maxMediaItems",
+    "downloadMedia",
+    "maxFileSizeMb",
+    "includeVideoVariants",
+    "includeNsfw"
+   ],
+   "exampleInput": {
+    "urls": [
+     "https://www.reddit.com/r/aww/comments/1xz0zkq/visited_my_friend_today_and_saw_the_babyyy/"
+    ],
+    "maxMediaItems": 25,
+    "downloadMedia": true,
+    "maxFileSizeMb": 100,
+    "includeVideoVariants": true,
+    "includeNsfw": false
+   },
+   "keyOutput": [
+    "recordType",
+    "sourceUrl",
+    "canonicalPostUrl",
+    "postId",
+    "fullId",
+    "subreddit",
+    "subredditName",
+    "title",
+    "author",
+    "score"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "media-extracted",
+    "usd": 0.006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-media-downloader"
+  },
+  {
+   "actor": "khadinakbar/reddit-trends-scraper",
+   "title": "Reddit Trends Scraper",
+   "what": "Find the fastest-rising Reddit posts in the subreddits you choose, ranked by points and comments per hour, with Rising fast labels and changes since your last run.",
+   "subcategory": "reddit",
+   "keyInput": [
+    "subreddits",
+    "sort",
+    "extraFeeds",
+    "timeRange",
+    "maxResults",
+    "maxPagesPerSource"
+   ],
+   "exampleInput": {
+    "subreddits": [
+     "artificial",
+     "technology",
+     "Futurology"
+    ],
+    "sort": "hot",
+    "timeRange": "week",
+    "maxResults": 50,
+    "maxPagesPerSource": 2,
+    "includeNsfw": false,
+    "minScore": 0,
+    "responseFormat": "concise"
+   },
+   "keyOutput": [
+    "postId",
+    "rank",
+    "title",
+    "subreddit",
+    "author",
+    "postUrl",
+    "permalink",
+    "domain"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "reddit-post",
+    "usd": 0.0015
+   },
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-trends-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-user-profile-scraper",
+   "title": "Reddit User Profile Scraper",
+   "what": "Scrape public Reddit profiles and submitted-post history from usernames or profile URLs, with clear source and outcome fields for AI agents and research.",
+   "subcategory": "reddit",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "maxPosts",
+    "includePosts",
+    "includeNSFW",
+    "sort",
+    "maxItems",
+    "includeComments",
+    "maxComments"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "spez"
+    ],
+    "maxPosts": 5,
+    "includePosts": true,
+    "includeNSFW": false,
+    "sort": "new",
+    "maxItems": 25,
+    "includeComments": false,
+    "maxComments": 25
+   },
+   "keyOutput": [
+    "recordType",
+    "inputUsername",
+    "username",
+    "userId",
+    "authorFullname",
+    "profileUrl",
+    "totalKarma",
+    "linkKarma",
+    "commentKarma",
+    "createdAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.0075
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/reddit-user-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/snapchat-profile-scraper",
+   "title": "Snapchat Profile Scraper - No Cookies",
+   "what": "Scrape public Snapchat profiles by username or URL.",
+   "subcategory": "snapchat profile",
+   "keyInput": [
+    "profiles",
+    "maxProfiles",
+    "includeSpotlightMetadata",
+    "maxSpotlights",
+    "includeRelatedAccounts",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "profiles": [
+     "fcbarcelona",
+     "https://www.snapchat.com/@zane"
+    ],
+    "maxProfiles": 10,
+    "includeSpotlightMetadata": true,
+    "maxSpotlights": 10,
+    "includeRelatedAccounts": true,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "recordType",
+    "status",
+    "provider",
+    "providerStatus",
+    "httpStatus",
+    "username",
+    "userId",
+    "businessProfileId",
+    "displayName",
+    "bio"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "snapchat-profile-scraped",
+    "usd": 0.0025
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/snapchat-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/stack-overflow-questions-scraper",
+   "title": "Stack Overflow Scraper: Questions, Answers & Tags",
+   "what": "Scrape Stack Overflow and any Stack Exchange site (Super User, Server Fault, Ask Ubuntu and 170+ more): questions with full text, answers, scores, views, tags, authors and license for credit.",
+   "subcategory": "stack overflow questions",
+   "keyInput": [
+    "searchTerms",
+    "titleOnly",
+    "tags",
+    "tagMode",
+    "site",
+    "sortBy",
+    "fromDate",
+    "toDate"
+   ],
+   "exampleInput": {
+    "searchTerms": "playwright timeout",
+    "titleOnly": false,
+    "tags": [],
+    "tagMode": "all",
+    "site": "stackoverflow",
+    "sortBy": "relevance"
+   },
+   "keyOutput": [
+    "rowType",
+    "id",
+    "site",
+    "questionId",
+    "answerId",
+    "tag",
+    "title",
+    "questionTitle",
+    "link",
+    "tags"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "question",
+    "usd": 0.0008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/stack-overflow-questions-scraper"
+  },
+  {
+   "actor": "khadinakbar/substack-posts-scraper",
+   "title": "Substack Posts Scraper",
+   "what": "Scrape Substack newsletter posts from any publication on a subdomain or custom domain.",
+   "subcategory": "substack posts",
+   "keyInput": [
+    "startUrls",
+    "maxPosts",
+    "includeBodyHtml",
+    "includeBodyText",
+    "publishedAfter",
+    "publishedBefore",
+    "audience",
+    "sort"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://platformer.substack.com"
+     }
+    ],
+    "maxPosts": 10,
+    "includeBodyHtml": true,
+    "includeBodyText": true,
+    "publishedAfter": "2026-01-01",
+    "publishedBefore": "2026-12-31",
+    "audience": "all",
+    "sort": "new"
+   },
+   "keyOutput": [
+    "title",
+    "url",
+    "slug",
+    "subtitle",
+    "description",
+    "publicationUrl",
+    "authors",
+    "publishedAt",
+    "updatedAt",
+    "language"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.0015
+   },
+   "playbooks": [
+    "podcast-newsletter-sponsor-finder"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/substack-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/telegram-channel-info-scraper",
+   "title": "Telegram Channel Info Scraper",
+   "what": "Scrape public Telegram channel and group info: exact subscribers, bio, verified badge, bio links, reach %, reactions, best posting hours and top posts.",
+   "subcategory": "telegram channel info",
+   "keyInput": [
+    "channels",
+    "includeEngagementStats",
+    "maxRecentPosts",
+    "maxChannels"
+   ],
+   "exampleInput": {
+    "channels": [
+     "durov"
+    ],
+    "includeEngagementStats": true,
+    "maxRecentPosts": 10,
+    "maxChannels": 10
+   },
+   "keyOutput": [
+    "inputChannel",
+    "username",
+    "channelUrl",
+    "title",
+    "description",
+    "isVerified",
+    "avatarUrl",
+    "subscriberCount",
+    "memberCount",
+    "entityType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "channel-info",
+    "usd": 0.0025
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/telegram-channel-info-scraper"
+  },
+  {
+   "actor": "khadinakbar/telegram-media-downloader",
+   "title": "Telegram Media Downloader & Scraper",
+   "what": "Download photos, videos, voice notes and stickers from public Telegram channels, with direct media URLs and optional file saving to Apify storage.",
+   "subcategory": "telegram media downloader",
+   "keyInput": [
+    "channels",
+    "postUrls",
+    "maxMediaPerChannel",
+    "mediaTypes",
+    "oldestMediaDate",
+    "expandAlbums",
+    "minViews",
+    "minDurationSecs"
+   ],
+   "exampleInput": {
+    "channels": [
+     "telegram"
+    ],
+    "postUrls": [
+     "https://t.me/telegram/123"
+    ],
+    "maxMediaPerChannel": 50,
+    "mediaTypes": [
+     "photo",
+     "video",
+     "roundvideo"
+    ],
+    "oldestMediaDate": "2024-01-01",
+    "expandAlbums": true
+   },
+   "keyOutput": [
+    "record_type",
+    "channel_username",
+    "channel_url",
+    "message_id",
+    "message_url",
+    "posted_at",
+    "media_type",
+    "media_url",
+    "thumbnail_url",
+    "file_name"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "media-extracted",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/telegram-media-downloader"
+  },
+  {
+   "actor": "khadinakbar/threads-posts-scraper",
+   "title": "Threads Posts Scraper",
+   "what": "Extract structured public Threads posts from profile handles, profile URLs, and individual post URLs.",
+   "subcategory": "threads posts",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "maxPosts",
+    "repliesPerPost",
+    "postedAfter",
+    "minLikes",
+    "onlyOriginalPosts",
+    "textContains",
+    "includeAuthorProfile"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "@zuck"
+    ],
+    "maxPosts": 15,
+    "repliesPerPost": 3,
+    "postedAfter": "2026-11-01",
+    "minLikes": 100,
+    "onlyOriginalPosts": false,
+    "textContains": "launch",
+    "includeAuthorProfile": false
+   },
+   "keyOutput": [
+    "recordType",
+    "postId",
+    "postUrl",
+    "text",
+    "publishedAt",
+    "language",
+    "topicTag",
+    "authorUsername",
+    "authorName",
+    "authorVerified"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/threads-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/threads-replies-scraper",
+   "title": "Threads Replies Scraper",
+   "what": "Extract public Threads replies from post URLs: reply text, author, likes, nested reply counts and parent post context.",
+   "subcategory": "threads replies",
+   "keyInput": [
+    "postUrls",
+    "startUrls",
+    "maxRepliesPerPost",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.threads.com/@zuck/post/DdCYWl7GktV"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.threads.com/@zuck/post/DdCYWl7GktV"
+     }
+    ],
+    "maxRepliesPerPost": 10,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "recordType",
+    "source",
+    "inputUrl",
+    "parentPostUrl",
+    "parentPostCode",
+    "parentAuthorUsername",
+    "parentText",
+    "parentLikeCount",
+    "parentReplyCount",
+    "parentViewCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "reply-scraped",
+    "usd": 0.0019
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/threads-replies-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-followers-scraper",
+   "title": "TikTok Followers Scraper - Followers & Following",
+   "what": "Scrape public TikTok followers and following profiles from any account, with usernames, IDs, bios, avatars, verification, region and audience stats.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "profiles",
+    "userIds",
+    "mode",
+    "maxResultsPerProfile",
+    "maxPagesPerList",
+    "followedAfter",
+    "followedBefore",
+    "onlyNew"
+   ],
+   "exampleInput": {
+    "profiles": [
+     "stoolpresidente"
+    ],
+    "mode": "followers",
+    "maxResultsPerProfile": 100,
+    "onlyNew": false
+   },
+   "keyOutput": [
+    "row_type",
+    "relationship",
+    "source_username",
+    "source_user_id",
+    "source_profile_url",
+    "position",
+    "list_page",
+    "followed_between_start",
+    "followed_between_end",
+    "username"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-profile",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-followers-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-following-scraper",
+   "title": "TikTok Following Scraper",
+   "what": "Export the public accounts followed by any TikTok profile, with usernames, profile URLs, bios, follower counts and verified flags.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "usernames",
+    "username",
+    "startUrls",
+    "maxResults",
+    "maxPagesPerProfile",
+    "verifiedOnly",
+    "minFollowers",
+    "maxFollowers"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "stoolpresidente"
+    ],
+    "username": "stoolpresidente",
+    "startUrls": [
+     {
+      "url": "https://www.tiktok.com/@stoolpresidente"
+     }
+    ],
+    "maxResults": 100,
+    "maxPagesPerProfile": 5,
+    "verifiedOnly": false
+   },
+   "keyOutput": [
+    "sourceUsername",
+    "sourceProfileUrl",
+    "provider",
+    "position",
+    "page",
+    "cursor",
+    "totalFollowing",
+    "username",
+    "displayName",
+    "userId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "following-profile-scraped",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-following-scraper"
+  },
+  {
+   "actor": "khadinakbar/twitter-trends-scraper",
+   "title": "Twitter Trends Scraper",
+   "what": "Collect X (Twitter) trending topics by country, city, or worldwide with historical snapshots, rank history, source URLs, and retrieval timestamps.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "locations",
+    "window",
+    "customDateTime",
+    "maxTrendsPerLocation",
+    "hashtagOnly",
+    "deduplicateAcrossLocations",
+    "includeHistory",
+    "listAvailableLocations"
+   ],
+   "exampleInput": {
+    "locations": [
+     "worldwide"
+    ],
+    "window": "now",
+    "customDateTime": "2026-08-01 16",
+    "maxTrendsPerLocation": 50,
+    "hashtagOnly": false,
+    "deduplicateAcrossLocations": false,
+    "includeHistory": true,
+    "listAvailableLocations": false
+   },
+   "keyOutput": [
+    "recordType",
+    "rank",
+    "name",
+    "hashtag",
+    "url",
+    "searchUrl",
+    "volume",
+    "volumeLabel",
+    "category",
+    "promoted"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "trend-scraped",
+    "usd": 0.0002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/twitter-trends-scraper"
+  },
+  {
+   "actor": "khadinakbar/vk-posts-scraper",
+   "title": "VK Posts Scraper",
+   "what": "Scrape public VK wall posts, plus keyword search with your VK token, for social monitoring, CIS research and OSINT.",
+   "subcategory": "vk posts",
+   "requiredInput": [
+    "targets"
+   ],
+   "keyInput": [
+    "targets",
+    "maxPosts",
+    "maxPostsPerTarget",
+    "dateFrom",
+    "dateTo",
+    "includeKeywords",
+    "excludeKeywords",
+    "includePinned"
+   ],
+   "exampleInput": {
+    "targets": [
+     "durov"
+    ],
+    "maxPosts": 10,
+    "maxPostsPerTarget": 100,
+    "dateFrom": "30 days",
+    "dateTo": "2026-12-01",
+    "includeKeywords": [
+     "sale",
+     "discount"
+    ],
+    "excludeKeywords": [
+     "giveaway"
+    ],
+    "includePinned": true
+   },
+   "keyOutput": [
+    "recordType",
+    "postId",
+    "ownerId",
+    "postUrl",
+    "type",
+    "isPinned",
+    "isAd",
+    "text",
+    "date",
+    "timestamp"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "post-scraped",
+    "usd": 0.0025
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/vk-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/weibo-scraper",
+   "title": "Weibo Scraper - Hot Topics, Posts & Users",
+   "what": "Scrape Weibo hot topics, keyword posts and user timelines with no login or cookie.",
+   "subcategory": "weibo",
+   "keyInput": [
+    "mode",
+    "searchQueries",
+    "userIds",
+    "maxResults",
+    "maxPages"
+   ],
+   "exampleInput": {
+    "mode": "hotTopics",
+    "searchQueries": [
+     "特斯拉"
+    ],
+    "userIds": [
+     "1699432410"
+    ],
+    "maxResults": 20,
+    "maxPages": 3
+   },
+   "keyOutput": [
+    "recordType",
+    "sourceUrl",
+    "topic",
+    "rank",
+    "query",
+    "isHashtag",
+    "postId",
+    "bid",
+    "mode",
+    "searchQuery"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "weibo-record",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/weibo-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-community-tweets-scraper",
+   "title": "X Community Tweets Scraper — Deep History, Filters, No Login",
+   "what": "Collect public tweets from any X Community: up to 2,000 per Community, free filters (date, likes, views, language, media), keyword search across Communities, and engagement and author data.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "communities",
+    "maxTweetsPerCommunity",
+    "sinceDate",
+    "untilDate",
+    "minLikes",
+    "minViews",
+    "language",
+    "onlyWithMedia"
+   ],
+   "exampleInput": {
+    "communities": [
+     "https://x.com/i/communities/1699807431709041070"
+    ],
+    "maxTweetsPerCommunity": 20,
+    "minLikes": 0,
+    "minViews": 0,
+    "onlyWithMedia": false
+   },
+   "keyOutput": [
+    "recordType",
+    "communityId",
+    "communityUrl",
+    "communityName",
+    "communityDescription",
+    "communityMemberCount",
+    "searchQuery",
+    "tweetId",
+    "tweetUrl",
+    "text"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tweet-scraped",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-community-tweets-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-post-detail-scraper",
+   "title": "X (Twitter) Post Detail Scraper",
+   "what": "Scrape full X (Twitter) post details by URL or tweet ID: text, author, metrics, media, replies and quotes.",
+   "subcategory": "twitter/x",
+   "keyInput": [
+    "tweetUrls",
+    "tweetIds",
+    "maxTweets",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "tweetUrls": [
+     "https://x.com/elonmusk/status/1947295471082316145"
+    ],
+    "tweetIds": [
+     "1823795972471718071"
+    ],
+    "maxTweets": 100,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "tweet_id",
+    "tweet_url",
+    "author_handle",
+    "author_name",
+    "author_verified",
+    "created_at",
+    "text",
+    "like_count",
+    "retweet_count",
+    "reply_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tweet-detail-scraped",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-post-detail-scraper"
+  },
+  {
+   "actor": "khadinakbar/xiaohongshu-note-detail-scraper",
+   "title": "Rednote (Xiaohongshu) Note Detail Scraper",
+   "what": "Scrape public Xiaohongshu (RedNote / 小红书) note details from note links, share links or note IDs: title, text, image URLs, video cover, likes, saves, comments, shares, author and tags.",
+   "subcategory": "xiaohongshu note detail",
+   "requiredInput": [
+    "noteUrls"
+   ],
+   "keyInput": [
+    "noteUrls",
+    "maxNotes"
+   ],
+   "exampleInput": {
+    "noteUrls": [
+     "https://www.xiaohongshu.com/explore/69afda73000000002800b3f2"
+    ],
+    "maxNotes": 1
+   },
+   "keyOutput": [
+    "noteId",
+    "noteUrl",
+    "resolvedNoteUrl",
+    "xsecToken",
+    "title",
+    "description",
+    "noteType",
+    "likedCount",
+    "collectedCount",
+    "commentCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "note-scraped",
+    "usd": 0.055
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/xiaohongshu-note-detail-scraper"
+  }
+ ]
+}

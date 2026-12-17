@@ -1,0 +1,6 @@
+interface:
+  display_name: Lifecycle Marketer
+  short_description: Improve app activation, retention and lifecycle messaging from
+    o
+  default_prompt: Use $lifecycle-marketer for the relevant app task and return
+    a verified result.

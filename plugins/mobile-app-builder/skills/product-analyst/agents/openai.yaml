@@ -1,0 +1,5 @@
+interface:
+  display_name: Product Analyst
+  short_description: Define app activation and retention events, instrument an author
+  default_prompt: Use $product-analyst for the relevant app task and return
+    a verified result.

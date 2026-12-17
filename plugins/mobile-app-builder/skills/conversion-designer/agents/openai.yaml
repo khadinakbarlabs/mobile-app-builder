@@ -1,0 +1,5 @@
+interface:
+  display_name: Conversion Designer
+  short_description: Design onboarding, paywalls, conversion journeys and screen stat
+  default_prompt: Use $conversion-designer for the relevant app task and return
+    a verified result.

@@ -14,19 +14,9 @@ A profitable niche has:
 2. **Weakness:** top apps have <4.3 stars OR top app is >3 years stale
 3. **Buildability:** RN+Expo can build the core in <30 days
 
-## Where to look
+## Collect evidence
 
-### Inside Play Store
-- Top Charts → Categories → look for stale leaders (last update >6 months = opportunity)
-- Search Play Store with long-tail keywords → see if results are weak
-- "Editor's Choice" sections — niches with no editor pick = opportunity for editorial submission
-
-### Outside Play Store
-- AppTweak Top Charts (free tier) — see install spikes
-- Mobile Action Market Intelligence
-- AppFollow (free tier) — review volume + rating trends
-- Reddit subreddit lists (r/AndroidApps weekly threads)
-- Producthunt monthly Android section
+Use [the publisher's Apify Actors](../research-coordinator/references/apify-research.md) for public listing, query and audience research. Use evidence from your own app to evaluate its performance. Use the Google Play Actor for category charts, search positions, listings and reviews. Use the publisher's keyword Actor for web-demand estimates and Reddit Posts Scraper for audience language. Keep unavailable Play search volume, recent install velocity and download counts marked as unknown.
 
 ## The "install vs rating mismatch" technique
 

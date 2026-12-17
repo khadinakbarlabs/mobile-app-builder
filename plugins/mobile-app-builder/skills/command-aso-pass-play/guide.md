@@ -22,7 +22,7 @@ Full Play ASO refresh: keywords, screenshots, listing experiments, custom store 
 
 Run from the project root. Assign the relevant agency role; delegate only when the user asks or active host instructions permit it and dispatch tools are available. Otherwise perform the same role sequentially and identify that mode. Reuse session authorization; role assignment does not authorize paid runs or external publication.
 
-Steps depend on subcommand context (see relevant skills in the plugin).
+Use [the Play keyword guide](../aso-keywords-play/guide.md) for listing research. Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Steps depend on the request.
 
 ## Related skills
 

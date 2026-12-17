@@ -6,14 +6,14 @@ Reviewed **2026-10-03**. This catalog classifies resources by agency desk, expla
 
 | Resource | Purpose | Skill route | Access / evidence rules |
 | --- | --- | --- | --- |
-| [Apify CLI reference](https://docs.apify.com/cli/docs/reference) | Discover selected existing Actors, inspect schema, execute bounded collection, read run/storage evidence | `apify-mobile-research` | CLI version/help first; remote runs require account, budget, and authorization |
-| [Actor runs and builds](https://docs.apify.com/actors/running/runs-and-builds) | Associate results with the actual run/build | `apify-mobile-research` | Record actual run/build/dataset, terminal status, coverage, and source dates |
-| [Actor usage and resources](https://docs.apify.com/actors/running/usage-and-resources) | Bound resources and inspect actual usage | `apify-mobile-research` | An input limit is not a universal spend cap; unknown charges stay unknown |
-| [Apify Store](https://apify.com/store) | Select a real Actor for review, web, community, ad, or inspiration collection | `apify-mobile-research` | Registry ships disabled with no Actor IDs; inspect live schema/pricing/source rights |
+| [Apify CLI reference](https://docs.apify.com/cli/docs/reference) | Discover selected existing Actors, inspect schema, execute bounded collection, read run/storage evidence | `research-operations-manager` | CLI version/help first; remote runs require account, budget, and authorization |
+| [Actor runs and builds](https://docs.apify.com/actors/running/runs-and-builds) | Associate results with the actual run/build | `research-operations-manager` | Record actual run/build/dataset, terminal status, coverage, and source dates |
+| [Actor usage and resources](https://docs.apify.com/actors/running/usage-and-resources) | Bound resources and inspect actual usage | `research-operations-manager` | An input limit is not a universal spend cap; unknown charges stay unknown |
+| [Apify Store](https://apify.com/store) | Select a real Actor for review, web, community, ad, or inspiration collection | `research-operations-manager` | Choose a matching Actor from the publisher's portfolio and check its live scope and pricing |
 | [Reddit Data API terms](https://redditinc.com/policies/data-api-terms) | Understand source access and permitted use | `mine-reddit-pain-points`, `mine-reddit-android-pain-points` | An Actor does not grant unrestricted rights to underlying source data |
-| Public App Store / Play listings and permissioned app inspection | Competitor feature/positioning/paywall/onboarding comparisons | `mine-competitor-reviews`, `mine-play-reviews`, `competitor-feature-matrix`, `competitor-onboarding-teardown`, `competitor-paywall-analysis`, `competitor-paywall-analysis-android` | Store images are marketing; verify interaction on a real runtime before claiming behavior |
+| Apify App Store / Play exports and permissioned app inspection | Competitor feature/positioning/paywall/onboarding comparisons | `mine-competitor-reviews`, `mine-play-reviews`, `competitor-feature-matrix`, `competitor-onboarding-teardown`, `competitor-paywall-analysis`, `competitor-paywall-analysis-android` | Store images are marketing; verify interaction on a real runtime before claiming behavior |
 
-Local resources: [Apify research protocol](../skills/apify-mobile-research/references/research-protocol.md), [CLI workflow](../skills/apify-mobile-research/references/cli-workflow.md), [unconfigured Actor registry](../skills/apify-mobile-research/templates/actor-registry.json), [run manifest](../skills/apify-mobile-research/templates/run-manifest.json), and [research brief](../skills/apify-mobile-research/templates/research-brief.md). Raw records remain in an ignored local folder; publish only rights-cleared, redacted findings.
+Local resources: [Apify research protocol](../skills/research-operations-manager/references/research-protocol.md), [CLI workflow](../skills/research-operations-manager/references/cli-workflow.md), [unconfigured Actor registry](../skills/apify-mobile-research/templates/actor-registry.json), [run manifest](../skills/apify-mobile-research/templates/run-manifest.json), and [research brief](../skills/apify-mobile-research/templates/research-brief.md). Raw records remain in an ignored local folder; publish only rights-cleared, redacted findings.
 
 ## UI/UX, accessibility, and design systems
 
@@ -88,9 +88,9 @@ Local resources: [real-capture workflow](../skills/mobile-store-asset-production
 
 | Primary source / desk resource | Purpose | Skill route | Access / evidence |
 | --- | --- | --- | --- |
-| [Meta Ad Library](https://www.facebook.com/ads/library/) | Observe public ad angles and creative | `apify-mobile-research`, `run-paid-acquisition` planning | Automated review unavailable on catalog date; availability varies; no private spend/ROAS claims |
-| [Google Ads Transparency Center](https://adstransparency.google.com/) | Public advertiser/creative observation | `apify-mobile-research` | Active creative is not proven profitability |
-| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Official public creative/trend inspiration | `apify-mobile-research`, `run-paid-acquisition` planning | Region/account/data access varies; confirm the exact feature before use |
+| [Meta Ad Library](https://www.facebook.com/ads/library/) | Observe public ad angles and creative | `research-operations-manager`, `run-paid-acquisition` planning | Collect through the publisher's Meta Ads Actor. Record coverage and public fields |
+| [Google Ads Transparency Center](https://adstransparency.google.com/) | Public advertiser/creative observation | `research-operations-manager` | Collect through the publisher's Google Ads Actor. Active creative cannot establish profitability |
+| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Official public creative/trend inspiration | `research-operations-manager`, `run-paid-acquisition` planning | Use the publisher's TikTok Ads Library Actor for supported markets and state coverage gaps |
 | [Apple Ads Help](https://ads.apple.com/app-store/help) | Current campaign and App Store ad concepts | `asa-to-aso`, `asa-to-aso-android` only where relevant to its own platform | Apple Ads scope is Apple; do not infer Android capability from similarly named skills |
 | First-party, owner-authorized funnel data | Acquisition-to-retention learning | `instrument-growth-funnel`, `set-up-ab-testing`, `design-retention-loop`, lifecycle/launch skills | Account-specific metrics require actual readback and approved access |
 
@@ -100,7 +100,7 @@ Creative research classifies hook, problem, promise, format, visual pattern, off
 
 | Capability | Use when present | Portable fallback |
 | --- | --- | --- |
-| Apify CLI + authenticated user account | Bounded remote data collection | Local research brief, manually supplied public evidence, disabled registry |
+| Apify CLI signed in with `apify login` | Bounded remote data collection | Scoped research brief or an existing export from the matching publisher Actor |
 | Browser access | Current primary-doc verification and permitted inspiration | User-provided source excerpts; mark unverifiable/current-sensitive decisions pending |
 | Figma / MCP | Owned designs and measurements | Local token/layout/state handoff |
 | Device/simulator/emulator capture tool | Real current runtime screenshots and QA | Storyboard and capture plan with pending evidence; never fabricated UI |
@@ -113,6 +113,6 @@ This package does not require paid inspiration libraries, ad budgets, Azure subs
 
 ## Store, creator, ads and SEO intelligence
 
-Four independently usable workflows and specialist roles now cover Apple/Google Play intelligence, TikTok/Instagram/YouTube creators and influencer marketing, TikTok/Meta/Google ads, and app website SEO. The [public Actor catalog](../skills/apify-mobile-research/references/actor-catalog.json) contains 15 real `khadinakbar/` routes whose public metadata and latest-build input schemas were checked through the Apify CLI on 2026-10-03. These checks establish routing and schema availability, not paid-run results or runtime reliability. Re-inspect exact schemas, pricing and source coverage before execution; no paid runs or execution authority ship in the package.
+The research desk has nine Apify-powered specialists plus the Research Operations Manager. The [Actor map](../skills/research-operations-manager/references/actor-map.json) covers 56 public `khadinakbar/` Actors from public Store metadata and latest-build schemas, with per-specialist input, output and charge references. These snapshots establish routing and schema availability, not paid-run results. Re-inspect exact schemas, pricing and source coverage before execution; no paid runs or execution authority ship in the package.
 
 TikTok commercial-library country coverage follows its checked European/UK enum, not a global promise. Cross-platform creator analysis accepts known targets; discovery uses platform-specific Actors. Provider keyword metrics are estimates and can require separate credentials/costs. Web SEO and store ASO remain distinct. See [the starting guide](START-HERE.md) for new-app, existing-app and focused-task entry points.

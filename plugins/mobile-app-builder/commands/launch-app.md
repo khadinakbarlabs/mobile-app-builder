@@ -7,7 +7,7 @@ argument-hint: "target platform and release"
 
 Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). For ongoing release checks that the user requests, use the bounded [recurring-work recipes](../docs/RECURRING-WORK.md).
 
-Read only the entry skills relevant to the request: [guide-metadata-assets](../skills/guide-metadata-assets/SKILL.md), [guide-build-signing](../skills/guide-build-signing/SKILL.md), [guide-submission-rollout](../skills/guide-submission-rollout/SKILL.md), [guide-launch-planning](../skills/guide-launch-planning/SKILL.md).
+Read only the entry skills relevant to the request: [aso-specialist](../skills/aso-specialist/SKILL.md), [build-engineer](../skills/build-engineer/SKILL.md), [release-engineer](../skills/release-engineer/SKILL.md), [launch-planner](../skills/launch-planner/SKILL.md).
 
 Audit actual build and assets; prepare metadata, screenshots and release checklist; keep source, signing, device, store and public availability evidence separate.
 

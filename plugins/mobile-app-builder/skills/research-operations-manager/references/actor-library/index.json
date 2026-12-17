@@ -1,0 +1,5597 @@
+{
+ "publisher": "khadinakbar",
+ "snapshot": "2026-12-17",
+ "source": "Apify Store public listing",
+ "count": 652,
+ "legend": {
+  "a": "Actor slug (khadinakbar/<a>)",
+  "t": "title",
+  "d": "what it does",
+  "f": "category file with inputs and outputs",
+  "usd": "USD per main result event (snapshot; check live price)",
+  "u": "users in last 30 days",
+  "pb": "playbooks that use it",
+  "r": "research desk role",
+  "login": "has inputs for the user's own site login; leave them empty"
+ },
+ "categories": [
+  {
+   "id": "lead-generation",
+   "title": "Lead generation",
+   "file": "lead-generation.json",
+   "count": 10
+  },
+  {
+   "id": "contact-enrichment",
+   "title": "Contacts and email checks",
+   "file": "contact-enrichment.json",
+   "count": 27
+  },
+  {
+   "id": "b2b-company-data",
+   "title": "B2B company data",
+   "file": "b2b-company-data.json",
+   "count": 27
+  },
+  {
+   "id": "local-business-maps",
+   "title": "Local businesses and maps",
+   "file": "local-business-maps.json",
+   "count": 21
+  },
+  {
+   "id": "seo-keywords-backlinks",
+   "title": "SEO, keywords and backlinks",
+   "file": "seo-keywords-backlinks.json",
+   "count": 40
+  },
+  {
+   "id": "ai-search-visibility",
+   "title": "AI search visibility",
+   "file": "ai-search-visibility.json",
+   "count": 8
+  },
+  {
+   "id": "social-media",
+   "title": "Social media",
+   "file": "social-media.json",
+   "count": 133
+  },
+  {
+   "id": "influencer-creators",
+   "title": "Influencers and creators",
+   "file": "influencer-creators.json",
+   "count": 13
+  },
+  {
+   "id": "video-youtube",
+   "title": "Video and YouTube",
+   "file": "video-youtube.json",
+   "count": 56
+  },
+  {
+   "id": "ads-intelligence",
+   "title": "Ad libraries",
+   "file": "ads-intelligence.json",
+   "count": 16
+  },
+  {
+   "id": "app-stores",
+   "title": "App stores",
+   "file": "app-stores.json",
+   "count": 9
+  },
+  {
+   "id": "reviews-reputation",
+   "title": "Reviews and reputation",
+   "file": "reviews-reputation.json",
+   "count": 30
+  },
+  {
+   "id": "ecommerce-marketplaces",
+   "title": "Ecommerce and marketplaces",
+   "file": "ecommerce-marketplaces.json",
+   "count": 102
+  },
+  {
+   "id": "jobs-hiring",
+   "title": "Jobs and hiring",
+   "file": "jobs-hiring.json",
+   "count": 54
+  },
+  {
+   "id": "real-estate-travel",
+   "title": "Real estate and travel",
+   "file": "real-estate-travel.json",
+   "count": 54
+  },
+  {
+   "id": "news-events-trends",
+   "title": "News, events and trends",
+   "file": "news-events-trends.json",
+   "count": 22
+  },
+  {
+   "id": "content-tools",
+   "title": "Content tools",
+   "file": "content-tools.json",
+   "count": 23
+  },
+  {
+   "id": "other",
+   "title": "Other public data",
+   "file": "other.json",
+   "count": 7
+  }
+ ],
+ "actors": [
+  {
+   "a": "linkedin-sales-navigator-scraper",
+   "t": "LinkedIn Sales Navigator Scraper",
+   "d": "Get the real people list behind a LinkedIn Sales Navigator search: name, title, company,…",
+   "f": "lead-generation.json",
+   "usd": 0.01,
+   "u": 57
+  },
+  {
+   "a": "linkedin-people-search-scraper",
+   "t": "LinkedIn People Search Scraper",
+   "d": "Find public LinkedIn people by job title, company, school, location or keywords, one row…",
+   "f": "lead-generation.json",
+   "usd": 0.0065,
+   "u": 29
+  },
+  {
+   "a": "linkedin-sales-navigator-filters-scraper",
+   "t": "LinkedIn Lead Finder — Sales Navigator-Style Filters",
+   "d": "Find public LinkedIn people with Sales Navigator-style filters: job title, current and…",
+   "f": "lead-generation.json",
+   "usd": 0.006,
+   "u": 6,
+   "pb": [
+    "people-at-named-companies",
+    "new-in-role-people"
+   ]
+  },
+  {
+   "a": "vibeleads",
+   "t": "VibeLeads: Lead Generation MCP for AI Agents & Sales Teams",
+   "d": "VibeLeads finds and exports leads inside Claude, ChatGPT, Cursor and Codex.",
+   "f": "lead-generation.json",
+   "usd": 0,
+   "u": 3,
+   "pb": [
+    "weekly-new-lead-monitor"
+   ]
+  },
+  {
+   "a": "universal-lead-finder",
+   "t": "B2B Lead Finder — Emails, Phones & Contacts",
+   "d": "Find B2B leads for any niche and location through Google search and a website crawl,…",
+   "f": "lead-generation.json",
+   "usd": 0.003,
+   "u": 2,
+   "r": true
+  },
+  {
+   "a": "linkedin-sales-account-scraper",
+   "t": "LinkedIn Sales Navigator Account Scraper",
+   "d": "Turn a LinkedIn Sales Navigator account search URL, or industry and location filters,…",
+   "f": "lead-generation.json",
+   "usd": 0.005,
+   "u": 1
+  },
+  {
+   "a": "us-new-business-filings",
+   "t": "New Business Filings Scraper - US New LLC & Corporation Leads",
+   "d": "Newly registered US companies from official state records: NY, FL, CO, CT, OR, DC, plus…",
+   "f": "lead-generation.json",
+   "usd": 0.003,
+   "u": 1,
+   "pb": [
+    "new-business-openings",
+    "new-companies-and-launches"
+   ]
+  },
+  {
+   "a": "florida-contractor-license-scraper",
+   "t": "Florida Contractor License Scraper — DBPR Leads",
+   "d": "Export Florida contractor licences from the state DBPR daily file: licence number, type,…",
+   "f": "lead-generation.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "lead-count-estimator",
+   "t": "Lead Count Estimator: People, Companies, Places",
+   "d": "Count how many companies, people, service providers, open jobs, local businesses or…",
+   "f": "lead-generation.json",
+   "usd": 0.03
+  },
+  {
+   "a": "lead-finder-pro",
+   "t": "Lead Finder PRO — Public B2B Business Leads",
+   "d": "Find scored public-business leads from Google organic results, with transparent source…",
+   "f": "lead-generation.json",
+   "usd": 0.006
+  },
+  {
+   "a": "youtube-channel-email-extractor",
+   "t": "YouTube Channel Email Scraper — Emails, Phones & Socials",
+   "d": "Find YouTube creator emails in bulk: search a niche for hundreds of channels, filter by…",
+   "f": "contact-enrichment.json",
+   "usd": 0.02,
+   "u": 88,
+   "pb": [
+    "youtube-creator-discovery",
+    "creator-contact-extraction"
+   ],
+   "r": true
+  },
+  {
+   "a": "phone-number-lookup-api",
+   "t": "Phone Number Lookup API: Carrier & Line Type",
+   "d": "Validate phone numbers in bulk, or straight from another Apify run's results.",
+   "f": "contact-enrichment.json",
+   "usd": 0.025,
+   "u": 29,
+   "pb": [
+    "phone-number-check"
+   ]
+  },
+  {
+   "a": "instagram-contact-scraper",
+   "t": "Instagram Email Scraper — Contact & Phone Extractor",
+   "d": "Extract emails, phone numbers and WhatsApp numbers from public Instagram profiles: bio…",
+   "f": "contact-enrichment.json",
+   "usd": 0.008,
+   "u": 14,
+   "pb": [
+    "instagram-creator-discovery",
+    "hashtag-brand-tag-lookalike-creators",
+    "creator-contact-extraction"
+   ]
+  },
+  {
+   "a": "linkedin-profile-email-scraper",
+   "t": "LinkedIn Profile Scraper + Work Email (No Cookies)",
+   "d": "Public LinkedIn profiles from links, slugs or a CSV: headline, company, experience,…",
+   "f": "contact-enrichment.json",
+   "usd": 0.015,
+   "u": 12
+  },
+  {
+   "a": "contact-details-scraper",
+   "t": "Contact Details Scraper: Emails, Phones & Socials",
+   "d": "Find business websites from a search such as 'dentists in Miami' or paste URLs, and get…",
+   "f": "contact-enrichment.json",
+   "usd": 0.003,
+   "u": 9,
+   "pb": [
+    "dead-social-local-leads",
+    "enrich-existing-lead-list",
+    "new-companies-and-launches",
+    "investor-list"
+   ],
+   "r": true
+  },
+  {
+   "a": "linkedin-email-finder",
+   "t": "LinkedIn Email Finder - Confirmed Work Emails",
+   "d": "Find confirmed work emails from LinkedIn profile URLs or a name plus company domain.",
+   "f": "contact-enrichment.json",
+   "usd": 0.02,
+   "u": 7,
+   "pb": [
+    "b2b-company-list-with-verified-contacts",
+    "work-email-from-name-and-company"
+   ]
+  },
+  {
+   "a": "email-to-linkedin-profile-scraper",
+   "t": "Email to LinkedIn Profile Scraper",
+   "d": "Find public LinkedIn profiles from email addresses: name, headline, profile URL, company…",
+   "f": "contact-enrichment.json",
+   "usd": 0.025,
+   "u": 6
+  },
+  {
+   "a": "snapchat-email-scraper",
+   "t": "Snapchat Email Scraper",
+   "d": "Scrape public Snapchat creator and brand profiles by username or URL and extract contact…",
+   "f": "contact-enrichment.json",
+   "usd": 0.003,
+   "u": 3
+  },
+  {
+   "a": "bulk-website-contact-extractor",
+   "t": "Bulk Website Contact Extractor – Emails, Phones & Socials",
+   "d": "Bulk-crawl a list of websites and get one lead record per domain: personal vs role…",
+   "f": "contact-enrichment.json",
+   "usd": 0.003,
+   "u": 2,
+   "pb": [
+    "podcast-newsletter-sponsor-finder",
+    "creator-outreach-drafts",
+    "link-prospecting-and-outreach-drafts",
+    "broken-link-building"
+   ]
+  },
+  {
+   "a": "google-maps-email-extractor",
+   "t": "Google Maps Email Extractor",
+   "d": "Extract verified business emails from Google Maps places at scale, billed only when an…",
+   "f": "contact-enrichment.json",
+   "usd": 0.003,
+   "u": 2
+  },
+  {
+   "a": "amazon-seller-email-scraper",
+   "t": "Amazon Seller Email Scraper — Public Contact Finder",
+   "d": "Find publicly disclosed Amazon seller contact emails from seller profiles and the…",
+   "f": "contact-enrichment.json",
+   "usd": 0.013,
+   "u": 1,
+   "pb": [
+    "new-online-stores-and-sellers"
+   ]
+  },
+  {
+   "a": "b2b-lead-finder-enrichment",
+   "t": "CRM-Ready B2B Lead File from Google Maps",
+   "d": "Get a CRM-ready B2B lead file from Google Maps: business name, phone, address, rating,…",
+   "f": "contact-enrichment.json",
+   "usd": 0.004,
+   "u": 1,
+   "r": true
+  },
+  {
+   "a": "clearbit-alternative",
+   "t": "Company Profile Enrichment Tool — Clearbit Alternative",
+   "d": "Brand and contact card for any company website: logo, icons, colour, tagline, language,…",
+   "f": "contact-enrichment.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "email-address-validator",
+   "t": "Email Address Validator — Bulk MX, Disposable, Role, Score",
+   "d": "Validate email lists with RFC 5322 syntax checks, DNS MX lookup, disposable detection…",
+   "f": "contact-enrichment.json",
+   "usd": 0.0009,
+   "u": 1,
+   "pb": [
+    "local-business-leads",
+    "low-rating-rescue-leads",
+    "b2b-company-list-with-verified-contacts",
+    "work-email-from-name-and-company"
+   ],
+   "r": true
+  },
+  {
+   "a": "rocketreach-alternative",
+   "t": "Work Email Finder & Verifier — RocketReach Alternative",
+   "d": "Find and assess work emails for known people and company domains.",
+   "f": "contact-enrichment.json",
+   "usd": 0.15,
+   "u": 1
+  },
+  {
+   "a": "zoominfo-alternative",
+   "t": "Company Data Enrichment Tool — ZoomInfo Alternative",
+   "d": "Enrich company domains with source-cited public website data.",
+   "f": "contact-enrichment.json",
+   "usd": 0.002,
+   "u": 1,
+   "pb": [
+    "enrich-existing-lead-list",
+    "company-firmographics-by-domain"
+   ]
+  },
+  {
+   "a": "apollo-alternative",
+   "t": "Public B2B Prospect Finder — Apollo.io Alternative",
+   "d": "Find public B2B prospects from role, company, industry, and location queries.",
+   "f": "contact-enrichment.json",
+   "usd": 0.02,
+   "pb": [
+    "b2b-company-list-with-verified-contacts",
+    "people-at-named-companies",
+    "new-in-role-people"
+   ]
+  },
+  {
+   "a": "bulk-whois-lookup",
+   "t": "Bulk WHOIS Lookup: Registrar, Age & Expiry",
+   "d": "Check up to 100 domains through structured RDAP.",
+   "f": "contact-enrichment.json",
+   "usd": 0.002,
+   "pb": [
+    "slow-website-businesses",
+    "website-redesign-pitch-list",
+    "new-business-openings"
+   ]
+  },
+  {
+   "a": "cognism-alternative",
+   "t": "B2B Account Research Tool — Cognism Alternative",
+   "d": "Research known B2B company domains using public company pages.",
+   "f": "contact-enrichment.json",
+   "usd": 0.02
+  },
+  {
+   "a": "cold-email-spam-checker",
+   "t": "Cold Email Spam Checker: Spam Words & Score",
+   "d": "Check cold emails before you send.",
+   "f": "contact-enrichment.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "email-health-sales-signals",
+   "t": "Bulk DMARC, SPF & DKIM Checker with Email Grade",
+   "d": "Bulk DMARC, SPF and DKIM checker.",
+   "f": "contact-enrichment.json",
+   "usd": 0.002,
+   "pb": [
+    "weak-email-setup-leads"
+   ]
+  },
+  {
+   "a": "leadfeeder-alternative",
+   "t": "Visitor IP Enrichment Tool — Leadfeeder Alternative",
+   "d": "Enrich authorized website-visitor IP exports with public network evidence.",
+   "f": "contact-enrichment.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "linkedin-post-engagers-email-finder",
+   "t": "LinkedIn Post Engagers Email Finder",
+   "d": "Find work emails for LinkedIn post commenters and turn a post URL into outreach-ready…",
+   "f": "contact-enrichment.json",
+   "usd": 0.19
+  },
+  {
+   "a": "lusha-alternative",
+   "t": "Public B2B Contact Lookup — Lusha Alternative",
+   "d": "Look up public business contact evidence for people and employer domains you already know.",
+   "f": "contact-enrichment.json",
+   "usd": 0.06
+  },
+  {
+   "a": "phantombuster-alternative",
+   "t": "Sales Prospect Finder & Enricher — PhantomBuster Alternative",
+   "d": "Find and enrich public sales prospects across LinkedIn, Instagram, X, YouTube, and Google.",
+   "f": "contact-enrichment.json",
+   "usd": 0.007
+  },
+  {
+   "a": "smart-email-finder-verifier",
+   "t": "Website Email Finder — Source Pages & Mail Checks",
+   "d": "Find published company website emails from domains or CSV.",
+   "f": "contact-enrichment.json",
+   "usd": 0.004
+  },
+  {
+   "a": "snov-io-alternative",
+   "t": "Website Email Finder: Published Emails with Sources",
+   "d": "Find business emails published on company websites, up to 1,000 sites per run.",
+   "f": "contact-enrichment.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "google-patents-scraper",
+   "t": "Google Patents Scraper — Search, Citations, Family Graph",
+   "d": "Scrape Google Patents across USPTO, EPO, WIPO, JPO, CN, KR and 100+ other patent offices.",
+   "f": "b2b-company-data.json",
+   "usd": 0.002,
+   "u": 50,
+   "pb": [
+    "patent-and-trademark-research"
+   ]
+  },
+  {
+   "a": "uspto-trademark-batch-search",
+   "t": "USPTO Trademark Search API — Bulk Phrase, Serial & Owner",
+   "d": "Check phrases against the US trademark register and get one clear or conflict answer…",
+   "f": "b2b-company-data.json",
+   "usd": 0.005,
+   "u": 35,
+   "pb": [
+    "patent-and-trademark-research"
+   ]
+  },
+  {
+   "a": "importyeti-scraper",
+   "t": "ImportYeti Scraper — US Customs Importer & Supplier Data",
+   "d": "Search ImportYeti US Customs records for importer and supplier profiles: name, type,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0065,
+   "u": 31,
+   "pb": [
+    "importer-supplier-leads"
+   ]
+  },
+  {
+   "a": "producthunt-scraper-pro",
+   "t": "Product Hunt Scraper — Launches, Websites & Emails",
+   "d": "Extract Product Hunt launches with product names, upvotes, makers, taglines and website…",
+   "f": "b2b-company-data.json",
+   "usd": 0.002,
+   "u": 4,
+   "pb": [
+    "new-companies-and-launches"
+   ]
+  },
+  {
+   "a": "ycombinator-scraper",
+   "t": "Y Combinator Scraper: YC Companies, Founders & Jobs",
+   "d": "Scrape Y Combinator companies, founders and jobs: filter by batch, industry, region or…",
+   "f": "b2b-company-data.json",
+   "usd": 0.005,
+   "u": 4,
+   "pb": [
+    "yc-startup-leads"
+   ]
+  },
+  {
+   "a": "bizbuysell-scraper",
+   "t": "BizBuySell Scraper — Business Listings & Financials",
+   "d": "Scrape BizBuySell business-for-sale listings: asking price, cash flow, revenue,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.003,
+   "u": 3
+  },
+  {
+   "a": "linkedin-company-search-scraper",
+   "t": "LinkedIn Company Search Scraper by Size & Industry",
+   "d": "Find LinkedIn companies by keyword, industry, size and location.",
+   "f": "b2b-company-data.json",
+   "usd": 0.001,
+   "u": 3
+  },
+  {
+   "a": "acquire-com-scraper",
+   "t": "Acquire Scraper: Startups for Sale (+ Empire Flippers)",
+   "d": "Acquire.com, Empire Flippers and more startups for sale in one table: asking price,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0006,
+   "u": 1
+  },
+  {
+   "a": "kompass-scraper",
+   "t": "Kompass Company Directory Scraper",
+   "d": "Extract Kompass company profiles and directory listings into structured company records…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0135,
+   "u": 1
+  },
+  {
+   "a": "linkedin-company-finder-from-website",
+   "t": "LinkedIn Company Finder from Website",
+   "d": "Find public LinkedIn company pages from website URLs or domains, with canonical LinkedIn…",
+   "f": "b2b-company-data.json",
+   "usd": 0.01,
+   "u": 1,
+   "pb": [
+    "enrich-existing-lead-list",
+    "company-firmographics-by-domain"
+   ]
+  },
+  {
+   "a": "allabolag-company-scraper",
+   "t": "Allabolag Scraper: Swedish Companies & Financials",
+   "d": "Scrape allabolag.se, Sweden's company register: org number, revenue, profit, employees,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.001
+  },
+  {
+   "a": "company-buying-signals-scraper",
+   "t": "Company Buying Signals: Hiring, Funding & Ads",
+   "d": "Get dated buying signals for any company: new jobs, funding, new leaders, expansion,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.005,
+   "pb": [
+    "funding-and-news-signals"
+   ]
+  },
+  {
+   "a": "crunchbase-company-api",
+   "t": "Crunchbase Company API — Company & Funding Profiles",
+   "d": "Look up Crunchbase organization URLs for company enrichment and investment research.",
+   "f": "b2b-company-data.json",
+   "usd": 0.009,
+   "pb": [
+    "company-firmographics-by-domain"
+   ]
+  },
+  {
+   "a": "dnb-companies-scraper",
+   "t": "Dun & Bradstreet Companies Scraper",
+   "d": "Scrape Dun & Bradstreet business directory companies — firmographics, DUNS, revenue,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0045
+  },
+  {
+   "a": "linkedin-company-by-domain-scraper",
+   "t": "LinkedIn Company by Domain Scraper",
+   "d": "Resolve company domains to public LinkedIn company pages with a confidence score,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.008
+  },
+  {
+   "a": "linkedin-company-custom-headcount-scraper",
+   "t": "LinkedIn Company Custom Headcount Scraper",
+   "d": "Real LinkedIn employee counts by location, function, school, skill or field of study,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.008
+  },
+  {
+   "a": "linkedin-company-employee-scraper",
+   "t": "LinkedIn Company Employees Scraper",
+   "d": "Get employees of LinkedIn companies from a company URL or just the company name: profile…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0075,
+   "pb": [
+    "b2b-company-list-with-verified-contacts",
+    "people-at-named-companies"
+   ]
+  },
+  {
+   "a": "linkedin-company-profile-scraper",
+   "t": "LinkedIn Company Profile Scraper",
+   "d": "Scrape public LinkedIn company profiles.",
+   "f": "b2b-company-data.json",
+   "usd": 0.01,
+   "pb": [
+    "linkedin-topic-engagers"
+   ]
+  },
+  {
+   "a": "linkedin-similar-companies-scraper",
+   "t": "LinkedIn Similar Companies & Lookalike Finder",
+   "d": "Find companies similar to any company.",
+   "f": "b2b-company-data.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "northdata-company-scraper",
+   "t": "North Data Scraper: European Company Register Data",
+   "d": "Get European company register data from North Data: register number, address, status,…",
+   "f": "b2b-company-data.json",
+   "usd": 0.00225
+  },
+  {
+   "a": "package-registry-info-scraper",
+   "t": "Package Registry Scraper: npm, PyPI, Crates & Vulnerabilities",
+   "d": "Get package facts from npm, PyPI, crates.io, RubyGems, Packagist and NuGet in one table:…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "pitchbook-scraper",
+   "t": "PitchBook Public Profile Scraper",
+   "d": "Extract public PitchBook profile and research metadata from supplied URLs.",
+   "f": "b2b-company-data.json",
+   "usd": 0.012
+  },
+  {
+   "a": "sam-gov-scraper",
+   "t": "SAM.gov Scraper — Federal Contract Opportunities",
+   "d": "Search public SAM.gov federal contract opportunities through SAM.gov's public API.",
+   "f": "b2b-company-data.json",
+   "usd": 0.0025,
+   "pb": [
+    "government-tender-leads"
+   ]
+  },
+  {
+   "a": "scrape-public-tenders",
+   "t": "Public Tenders Scraper",
+   "d": "Search public procurement notices from EU TED and UK Contracts Finder and Find a Tender…",
+   "f": "b2b-company-data.json",
+   "usd": 0.00045,
+   "pb": [
+    "government-tender-leads"
+   ]
+  },
+  {
+   "a": "sec-edgar-all-in-one-scraper",
+   "t": "SEC EDGAR Scraper — 10-K, 8-K, Form 4 & 13F",
+   "d": "Get SEC EDGAR filings as clean rows: 10-K, 10-Q, 8-K, insider trades with price and…",
+   "f": "b2b-company-data.json",
+   "usd": 0.0006,
+   "pb": [
+    "funding-and-news-signals"
+   ]
+  },
+  {
+   "a": "startup-investors-scraper",
+   "t": "Startup Investors Scraper — OpenVC VCs, Angels & Check Size",
+   "d": "Scrape public OpenVC investor lists for startup fundraising: VC firms, angels, family…",
+   "f": "b2b-company-data.json",
+   "usd": 0.02,
+   "pb": [
+    "investor-list"
+   ]
+  },
+  {
+   "a": "thomasnet-suppliers-scraper",
+   "t": "ThomasNet Suppliers Scraper",
+   "d": "Find industrial suppliers on ThomasNet by keyword.",
+   "f": "b2b-company-data.json",
+   "usd": 0.0015,
+   "pb": [
+    "importer-supplier-leads"
+   ]
+  },
+  {
+   "a": "google-maps-leads-scraper",
+   "t": "Google Maps Scraper & Email Extractor: B2B Leads",
+   "d": "Scrape Google Maps for local business leads: name, phone, website, rating, hours and a…",
+   "f": "local-business-maps.json",
+   "usd": 0.0006,
+   "u": 20,
+   "pb": [
+    "local-business-leads",
+    "no-website-businesses",
+    "slow-website-businesses",
+    "website-redesign-pitch-list"
+   ]
+  },
+  {
+   "a": "google-local-pack-api",
+   "t": "Google Local Pack Results API",
+   "d": "See which businesses Google shows in the Local Pack for each search and location: rank,…",
+   "f": "local-business-maps.json",
+   "usd": 0.025,
+   "u": 3,
+   "pb": [
+    "local-seo-map-ranking"
+   ]
+  },
+  {
+   "a": "checkatrade-scraper",
+   "t": "Checkatrade Scraper",
+   "d": "Search and extract public Checkatrade tradesperson profiles with contact, service,…",
+   "f": "local-business-maps.json",
+   "usd": 0.004,
+   "u": 2,
+   "pb": [
+    "regional-directory-leads"
+   ]
+  },
+  {
+   "a": "uber-eats-scraper",
+   "t": "Uber Eats Scraper — Restaurants, Menus & Prices",
+   "d": "Scrape Uber Eats restaurants and full menus by city or store URL: ratings, fees, hours,…",
+   "f": "local-business-maps.json",
+   "usd": 0.003,
+   "u": 2
+  },
+  {
+   "a": "naver-map-scraper",
+   "t": "Naver Map Scraper — Korean Places, Phone & Menus",
+   "d": "Scrape Korean local businesses from Naver Map by keyword, area plus category, or place…",
+   "f": "local-business-maps.json",
+   "usd": 0.0015,
+   "u": 1
+  },
+  {
+   "a": "practo-doctor-scraper",
+   "t": "Practo Doctor Scraper - India Doctors, Fees & Clinics",
+   "d": "Scrape the Practo.com India doctor directory by specialty and city or URL: name,…",
+   "f": "local-business-maps.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "yellow-pages-uae-scraper",
+   "t": "Yellow Pages UAE Scraper",
+   "d": "UAE business leads from yellowpages-uae.com and yello.ae: phones, WhatsApp, licence and…",
+   "f": "local-business-maps.json",
+   "usd": 0.0015,
+   "u": 1,
+   "pb": [
+    "regional-directory-leads"
+   ]
+  },
+  {
+   "a": "angi-home-services-scraper",
+   "t": "Angi Home Services Scraper",
+   "d": "Scrape Angi home-service pros by trade and US city or ZIP: phone, website, rating, star…",
+   "f": "local-business-maps.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "apple-maps-business-scraper",
+   "t": "Apple Maps Business Scraper: Ratings, Hours, Phones",
+   "d": "Scrape public Apple Maps businesses by keyword and city, many cities per run, or by…",
+   "f": "local-business-maps.json",
+   "usd": 0.0016
+  },
+  {
+   "a": "clinical-trials-search-scraper",
+   "t": "Clinical Trials Scraper: Sponsors, CROs & Trial Sites",
+   "d": "Scrape the EU Clinical Trials Register (CTIS): search trials by condition, drug,…",
+   "f": "local-business-maps.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "doordash-restaurants-scraper",
+   "t": "DoorDash Restaurants, Menus & Ratings Scraper",
+   "d": "Get DoorDash restaurants for any US city, cuisine or address, or from store links: full…",
+   "f": "local-business-maps.json",
+   "usd": 0.003
+  },
+  {
+   "a": "dribbble-shots-scraper",
+   "t": "Dribbble Scraper: Shots, Designers & Stats",
+   "d": "Collect Dribbble shots and designers: titles, images, likes, views, saves, tags, post…",
+   "f": "local-business-maps.json",
+   "usd": 0.00149
+  },
+  {
+   "a": "gelbe-seiten-scraper",
+   "t": "Gelbe Seiten Business Scraper",
+   "d": "Gelbe Seiten business scraper with email, phone, website, GPS coordinates, ratings and…",
+   "f": "local-business-maps.json",
+   "usd": 0.0035,
+   "pb": [
+    "regional-directory-leads"
+   ]
+  },
+  {
+   "a": "google-maps-directions-api",
+   "t": "Google Maps Directions & Route Report API",
+   "d": "Get structured Google Maps route reports, with distance, duration, alternatives,…",
+   "f": "local-business-maps.json",
+   "usd": 0.0045
+  },
+  {
+   "a": "houzz-scraper",
+   "t": "Houzz Pros Scraper",
+   "d": "Scrape Houzz professionals and products, including contractors, interior designers and…",
+   "f": "local-business-maps.json",
+   "usd": 0.002
+  },
+  {
+   "a": "ifood-restaurants-scraper",
+   "t": "iFood Restaurants & Reviews Scraper",
+   "d": "Read iFood Brazil restaurants, grocery, pharmacy and pet shops from store links: rating,…",
+   "f": "local-business-maps.json",
+   "usd": 0.002
+  },
+  {
+   "a": "just-eat-restaurant-scraper",
+   "t": "Just Eat UK Restaurant Scraper",
+   "d": "Scrape public Just Eat UK restaurant listings by postcode or area URL: name, cuisines,…",
+   "f": "local-business-maps.json",
+   "usd": 0.0045
+  },
+  {
+   "a": "opentable-scraper",
+   "t": "OpenTable Restaurant Scraper: Ratings, Cuisine, Phone",
+   "d": "Scrape OpenTable restaurants by city, cuisine or name.",
+   "f": "local-business-maps.json",
+   "usd": 0.0024
+  },
+  {
+   "a": "yandex-maps-scraper",
+   "t": "Yandex Maps Scraper",
+   "d": "Scrape Yandex Maps businesses with names, contacts, ratings, opening hours and reviews.",
+   "f": "local-business-maps.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "yellow-pages-us-scraper",
+   "t": "Yellow Pages Scraper — US Business Leads, Phone & Email",
+   "d": "Search YellowPages.com by trade and city.",
+   "f": "local-business-maps.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "yext-alternative",
+   "t": "Local Business Listing Auditor — Yext Alternative",
+   "d": "Audit public listing visibility for known businesses across selected directories.",
+   "f": "local-business-maps.json",
+   "usd": 0.21
+  },
+  {
+   "a": "broken-link-checker",
+   "t": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+   "d": "Check links from a website crawl, URL list, or sitemap at $0.001 per link.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.001,
+   "u": 41,
+   "pb": [
+    "site-seo-audit",
+    "broken-link-building"
+   ]
+  },
+  {
+   "a": "dataforseo-keyword-research",
+   "t": "Keyword Search Volume Finder — Ahrefs Alternative",
+   "d": "Get keyword ideas or Google search volumes with CPC, competition, difficulty, intent and…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0007,
+   "u": 15,
+   "pb": [
+    "keyword-demand-research"
+   ]
+  },
+  {
+   "a": "scrape-google-serp",
+   "t": "Google SERP Scraper — Real URLs, PAA & Rank Check API",
+   "d": "Google search results by keyword with real destination links, People Also Ask, related…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.003,
+   "u": 14,
+   "pb": [
+    "google-serp-export",
+    "keyword-to-page-plan",
+    "competitor-backlink-gap",
+    "link-prospecting-and-outreach-drafts"
+   ]
+  },
+  {
+   "a": "answerthepublic-alternative",
+   "t": "Keyword Question Finder — AnswerThePublic Alternative",
+   "d": "Get up to 15 Google autocomplete keyword suggestions, SEO questions and long-tail…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0006,
+   "u": 10
+  },
+  {
+   "a": "bing-search-scraper",
+   "t": "Bing Search Scraper: Organic Results by Market",
+   "d": "Scrape Bing organic search results: rank, title, link, website, snippet and date for any…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.001,
+   "u": 8
+  },
+  {
+   "a": "backlink-opportunity-finder",
+   "t": "Backlink Opportunity Finder",
+   "d": "Find relevant public pages for resource links, guest posts, list mentions, directories,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.006,
+   "u": 3,
+   "pb": [
+    "link-prospecting-and-outreach-drafts"
+   ],
+   "r": true
+  },
+  {
+   "a": "google-keyword-planner-mcp",
+   "t": "Google Keyword Planner Scraper: Volume, CPC, Ideas",
+   "d": "Generate bounded Google Ads keyword ideas or historical metrics.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.55,
+   "u": 2
+  },
+  {
+   "a": "google-serp-all-in-one-scraper",
+   "t": "Google SERP Scraper — Full Page + AI Overviews",
+   "d": "Get every Google SERP block in one structured record per query: organic results, ads, AI…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.006,
+   "u": 2,
+   "pb": [
+    "investor-list",
+    "google-serp-export"
+   ],
+   "r": true
+  },
+  {
+   "a": "local-rank-tracker",
+   "t": "Google Maps Business Profile Rank Checker",
+   "d": "Check Google Maps local-pack rank by keyword, device, and geographic point.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.02,
+   "u": 2,
+   "pb": [
+    "local-seo-map-ranking"
+   ]
+  },
+  {
+   "a": "seo-domain-keyword-scraper",
+   "t": "Domain SEO Metrics & Ranked Keywords",
+   "d": "Analyze domain keywords, ranked URLs, competitors, and backlink totals using your…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.005,
+   "u": 2,
+   "pb": [
+    "competitor-backlink-gap"
+   ]
+  },
+  {
+   "a": "ahrefs-alternative",
+   "t": "Keyword & Backlink Analyzer — Ahrefs Alternative",
+   "d": "Analyze a domain or seed keyword for SEO and backlink research.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0012,
+   "u": 1,
+   "pb": [
+    "competitor-paid-keywords"
+   ]
+  },
+  {
+   "a": "ahrefs-keyword-difficulty-checker",
+   "t": "Keyword Difficulty Checker: Bulk KD Scores by Country",
+   "d": "Check independent 0–100 keyword difficulty scores for up to 100 exact keywords.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.15,
+   "u": 1,
+   "pb": [
+    "keyword-demand-research"
+   ]
+  },
+  {
+   "a": "ahrefs-keyword-explorer",
+   "t": "Keyword Ideas Explorer: Volume, Difficulty & Intent",
+   "d": "Explore Google keyword metrics, matching terms, related terms, and suggestions through…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "amazon-keyword-discovery-tool",
+   "t": "Amazon Keyword Discovery Tool",
+   "d": "Amazon autocomplete across 20 markets with filters, localized queries, depth-3 recursion…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.00025,
+   "u": 1
+  },
+  {
+   "a": "etsy-keyword-research-tool",
+   "t": "Etsy Keyword Research Tool",
+   "d": "Find real Etsy keyword ideas from Etsy's own search suggestions, ranked by a transparent…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "google-autocomplete-api",
+   "t": "Google Autocomplete Suggestions API",
+   "d": "Get Google autocomplete suggestions with relevance scores and types for keyword batches:…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0009,
+   "u": 1,
+   "pb": [
+    "keyword-demand-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "google-pagespeed-insights",
+   "t": "PageSpeed Insights Bulk Checker & Core Web Vitals",
+   "d": "Bulk Google PageSpeed Insights audits for many pages: mobile and desktop scores, Core…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0035,
+   "u": 1,
+   "pb": [
+    "slow-website-businesses",
+    "website-redesign-pitch-list",
+    "weak-seo-local-leads",
+    "site-seo-audit"
+   ]
+  },
+  {
+   "a": "keyword-fanout-longtail",
+   "t": "Keyword Fanout: Long-Tail Keyword Generator",
+   "d": "Expand seed keywords into long-tail Google and YouTube autocomplete ideas.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0012,
+   "u": 1,
+   "pb": [
+    "keyword-demand-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "keyword-search-volume-api",
+   "t": "Keyword Search Volume API — Bulk Google Volume + CPC",
+   "d": "Get Google keyword search volume, CPC, competition and bid estimates in bulk for a…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0013,
+   "u": 1,
+   "r": true
+  },
+  {
+   "a": "moz-alternative",
+   "t": "Bulk Domain Authority & Spam Score Checker",
+   "d": "Check domain authority for a list of domains: rank 0-100, spam score, backlinks,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.001,
+   "u": 1
+  },
+  {
+   "a": "screamingfrog-alternative",
+   "t": "SEO Audit Report API — Site Score, Issues and Fixes",
+   "d": "Audit a public website and get one report with a 0-100 site score, a grade, the issues…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.18,
+   "u": 1
+  },
+  {
+   "a": "semrush-alternative",
+   "t": "SEO Competitor Analyzer — Semrush Alternative",
+   "d": "Analyze SEO competitors from domains or seed keywords.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "semrush-bulk-website-stats-scraper",
+   "t": "Bulk Website Traffic & SEO Stats Scraper",
+   "d": "Bulk website traffic and SEO stats from public pages: visits, Authority Score,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0008,
+   "u": 1
+  },
+  {
+   "a": "website-stack-evidence-audit",
+   "t": "Website Technology Auditor — BuiltWith Alternative",
+   "d": "Audit website technology stacks from public page evidence.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "bing-rank-tracker",
+   "t": "Bing Organic Rank Tracker for Domains",
+   "d": "Track a domain's organic Bing positions by keyword, market, and top-N depth.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.008,
+   "pb": [
+    "rank-tracking"
+   ]
+  },
+  {
+   "a": "complete-seo-audit",
+   "t": "Complete SEO Audit Tool - Technical Website Audit",
+   "d": "Audit one public website for crawlability, indexation, metadata, headings, links,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.09,
+   "pb": [
+    "weak-seo-local-leads",
+    "site-seo-audit",
+    "ai-readiness-site-check"
+   ],
+   "r": true
+  },
+  {
+   "a": "duckduckgo-search-scraper",
+   "t": "DuckDuckGo Search, News & Maps Places Scraper",
+   "d": "Scrape DuckDuckGo web results, news articles and maps business places.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "junglescout-alternative",
+   "t": "Amazon Keyword Research: Volume, Sales Signal & Competition",
+   "d": "Amazon keyword research report: monthly search volume, 19 related keywords, sales…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.13
+  },
+  {
+   "a": "keyword-rank-tracker",
+   "t": "Keyword Rank Tracker — Google SERP Positions",
+   "d": "Track a domain's Google organic keyword positions by location and device.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.012,
+   "pb": [
+    "rank-tracking"
+   ],
+   "r": true
+  },
+  {
+   "a": "medium-articles-scraper",
+   "t": "Medium Scraper: Articles, Authors, Tags & Comments",
+   "d": "Scrape Medium articles by tag, keyword, author or publication: claps, comments, reading…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "search-naver-open-api",
+   "t": "Naver Open Search API — Web Blog News Cafe Image",
+   "d": "Query Naver Search through the NAVER API HUB for web, blog, news, cafe, image, Knowledge…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.005
+  },
+  {
+   "a": "semrush-api-scraper",
+   "t": "Google SERP & Keyword Difficulty Checker",
+   "d": "Google SERP checker and SEO data API: top results, keyword difficulty, search volume,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "semrush-domain-authority-scraper",
+   "t": "SEMrush Authority Score Scraper",
+   "d": "Screen up to 2,000 domains by Semrush Authority Score, referring domains and visits.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.002,
+   "pb": [
+    "website-traffic-and-authority"
+   ],
+   "r": true
+  },
+  {
+   "a": "semrush-keyword-overview-scraper",
+   "t": "Keyword Overview Scraper - Volume, KD, Priority",
+   "d": "Look up 10,000 keywords per run: search volume, keyword difficulty (KD), CPC, intent,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.001
+  },
+  {
+   "a": "similarweb-alternative",
+   "t": "Organic Search Traffic Estimator — Similarweb Alternative",
+   "d": "Estimate organic Google search traffic for supplied domains: keyword coverage, ranking…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.004
+  },
+  {
+   "a": "similarweb-traffic-rank-scraper",
+   "t": "Domain Traffic Estimator (Google Search Data)",
+   "d": "Estimate any website's Google organic and paid search traffic from its domain: traffic…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.025,
+   "pb": [
+    "website-traffic-and-authority",
+    "guest-post-and-publisher-shortlist"
+   ],
+   "r": true
+  },
+  {
+   "a": "ubersuggest-alternative",
+   "t": "Keyword Opportunity Finder — Ubersuggest Alternative",
+   "d": "Find keyword ideas and inspect the pages ranking for them.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.003
+  },
+  {
+   "a": "website-backlink-checker",
+   "t": "Website Backlink Checker",
+   "d": "Check inbound backlinks by domain or page URL, with referring page, anchor text,…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.00033,
+   "pb": [
+    "competitor-backlink-gap"
+   ]
+  },
+  {
+   "a": "website-seo-spider",
+   "t": "Website SEO Crawler — Screaming Frog Alternative",
+   "d": "Crawl public website pages and export structured SEO data.",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.01,
+   "pb": [
+    "site-seo-audit"
+   ],
+   "r": true
+  },
+  {
+   "a": "website-tech-stack-sales-signals",
+   "t": "Website Tech Stack Checker & Sales Signals",
+   "d": "Website tech stack checker for sales teams and agencies: paste websites and get each…",
+   "f": "seo-keywords-backlinks.json",
+   "usd": 0.0025,
+   "pb": [
+    "outdated-website-tech-leads",
+    "company-firmographics-by-domain"
+   ]
+  },
+  {
+   "a": "ai-search-brand-monitor",
+   "t": "AI Brand Monitor: ChatGPT, Gemini, AI Mode & Perplexity",
+   "d": "Track your brand in real ChatGPT and Gemini app answers, Perplexity, Google AI…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.08,
+   "u": 39,
+   "pb": [
+    "ai-visibility-baseline",
+    "ai-search-gap-for-local-businesses",
+    "ai-recommendation-loop"
+   ]
+  },
+  {
+   "a": "llm-visibility-tracker",
+   "t": "AI Brand Visibility Tracker: ChatGPT, Perplexity, Gemini, Grok",
+   "d": "Track brand mentions, list rank, share of voice and cited sites by keyword in ChatGPT,…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.09,
+   "u": 12,
+   "pb": [
+    "ai-page-citation-tracking"
+   ],
+   "r": true
+  },
+  {
+   "a": "ai-search-visibility-tracker",
+   "t": "AI Search Visibility Tracker — AEO & Citation Audit",
+   "d": "Check whether Perplexity, ChatGPT, Claude and Gemini cite your domain, with citation…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.08,
+   "u": 7,
+   "pb": [
+    "ai-page-citation-tracking",
+    "ai-readiness-site-check"
+   ]
+  },
+  {
+   "a": "google-ai-mode-scraper",
+   "t": "Google AI Mode Scraper — Answers & Citations",
+   "d": "Scrape structured Google AI Mode responses for prompts, including answer text, citation…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.005,
+   "u": 3
+  },
+  {
+   "a": "ai-citations-tracker",
+   "t": "AI Citations Tracker — Perplexity Source Evidence",
+   "d": "Run buyer prompts against Perplexity and record the source URLs it returns, their…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.06,
+   "u": 1,
+   "pb": [
+    "ai-page-citation-tracking",
+    "cited-for-rivals-not-you-link-targets"
+   ],
+   "r": true
+  },
+  {
+   "a": "citebase",
+   "t": "Citebase: AI SEO & AI Visibility Toolkit (MCP Server)",
+   "d": "MCP server for AI SEO and AI visibility.",
+   "f": "ai-search-visibility.json",
+   "usd": 0,
+   "u": 1
+  },
+  {
+   "a": "ai-overviews-tracker",
+   "t": "AI Overviews Tracker — Brand Visibility in AI Answers",
+   "d": "Track whether your brand appears in Google AI Overviews and in ChatGPT, Perplexity and…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.08
+  },
+  {
+   "a": "google-ai-overviews-scraper",
+   "t": "Google AI Overviews Scraper",
+   "d": "Scrape the Google AI Overview for any query, with the AI answer text, cited source…",
+   "f": "ai-search-visibility.json",
+   "usd": 0.004,
+   "pb": [
+    "ai-visibility-baseline"
+   ],
+   "r": true
+  },
+  {
+   "a": "instagram-highlights-scraper",
+   "t": "Instagram Highlights Scraper - Stories & Media",
+   "d": "Scrape Instagram highlights by username or link with this no-login scraper: every saved…",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 793
+  },
+  {
+   "a": "tiktok-trending-hashtags-scraper",
+   "t": "TikTok Trending Hashtags Scraper",
+   "d": "Get TikTok Creative Center trending hashtags for 60+ countries.",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 193
+  },
+  {
+   "a": "x-twitter-search-scraper",
+   "t": "X Twitter Search Scraper - Tweets, People & Media",
+   "d": "Search X (Twitter) by keyword, hashtag, user or advanced search.",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 92,
+   "pb": [
+    "buying-intent-posts",
+    "social-listening"
+   ],
+   "r": true
+  },
+  {
+   "a": "instagram-user-search-scraper",
+   "t": "Instagram User Search Scraper",
+   "d": "Find public Instagram accounts by keyword and keep only the ones you want: filter by…",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 74
+  },
+  {
+   "a": "pinterest-profile-scraper",
+   "t": "Pinterest Profile Scraper: Followers, Boards, Pins",
+   "d": "Scrape public Pinterest profiles by username or URL: followers, pins, boards, bio,…",
+   "f": "social-media.json",
+   "usd": 0.0025,
+   "u": 39
+  },
+  {
+   "a": "telegram-channel-scraper",
+   "t": "Telegram Channels Scraper: Messages, Contacts & Leads",
+   "d": "Scrape public Telegram channel messages with every email and link in each post pulled…",
+   "f": "social-media.json",
+   "usd": 0.0004,
+   "u": 39
+  },
+  {
+   "a": "linkedin-posts-scraper",
+   "t": "LinkedIn Posts Scraper",
+   "d": "Scrape public LinkedIn posts from keyword searches, company feeds or exact post URLs.",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 35
+  },
+  {
+   "a": "douyin-search-scraper",
+   "t": "Douyin Search Scraper - 抖音 Videos by Keyword",
+   "d": "Scrape Douyin (China TikTok / 抖音) video search results by keyword.",
+   "f": "social-media.json",
+   "usd": 0.006,
+   "u": 31
+  },
+  {
+   "a": "tiktok-profile-scraper",
+   "t": "TikTok Profile Scraper — Followers, Bio & Influencer Score",
+   "d": "Get TikTok profile data by username: followers, hearts, videos, bio link, verification…",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 30,
+   "pb": [
+    "tiktok-creator-discovery",
+    "social-presence-competitor-audit"
+   ],
+   "r": true
+  },
+  {
+   "a": "instagram-hashtag-scraper",
+   "t": "Instagram Hashtag Posts Scraper",
+   "d": "Scrape public Instagram posts and Reels by hashtag, with co-hashtags already parsed into…",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 29,
+   "pb": [
+    "tiktok-vs-category-content",
+    "hashtag-brand-tag-lookalike-creators"
+   ],
+   "r": true
+  },
+  {
+   "a": "linkedin-company-posts-scraper",
+   "t": "LinkedIn Company Posts Scraper",
+   "d": "Scrape public LinkedIn company posts by company URL or slug, with a posted-since date…",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 28
+  },
+  {
+   "a": "telegram-keyword-search-scraper",
+   "t": "Telegram Keyword Search: Channels, Groups & Posts",
+   "d": "Search public Telegram channels, groups and messages by keyword for community discovery…",
+   "f": "social-media.json",
+   "usd": 0.0022,
+   "u": 28
+  },
+  {
+   "a": "linkedin-profile-search-scraper",
+   "t": "LinkedIn Profile Search Scraper",
+   "d": "Search public LinkedIn profiles by keyword, job title, location, company and school, one…",
+   "f": "social-media.json",
+   "usd": 0.0065,
+   "u": 25
+  },
+  {
+   "a": "instagram-keyword-search-scraper",
+   "t": "Instagram Keyword Search Scraper: Profiles by City",
+   "d": "Find public Instagram profiles by niche, brand, profession or local-business keyword.",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 21,
+   "pb": [
+    "instagram-creator-discovery"
+   ]
+  },
+  {
+   "a": "instagram-profile-scraper",
+   "t": "Instagram Profile & Email Scraper: Contacts, Stats",
+   "d": "Extract public emails and phone numbers from Instagram profiles by username or URL.",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 21,
+   "pb": [
+    "dead-social-local-leads"
+   ]
+  },
+  {
+   "a": "reddit-posts-comments-scraper",
+   "t": "Reddit Posts, Comments & Subreddit Analytics Scraper",
+   "d": "Scrape public Reddit posts, comments, search results and subreddit stats as structured…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "u": 21
+  },
+  {
+   "a": "instagram-followers-scraper",
+   "t": "Instagram Followers & Following Scraper, No Login",
+   "d": "Export the followers or following list of a public Instagram account: username, full…",
+   "f": "social-media.json",
+   "usd": 0.0008,
+   "u": 19
+  },
+  {
+   "a": "linkedin-post-search-scraper",
+   "t": "LinkedIn Post Search Scraper - Keyword Monitor",
+   "d": "Search public LinkedIn posts by one or many keywords.",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 19,
+   "pb": [
+    "linkedin-topic-engagers",
+    "buying-intent-posts"
+   ]
+  },
+  {
+   "a": "search-bluesky-posts",
+   "t": "Bluesky Post Search Scraper",
+   "d": "Search public Bluesky posts by keyword, phrase, author, hashtag, language and date (up…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 17
+  },
+  {
+   "a": "linkedin-groups-scraper",
+   "t": "LinkedIn Groups Scraper",
+   "d": "Search public LinkedIn groups by keyword or fetch a group URL: name, member count,…",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 16
+  },
+  {
+   "a": "vk-groups-scraper",
+   "t": "VK Groups Scraper",
+   "d": "Get public VK (VKontakte) communities, groups and public pages with members count,…",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 16
+  },
+  {
+   "a": "discord-all-in-one-scraper",
+   "t": "Discord Server Scraper — Invite Resolver & Directory Search",
+   "d": "Resolve Discord invite links in bulk to server profiles (member and online counts,…",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 15
+  },
+  {
+   "a": "instagram-posts-scraper",
+   "t": "Instagram Posts Scraper – Profiles, Hashtags & URLs",
+   "d": "Extract Instagram posts from profiles, hashtags and post URLs, with caption, likes,…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 12,
+   "r": true
+  },
+  {
+   "a": "linkedin-profile-posts-scraper",
+   "t": "LinkedIn Profile Posts Scraper: Full History",
+   "d": "Scrape a person's public LinkedIn posts by profile link, handle or ID: up to 1,000 each…",
+   "f": "social-media.json",
+   "usd": 0.001,
+   "u": 11
+  },
+  {
+   "a": "x-tweet-scraper",
+   "t": "X Tweet Scraper: Accounts, Hashtags & Tweet Links",
+   "d": "Scrape tweets from X (Twitter) by search query, hashtag, username or tweet URL.",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 11
+  },
+  {
+   "a": "linkedin-profile-details-scraper",
+   "t": "LinkedIn Profile Details Scraper",
+   "d": "Scrape public LinkedIn profile details by profile URL or handle: name, about summary,…",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 10,
+   "pb": [
+    "linkedin-profile-by-url"
+   ]
+  },
+  {
+   "a": "meta-threads-profile-posts-scraper",
+   "t": "Threads Scraper: Profile Posts, Media & Stats",
+   "d": "Pull the latest public posts from any list of Threads profiles.",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 10
+  },
+  {
+   "a": "pinterest-search-scraper",
+   "t": "Pinterest Search Scraper — Pins, Boards & Ideas",
+   "d": "Search Pinterest by keyword or Pinterest search URL and get pins, boards and users as…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "u": 10
+  },
+  {
+   "a": "facebook-group-members-scraper",
+   "t": "Facebook Group Members Scraper — Admins, Active Members",
+   "d": "Extract the active, visible members of public Facebook groups from recent post and…",
+   "f": "social-media.json",
+   "usd": 0.006,
+   "u": 9
+  },
+  {
+   "a": "instagram-following-scraper",
+   "t": "Instagram Following & Followers List Scraper",
+   "d": "Export the following and followers lists of an Instagram profile as structured JSON,…",
+   "f": "social-media.json",
+   "usd": 0.0007,
+   "u": 8
+  },
+  {
+   "a": "snapchat-spotlight-scraper",
+   "t": "Snapchat Spotlight Scraper",
+   "d": "Scrape Snapchat Spotlight videos from the trending feed by country or from Spotlight…",
+   "f": "social-media.json",
+   "usd": 0.0025,
+   "u": 8
+  },
+  {
+   "a": "facebook-followers-scraper",
+   "t": "Facebook Followers Scraper — Page Follower Counts & Growth",
+   "d": "Track public Facebook page follower counts and growth in bulk: handles, ids or URLs,…",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 7,
+   "pb": [
+    "dead-social-local-leads",
+    "social-presence-competitor-audit"
+   ]
+  },
+  {
+   "a": "whatsapp-group-link-search-scraper",
+   "t": "WhatsApp Group Link Search Scraper",
+   "d": "Find public WhatsApp group and channel invite links by keyword.",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 7
+  },
+  {
+   "a": "x-tweet-engagement-scraper",
+   "t": "X Tweet Engagement Scraper - Replies, Quotes & Retweeters",
+   "d": "Collect replies, quote tweets and retweeters of up to 50 X (Twitter) posts in one run.",
+   "f": "social-media.json",
+   "usd": 0.0032,
+   "u": 7
+  },
+  {
+   "a": "discord-username-checker",
+   "t": "Discord Username Availability Checker",
+   "d": "Bulk-check Discord username availability through Discord's signup API.",
+   "f": "social-media.json",
+   "usd": 0.006,
+   "u": 6
+  },
+  {
+   "a": "facebook-post-search-scraper",
+   "t": "Facebook Post Search — Keyword & Video Monitor",
+   "d": "Search Facebook videos and reels by keyword with no URLs, or watch public pages,…",
+   "f": "social-media.json",
+   "usd": 0.006,
+   "u": 6
+  },
+  {
+   "a": "linkedin-post-details-scraper",
+   "t": "LinkedIn Post Details Scraper: Get Post by URL",
+   "d": "Paste LinkedIn post links, get one row per post: text, author, likes, comments with…",
+   "f": "social-media.json",
+   "usd": 0.008,
+   "u": 6
+  },
+  {
+   "a": "facebook-likes-scraper",
+   "t": "Facebook Likes & Reactions Scraper",
+   "d": "Facebook post and reel URLs to one row each: total reactions, split by type (like, love,…",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 5
+  },
+  {
+   "a": "pinterest-scraper",
+   "t": "Pinterest Scraper — Pins, Boards & Profiles",
+   "d": "Scrape Pinterest pins from searches, boards, profiles and pin links, with full-size…",
+   "f": "social-media.json",
+   "usd": 0.001,
+   "u": 5
+  },
+  {
+   "a": "reddit-search-scraper",
+   "t": "Reddit Search Scraper",
+   "d": "Search public Reddit posts by keyword, phrase or subreddit, with title, body, subreddit,…",
+   "f": "social-media.json",
+   "usd": 0.00099,
+   "u": 5,
+   "pb": [
+    "buying-intent-posts",
+    "keyword-demand-research",
+    "social-listening"
+   ]
+  },
+  {
+   "a": "facebook-posts-scraper",
+   "t": "Facebook Posts Scraper",
+   "d": "Scrape public Facebook page, profile, group and post URLs into structured post records…",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 4
+  },
+  {
+   "a": "twitter-profile-followers-scraper",
+   "t": "X (Twitter) Followers & Following Scraper",
+   "d": "Export X (Twitter) followers and following lists plus profiles in bulk: username, bio,…",
+   "f": "social-media.json",
+   "usd": 0.0004,
+   "u": 4,
+   "pb": [
+    "social-presence-competitor-audit"
+   ]
+  },
+  {
+   "a": "x-twitter-quote-tweets-scraper",
+   "t": "X (Twitter) Quote Tweets Scraper",
+   "d": "Scrape the public quote tweets of any X (Twitter) post URL or numeric ID, up to 50 posts…",
+   "f": "social-media.json",
+   "usd": 0.0024,
+   "u": 4
+  },
+  {
+   "a": "douyin-comments-scraper",
+   "t": "Douyin Comments Scraper - Video Comment Threads & Replies",
+   "d": "Scrape public Douyin (抖音) video comments and nested replies from URLs, share links or…",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 3
+  },
+  {
+   "a": "facebook-group-posts-scraper",
+   "t": "Facebook Group Posts Scraper",
+   "d": "Scrape public Facebook group posts by group URL or ID, with post text, author, reaction,…",
+   "f": "social-media.json",
+   "usd": 0.0045,
+   "u": 3,
+   "pb": [
+    "buying-intent-posts"
+   ]
+  },
+  {
+   "a": "linkedin-user-comments-reactions-scraper",
+   "t": "LinkedIn Profile Comments & Reactions Scraper",
+   "d": "Scrape the comments and reactions a LinkedIn profile left on other people's posts:…",
+   "f": "social-media.json",
+   "usd": 0.0013,
+   "u": 3
+  },
+  {
+   "a": "threads-search-scraper",
+   "t": "Threads Search Scraper",
+   "d": "Search Meta Threads by keyword for public posts or by username for profiles.",
+   "f": "social-media.json",
+   "usd": 0.0022,
+   "u": 3,
+   "pb": [
+    "tiktok-vs-category-content"
+   ],
+   "r": true
+  },
+  {
+   "a": "tiktok-hashtag-scraper",
+   "t": "TikTok Hashtag Scraper - Video Analytics",
+   "d": "Scrape public TikTok hashtag videos: views, likes, comments, shares, saves, engagement…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 3,
+   "pb": [
+    "tiktok-vs-category-content",
+    "tiktok-creator-discovery"
+   ],
+   "r": true
+  },
+  {
+   "a": "tiktok-search-scraper",
+   "t": "TikTok Search Scraper - [Videos, Hashtags & Users]",
+   "d": "Scrape TikTok keyword, top, hashtag and user search results in one run: videos,…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 3,
+   "r": true
+  },
+  {
+   "a": "x-twitter-replies-scraper",
+   "t": "X (Twitter) Replies Scraper - Tweet Replies, No Login",
+   "d": "Export public replies to X (Twitter) posts from tweet URLs or IDs.",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 3
+  },
+  {
+   "a": "x-twitter-trends-scraper",
+   "t": "X Twitter Trends Scraper - Country Trends API",
+   "d": "Scrape current X (Twitter) trends worldwide or by country, with position, hashtag and…",
+   "f": "social-media.json",
+   "usd": 0.0005,
+   "u": 3
+  },
+  {
+   "a": "facebook-groups-scraper",
+   "t": "Facebook Groups Scraper",
+   "d": "Public Facebook group reports and posts by group URL or ID.",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 2
+  },
+  {
+   "a": "facebook-groups-search-scraper",
+   "t": "Facebook Groups Search Scraper — Exact Members",
+   "d": "Facebook group finder: search by keyword or link and get every group with its exact…",
+   "f": "social-media.json",
+   "usd": 0.0013,
+   "u": 2
+  },
+  {
+   "a": "facebook-page-scraper",
+   "t": "Facebook Page Scraper",
+   "d": "Turn public Facebook page URLs, handles or IDs into clean rows: name, category, email,…",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 2
+  },
+  {
+   "a": "facebook-user-posts-scraper",
+   "t": "Facebook User Posts Scraper — Profile Timeline",
+   "d": "Get recent public posts from Facebook profiles and pages.",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 2
+  },
+  {
+   "a": "instagram-account-age-checker",
+   "t": "Instagram Account Age Checker",
+   "d": "Estimate Instagram account age from usernames or profile URLs, with estimated created…",
+   "f": "social-media.json",
+   "usd": 0.015,
+   "u": 2
+  },
+  {
+   "a": "instagram-likes-scraper",
+   "t": "Instagram Likes Scraper - Likers + Like Counts (No Login)",
+   "d": "Get the people who liked any public Instagram post or Reel (username, name, profile…",
+   "f": "social-media.json",
+   "usd": 0.005,
+   "u": 2
+  },
+  {
+   "a": "instagram-reposts-scraper",
+   "t": "Instagram Reposts Scraper - Reposts Tab, Original Author",
+   "d": "Read the Reposts tab of public Instagram profiles: original author, caption, plays,…",
+   "f": "social-media.json",
+   "usd": 0.0025,
+   "u": 2
+  },
+  {
+   "a": "linkedin-post-analytics-scraper",
+   "t": "LinkedIn Post Analytics Scraper",
+   "d": "Score public LinkedIn posts from URLs: reactions, comments, engagement rate vs…",
+   "f": "social-media.json",
+   "usd": 0.0075,
+   "u": 2
+  },
+  {
+   "a": "reddit-subreddit-search-scraper",
+   "t": "Reddit Subreddit Search Scraper",
+   "d": "Find public Reddit communities by keyword.",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 2
+  },
+  {
+   "a": "skool-community-scraper",
+   "t": "Skool Community Scraper",
+   "d": "Scrape Skool.com communities without a login, with pricing, member counts, owner lead…",
+   "f": "social-media.json",
+   "usd": 0.005,
+   "u": 2
+  },
+  {
+   "a": "tiktok-user-search-scraper",
+   "t": "TikTok User Search Scraper - Creator Profiles",
+   "d": "Search TikTok users by keyword and extract public creator profiles with handles, bios,…",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 2,
+   "pb": [
+    "tiktok-creator-discovery"
+   ],
+   "r": true
+  },
+  {
+   "a": "x-twitter-profile-scraper",
+   "t": "X (Twitter) Profile Scraper - Bio, Followers & Verified",
+   "d": "Bulk-enrich up to 100 X (Twitter) handles, @handles or profile URLs per run.",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 2
+  },
+  {
+   "a": "xiaohongshu-search-scraper",
+   "t": "RedNote Xiaohongshu Search Scraper",
+   "d": "Search RedNote (Xiaohongshu) notes by keyword with an authorized session and return…",
+   "f": "social-media.json",
+   "usd": 0.0046,
+   "u": 2
+  },
+  {
+   "a": "discord-message-scraper",
+   "t": "Discord Message Scraper",
+   "d": "Scrape Discord channels, whole servers and threads with your own bot token via the…",
+   "f": "social-media.json",
+   "usd": 0.0003,
+   "u": 1
+  },
+  {
+   "a": "facebook-photos-scraper",
+   "t": "Facebook Photos Scraper",
+   "d": "Collect public Facebook Page photo galleries with pagination.",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "instagram-comments-scraper",
+   "t": "Instagram Comments Scraper — Posts & Reels, No Login",
+   "d": "Scrape public Instagram post and Reel comments from URLs: text, likes, time, commenter,…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 1
+  },
+  {
+   "a": "kuaishou-scraper",
+   "t": "Kuaishou Scraper: Videos, Users, Comments & Hot List",
+   "d": "Scrape Kuaishou (快手) videos by keyword or user, user search and profiles, video details…",
+   "f": "social-media.json",
+   "usd": 0.075,
+   "u": 1
+  },
+  {
+   "a": "linkedin-post-engagers-scraper",
+   "t": "LinkedIn Post Engagers Scraper",
+   "d": "Get the people who commented on or reacted to public LinkedIn posts: names, profile…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "u": 1,
+   "pb": [
+    "linkedin-topic-engagers"
+   ]
+  },
+  {
+   "a": "linkedin-post-reactions-scraper",
+   "t": "LinkedIn Post Reactions Scraper - Who Reacted",
+   "d": "Get the list of people who reacted to any public LinkedIn post: name, headline, profile…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "u": 1
+  },
+  {
+   "a": "linkedin-profile-reactions-scraper",
+   "t": "LinkedIn Profile Reactions Scraper",
+   "d": "Extract the posts a public LinkedIn profile reacted to (liked, celebrated, supported),…",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "pinterest-pins-scraper",
+   "t": "Pinterest Pins Scraper — Pin Details & Media",
+   "d": "Read exact public Pinterest pins from pin links, pin.it links or pin IDs.",
+   "f": "social-media.json",
+   "usd": 0.0025,
+   "u": 1
+  },
+  {
+   "a": "quora-scraper",
+   "t": "Quora Scraper",
+   "d": "Scrape Quora from a question, profile, space or topic URL, or a keyword, with the target…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "u": 1,
+   "pb": [
+    "social-listening",
+    "keyword-to-page-plan"
+   ]
+  },
+  {
+   "a": "reddit-archive-scraper",
+   "t": "Reddit Comment Search & Historical Archive Scraper",
+   "d": "Search Reddit comment text by keyword, even without a subreddit, and pull historical…",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "reddit-posts-scraper",
+   "t": "Reddit Posts Scraper — Subreddits, Search & Links",
+   "d": "Get Reddit posts from subreddit names, keyword searches and Reddit links in one form.",
+   "f": "social-media.json",
+   "usd": 0.0018,
+   "u": 1
+  },
+  {
+   "a": "sprinklr-alternative",
+   "t": "Reddit Conversation Monitor — Sprinklr Alternative",
+   "d": "Monitor public Reddit conversations for explicit brand or topic queries.",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "telegram-members-scraper",
+   "t": "Telegram Active Users Scraper",
+   "d": "Find active people in public Telegram groups and channels from the public preview.",
+   "f": "social-media.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "tiktok-comments-scraper",
+   "t": "TikTok Comments Scraper - Replies & Authors",
+   "d": "Scrape public TikTok video comments with replies, authors, likes, timestamps, pinned…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 1
+  },
+  {
+   "a": "tiktok-profile-mention-scraper",
+   "t": "TikTok Profile Mention Scraper — Who @Tagged This Creator",
+   "d": "Find public TikTok videos that @mention a profile.",
+   "f": "social-media.json",
+   "usd": 0.0035,
+   "u": 1
+  },
+  {
+   "a": "truth-social-all-in-one-scraper",
+   "t": "Truth Social Scraper - Posts and Profiles",
+   "d": "Get public Truth Social posts and profiles by account or link: text, likes, re-truths,…",
+   "f": "social-media.json",
+   "usd": 0.0035,
+   "u": 1
+  },
+  {
+   "a": "x-community-members-scraper",
+   "t": "X Community Members Scraper",
+   "d": "Scrape X (Twitter) Community members and community profiles, with handles, bios,…",
+   "f": "social-media.json",
+   "usd": 0.0012,
+   "u": 1
+  },
+  {
+   "a": "x-following-scraper",
+   "t": "X (Twitter) Following Scraper - Accounts a User Follows",
+   "d": "Export the accounts a public X (Twitter) user follows, for one or many handles per run.",
+   "f": "social-media.json",
+   "usd": 0.0003,
+   "u": 1
+  },
+  {
+   "a": "x-list-scraper",
+   "t": "X (Twitter) List Scraper — Members & Tweets",
+   "d": "Scrape X (Twitter) List members and timeline tweets by List URL or ID.",
+   "f": "social-media.json",
+   "usd": 0.0016,
+   "u": 1
+  },
+  {
+   "a": "x-media-scraper",
+   "t": "X (Twitter) Media Scraper & Downloader",
+   "d": "Download photos, videos and GIFs from X (Twitter) tweets and profiles, with direct media…",
+   "f": "social-media.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "x-retweeters-scraper",
+   "t": "X (Twitter) Retweeters Scraper",
+   "d": "Scrape who retweeted any public X (Twitter) post: retweeter username, display name, bio,…",
+   "f": "social-media.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "xiaohongshu-user-profile-scraper",
+   "t": "Xiaohongshu (RedNote) User Profile Scraper",
+   "d": "Scrape public Xiaohongshu (RedNote) user profiles from URLs, share links or user IDs,…",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "u": 1
+  },
+  {
+   "a": "beehiiv-newsletter-scraper",
+   "t": "Beehiiv Newsletter Scraper",
+   "d": "Scrape Beehiiv newsletters for posts, authors and newsletter metadata to support content…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "pb": [
+    "podcast-newsletter-sponsor-finder"
+   ]
+  },
+  {
+   "a": "brandwatch-alternative",
+   "t": "Brand vs Competitor Mention Monitor",
+   "d": "Compare your brand with up to five competitors across news, Reddit, Hacker News, YouTube…",
+   "f": "social-media.json",
+   "usd": 0.003
+  },
+  {
+   "a": "discord-member-scraper",
+   "t": "Discord Member & Role Audit: Roster Export via Your Own Bot",
+   "d": "Export your Discord server members with roles, powerful permissions, join dates and new…",
+   "f": "social-media.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "discord-server-scraper",
+   "t": "Discord Server Structure & Permissions Audit",
+   "d": "Export a Discord server with your bot token, including messages, members, channels,…",
+   "f": "social-media.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "douyin-hot-search-scraper",
+   "t": "Douyin Hot Search Scraper - 抖音热榜 Trending Topics",
+   "d": "Scrape Douyin (抖音) hot search: 7 live boards (hot, seeding, entertainment, social,…",
+   "f": "social-media.json",
+   "usd": 0.005
+  },
+  {
+   "a": "douyin-profile-scraper",
+   "t": "Douyin Profile Scraper",
+   "d": "Scrape public Douyin (抖音) creator profiles by profile link, v.douyin.com share link or…",
+   "f": "social-media.json",
+   "usd": 0.007
+  },
+  {
+   "a": "facebook-comments-scraper",
+   "t": "Facebook Comments Scraper — Posts & Reels",
+   "d": "Scrape public comments from Facebook post and reel URLs into clean records with author,…",
+   "f": "social-media.json",
+   "usd": 0.001
+  },
+  {
+   "a": "facebook-hashtag-scraper",
+   "t": "Facebook Hashtag Scraper - Ad Library Search by Hashtag",
+   "d": "Search Meta Ad Library by hashtag and get matching ads, advertisers, creative assets,…",
+   "f": "social-media.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "facebook-search-scraper",
+   "t": "Facebook Search Scraper",
+   "d": "Search Facebook by keyword across Events, Marketplace and the Ad Library (ads and…",
+   "f": "social-media.json",
+   "usd": 0.005
+  },
+  {
+   "a": "google-forums-search-scraper",
+   "t": "Google Forums Search Scraper — Public Discussions",
+   "d": "Scrape Google's Forums tab: public discussion threads from Reddit, Quora, Stack Overflow…",
+   "f": "social-media.json",
+   "usd": 0.01,
+   "pb": [
+    "social-listening"
+   ]
+  },
+  {
+   "a": "hacker-news-scraper",
+   "t": "Hacker News Scraper: Stories, Comments & Who Is Hiring Jobs",
+   "d": "Scrape Hacker News: front page lists (top, new, best, Ask, Show, jobs), story and…",
+   "f": "social-media.json",
+   "usd": 0.0002
+  },
+  {
+   "a": "instagram-location-posts-scraper",
+   "t": "Instagram Location Posts Scraper",
+   "d": "Get public Instagram posts geotagged at any place, or its local creators, by place name,…",
+   "f": "social-media.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "instagram-post-details-scraper",
+   "t": "Instagram Post and Reel Details API",
+   "d": "Get a public Instagram post or Reel by URL with caption, author, likes, comments,…",
+   "f": "social-media.json",
+   "usd": 0.008
+  },
+  {
+   "a": "instagram-post-engagers-scraper",
+   "t": "Instagram Post Engagers Scraper",
+   "d": "Extract Instagram post engagers from public post and Reel URLs: commenter usernames,…",
+   "f": "social-media.json",
+   "usd": 0.008
+  },
+  {
+   "a": "instagram-profile-stats-scraper",
+   "t": "Instagram Profile Stats Scraper",
+   "d": "Bulk-scrape public Instagram follower, following and post counts from usernames,…",
+   "f": "social-media.json",
+   "usd": 0.0035,
+   "pb": [
+    "creator-vetting-report",
+    "social-presence-competitor-audit"
+   ],
+   "r": true
+  },
+  {
+   "a": "instagram-tagged-posts-scraper",
+   "t": "Instagram Tagged Posts Scraper – Posts a Profile Is Tagged In",
+   "d": "Get public Instagram posts where a profile is tagged, newest first.",
+   "f": "social-media.json",
+   "usd": 0.0018,
+   "pb": [
+    "hashtag-brand-tag-lookalike-creators"
+   ]
+  },
+  {
+   "a": "journalist-request-finder",
+   "t": "Journalist Request Finder: #JournoRequest & HARO",
+   "d": "Finds fresh journalist source requests in one list: #journorequest posts on X, Bluesky…",
+   "f": "social-media.json",
+   "usd": 0.0016,
+   "pb": [
+    "digital-pr-journalist-requests"
+   ],
+   "r": true
+  },
+  {
+   "a": "lemon8-scraper",
+   "t": "Lemon8 Scraper: Posts, Hashtags, Comments & Profiles",
+   "d": "Scrape Lemon8 (US) posts by keyword or hashtag, full post details by link, comments with…",
+   "f": "social-media.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "linkedin-batch-profile-posts-scraper",
+   "t": "LinkedIn Batch Profile Posts Scraper",
+   "d": "Scrape recent public LinkedIn posts from a batch of person profiles for ABM monitoring,…",
+   "f": "social-media.json",
+   "usd": 0.018
+  },
+  {
+   "a": "linkedin-comment-replies-reactions-scraper",
+   "t": "LinkedIn Comment Replies & Reactions Scraper",
+   "d": "Extract LinkedIn comments, nested replies when public data includes them, and post…",
+   "f": "social-media.json",
+   "usd": 0.005
+  },
+  {
+   "a": "linkedin-comments-scraper",
+   "t": "LinkedIn Comments Scraper - [✅ No Cookies]",
+   "d": "Extract public LinkedIn post comments and replies with structured author, text,…",
+   "f": "social-media.json",
+   "usd": 0.006
+  },
+  {
+   "a": "linkedin-fresh-profile-data-scraper",
+   "t": "LinkedIn Fresh Profile Data Scraper",
+   "d": "Scrape public LinkedIn profile data from profile URLs or handles: name, about, location,…",
+   "f": "social-media.json",
+   "usd": 0.0115
+  },
+  {
+   "a": "linkedin-post-comments-engagements-scraper",
+   "t": "LinkedIn Post Comments & Engagements Scraper",
+   "d": "Paste public LinkedIn post or article URLs to get each visible comment (text, commenter…",
+   "f": "social-media.json",
+   "usd": 0.005
+  },
+  {
+   "a": "linkedin-profile-comments-scraper",
+   "t": "LinkedIn Profile Comments Scraper",
+   "d": "Give a LinkedIn profile URL and get the commenters on that person's recent posts, with…",
+   "f": "social-media.json",
+   "usd": 0.006
+  },
+  {
+   "a": "linkedin-services-search-scraper",
+   "t": "LinkedIn Services Search Scraper",
+   "d": "Search LinkedIn service providers by keyword and location.",
+   "f": "social-media.json",
+   "usd": 0.0019
+  },
+  {
+   "a": "pinterest-boards-scraper",
+   "t": "Pinterest Boards Scraper — User Board Lists & Pins",
+   "d": "Scrape Pinterest boards by board URL or username.",
+   "f": "social-media.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "pipixia-scraper",
+   "t": "Pipixia Scraper: Posts, Comments, Hashtags & Hot Lists",
+   "d": "Scrape Pipixia (皮皮虾) posts by keyword, hashtag or user, post details by link, comments,…",
+   "f": "social-media.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "reddit-comments-scraper",
+   "t": "Reddit Comments Scraper",
+   "d": "Get all comments and replies from Reddit threads or a user's comment history.",
+   "f": "social-media.json",
+   "usd": 0.0013
+  },
+  {
+   "a": "reddit-comments-search-scraper",
+   "t": "Reddit Comments Search Scraper",
+   "d": "Search public Reddit comments by keyword and get clean, structured records for social…",
+   "f": "social-media.json",
+   "usd": 0.0024,
+   "r": true
+  },
+  {
+   "a": "reddit-media-downloader",
+   "t": "Reddit Media Downloader",
+   "d": "Download Reddit-hosted images, galleries, GIFs and video or audio streams from public…",
+   "f": "social-media.json",
+   "usd": 0.006
+  },
+  {
+   "a": "reddit-trends-scraper",
+   "t": "Reddit Trends Scraper",
+   "d": "Find the fastest-rising Reddit posts in the subreddits you choose, ranked by points and…",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "r": true
+  },
+  {
+   "a": "reddit-user-profile-scraper",
+   "t": "Reddit User Profile Scraper",
+   "d": "Scrape public Reddit profiles and submitted-post history from usernames or profile URLs,…",
+   "f": "social-media.json",
+   "usd": 0.0075
+  },
+  {
+   "a": "snapchat-profile-scraper",
+   "t": "Snapchat Profile Scraper - No Cookies",
+   "d": "Scrape public Snapchat profiles by username or URL.",
+   "f": "social-media.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "stack-overflow-questions-scraper",
+   "t": "Stack Overflow Scraper: Questions, Answers & Tags",
+   "d": "Scrape Stack Overflow and any Stack Exchange site (Super User, Server Fault, Ask Ubuntu…",
+   "f": "social-media.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "substack-posts-scraper",
+   "t": "Substack Posts Scraper",
+   "d": "Scrape Substack newsletter posts from any publication on a subdomain or custom domain.",
+   "f": "social-media.json",
+   "usd": 0.0015,
+   "pb": [
+    "podcast-newsletter-sponsor-finder"
+   ]
+  },
+  {
+   "a": "telegram-channel-info-scraper",
+   "t": "Telegram Channel Info Scraper",
+   "d": "Scrape public Telegram channel and group info: exact subscribers, bio, verified badge,…",
+   "f": "social-media.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "telegram-media-downloader",
+   "t": "Telegram Media Downloader & Scraper",
+   "d": "Download photos, videos, voice notes and stickers from public Telegram channels, with…",
+   "f": "social-media.json",
+   "usd": 0.002
+  },
+  {
+   "a": "threads-posts-scraper",
+   "t": "Threads Posts Scraper",
+   "d": "Extract structured public Threads posts from profile handles, profile URLs, and…",
+   "f": "social-media.json",
+   "usd": 0.005
+  },
+  {
+   "a": "threads-replies-scraper",
+   "t": "Threads Replies Scraper",
+   "d": "Extract public Threads replies from post URLs: reply text, author, likes, nested reply…",
+   "f": "social-media.json",
+   "usd": 0.0019
+  },
+  {
+   "a": "tiktok-followers-scraper",
+   "t": "TikTok Followers Scraper - Followers & Following",
+   "d": "Scrape public TikTok followers and following profiles from any account, with usernames,…",
+   "f": "social-media.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "tiktok-following-scraper",
+   "t": "TikTok Following Scraper",
+   "d": "Export the public accounts followed by any TikTok profile, with usernames, profile URLs,…",
+   "f": "social-media.json",
+   "usd": 0.002
+  },
+  {
+   "a": "twitter-trends-scraper",
+   "t": "Twitter Trends Scraper",
+   "d": "Collect X (Twitter) trending topics by country, city, or worldwide with historical…",
+   "f": "social-media.json",
+   "usd": 0.0002
+  },
+  {
+   "a": "vk-posts-scraper",
+   "t": "VK Posts Scraper",
+   "d": "Scrape public VK wall posts, plus keyword search with your VK token, for social…",
+   "f": "social-media.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "weibo-scraper",
+   "t": "Weibo Scraper - Hot Topics, Posts & Users",
+   "d": "Scrape Weibo hot topics, keyword posts and user timelines with no login or cookie.",
+   "f": "social-media.json",
+   "usd": 0.005
+  },
+  {
+   "a": "x-community-tweets-scraper",
+   "t": "X Community Tweets Scraper — Deep History, Filters, No Login",
+   "d": "Collect public tweets from any X Community: up to 2,000 per Community, free filters…",
+   "f": "social-media.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "x-post-detail-scraper",
+   "t": "X (Twitter) Post Detail Scraper",
+   "d": "Scrape full X (Twitter) post details by URL or tweet ID: text, author, metrics, media,…",
+   "f": "social-media.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "xiaohongshu-note-detail-scraper",
+   "t": "Rednote (Xiaohongshu) Note Detail Scraper",
+   "d": "Scrape public Xiaohongshu (RedNote / 小红书) note details from note links, share links or…",
+   "f": "social-media.json",
+   "usd": 0.055
+  },
+  {
+   "a": "instagram-niche-influencer-finder",
+   "t": "Instagram Influencer Finder — Niche Search, Engagement & Emails",
+   "d": "Find Instagram influencers by niche: describe a topic like 'vegan skincare' or paste…",
+   "f": "influencer-creators.json",
+   "usd": 0.013,
+   "u": 22,
+   "pb": [
+    "instagram-creator-discovery"
+   ],
+   "r": true
+  },
+  {
+   "a": "tiktok-shop-creators-scraper",
+   "t": "TikTok Shop Creators Finder — Affiliates, Sales & Emails",
+   "d": "Find TikTok Shop creators and affiliates by niche keyword.",
+   "f": "influencer-creators.json",
+   "usd": 0.004,
+   "u": 7,
+   "pb": [
+    "tiktok-creator-discovery",
+    "tiktok-shop-affiliate-creators"
+   ]
+  },
+  {
+   "a": "social-media-influencer-scraper",
+   "t": "Social Media Influencer Scraper",
+   "d": "Discover public Instagram, TikTok, and YouTube creators by keyword or profile URL.",
+   "f": "influencer-creators.json",
+   "usd": 0.01,
+   "u": 2,
+   "pb": [
+    "cross-platform-creator-search"
+   ]
+  },
+  {
+   "a": "find-instagram-related-profiles-scraper",
+   "t": "Instagram Related Profiles Scraper",
+   "d": "Discover lookalike and related Instagram profiles from seed accounts — ideal for B2B…",
+   "f": "influencer-creators.json",
+   "usd": 0.0032,
+   "u": 1,
+   "pb": [
+    "hashtag-brand-tag-lookalike-creators"
+   ]
+  },
+  {
+   "a": "instagram-fake-follower-auditor",
+   "t": "Instagram Fake Follower Auditor",
+   "d": "Audit public Instagram profiles for fake-follower risk with explainable public-signal…",
+   "f": "influencer-creators.json",
+   "usd": 0.02,
+   "u": 1,
+   "pb": [
+    "instagram-creator-discovery",
+    "creator-vetting-report"
+   ]
+  },
+  {
+   "a": "behance-projects-scraper",
+   "t": "Behance Scraper: Projects, Creators & Portfolios",
+   "d": "Collect Behance design projects and creators: titles, covers, views, appreciations,…",
+   "f": "influencer-creators.json",
+   "usd": 0.002
+  },
+  {
+   "a": "douyin-xingtu-creator-scraper",
+   "t": "Douyin Xingtu Scraper: Creator Prices, Audience & Rankings",
+   "d": "Scrape Douyin Xingtu (巨量星图), the official Douyin creator ad marketplace: creator ad…",
+   "f": "influencer-creators.json",
+   "usd": 0.002
+  },
+  {
+   "a": "grin-alternative",
+   "t": "GRIN Alternative — Influencer Campaign Post Tracker",
+   "d": "Track public Instagram, TikTok and YouTube campaign posts from supplied links.",
+   "f": "influencer-creators.json",
+   "usd": 0.01
+  },
+  {
+   "a": "influencer-marketing-intelligence-scraper",
+   "t": "Influencer Analytics Report: Instagram, TikTok, YouTube",
+   "d": "Analyze known Instagram, TikTok and YouTube creators from a plain list of links.",
+   "f": "influencer-creators.json",
+   "usd": 0.04,
+   "pb": [
+    "creator-vetting-report"
+   ],
+   "r": true
+  },
+  {
+   "a": "link-in-bio-page-scraper",
+   "t": "Link in Bio Scraper: Stan, Komi, Linkme, Pillar & Taplink",
+   "d": "Read public link-in-bio pages on Stan, Komi, Linkme, Pillar and Taplink: name, bio,…",
+   "f": "influencer-creators.json",
+   "usd": 0.0008,
+   "pb": [
+    "creator-contact-extraction"
+   ]
+  },
+  {
+   "a": "patreon-scraper",
+   "t": "Patreon Scraper — Creator Earnings, Tiers & Members",
+   "d": "Scrape public Patreon creators by username or URL: profile, membership tiers and prices,…",
+   "f": "influencer-creators.json",
+   "usd": 0.0035
+  },
+  {
+   "a": "socialblade-alternative",
+   "t": "Social Blade Alternative — Instagram, TikTok, YouTube",
+   "d": "Track follower growth for Instagram, TikTok and YouTube profiles in one run.",
+   "f": "influencer-creators.json",
+   "usd": 0.012,
+   "pb": [
+    "creator-vetting-report"
+   ]
+  },
+  {
+   "a": "xiaohongshu-pugongying-creator-scraper",
+   "t": "Xiaohongshu Pugongying Scraper: Creator Prices & Audience",
+   "d": "Find Xiaohongshu (RED) creators on Pugongying (蒲公英) by keyword, filters or similar…",
+   "f": "influencer-creators.json",
+   "usd": 0.01
+  },
+  {
+   "a": "instagram-reels-scraper",
+   "t": "Instagram Reels Scraper — Profiles, Hashtags & Reel URLs",
+   "d": "Scrape public Instagram Reels from profiles, hashtags or Reel URLs.",
+   "f": "video-youtube.json",
+   "usd": 0.0015,
+   "u": 181
+  },
+  {
+   "a": "tiktok-trending-videos-scraper",
+   "t": "TikTok Trending Videos Scraper",
+   "d": "Get the videos TikTok is pushing right now: 21 Explore categories, views per hour,…",
+   "f": "video-youtube.json",
+   "usd": 0.004,
+   "u": 137,
+   "r": true
+  },
+  {
+   "a": "instagram-trending-reels-scraper",
+   "t": "Instagram Trending Reels Scraper — Viral Reels",
+   "d": "Get a fresh, deduplicated sample of trending and viral Instagram Reels.",
+   "f": "video-youtube.json",
+   "usd": 0.005,
+   "u": 31
+  },
+  {
+   "a": "youtube-video-downloader",
+   "t": "YouTube Video Downloader - Videos, Audio and Metadata",
+   "d": "Download permitted YouTube videos or audio to Apify key-value storage from one or more…",
+   "f": "video-youtube.json",
+   "usd": 0.012,
+   "u": 23
+  },
+  {
+   "a": "vimeo-video-downloader",
+   "t": "Vimeo Video Downloader: Links, Captions & Metadata",
+   "d": "Download public and unlisted Vimeo videos by URL or ID: save full-resolution MP4 files,…",
+   "f": "video-youtube.json",
+   "usd": 0.0035,
+   "u": 16
+  },
+  {
+   "a": "tiktok-video-search-scraper",
+   "t": "TikTok Video Search Scraper — Keywords, Hashtags & Filters",
+   "d": "Search TikTok videos by keyword or hashtag and get 100-200 videos per keyword with…",
+   "f": "video-youtube.json",
+   "usd": 0.001,
+   "u": 12
+  },
+  {
+   "a": "youtube-shorts-scraper",
+   "t": "YouTube Shorts Scraper — Search, Channel & Hashtag",
+   "d": "Scrape YouTube Shorts by keyword, channel, hashtag or Short URL: views, likes, comments,…",
+   "f": "video-youtube.json",
+   "usd": 0.02,
+   "u": 12
+  },
+  {
+   "a": "youtube-search-scraper",
+   "t": "YouTube Search Scraper: Videos, Channels, Shorts",
+   "d": "Scrape YouTube search results for videos, channels, playlists with title,…",
+   "f": "video-youtube.json",
+   "usd": 0.002,
+   "u": 11,
+   "r": true
+  },
+  {
+   "a": "all-in-one-media-downloader",
+   "t": "Media Downloader - All-in-One Video, Audio and Metadata",
+   "d": "Download permitted public videos or audio from many supported media sites, save the…",
+   "f": "video-youtube.json",
+   "usd": 0.013,
+   "u": 9
+  },
+  {
+   "a": "instagram-profile-reels-scraper",
+   "t": "Instagram Profile Reels Scraper & Creator Stats",
+   "d": "Scrape public Instagram Reels from a profile's Reels tab by username or profile URL.",
+   "f": "video-youtube.json",
+   "usd": 0.001,
+   "u": 9
+  },
+  {
+   "a": "tiktok-live-scraper",
+   "t": "TikTok Live Scraper — Status, Room Search & Top Gifters",
+   "d": "TikTok LIVE scraper: is-live check by username, live-room metadata with viewer count and…",
+   "f": "video-youtube.json",
+   "usd": 0.005,
+   "u": 8
+  },
+  {
+   "a": "dailymotion-video-downloader",
+   "t": "Dailymotion Scraper & Video Downloader",
+   "d": "Download Dailymotion videos to MP4 and extract metadata, stream URLs, subtitles, and…",
+   "f": "video-youtube.json",
+   "usd": 0.004,
+   "u": 7
+  },
+  {
+   "a": "facebook-video-transcript-extractor",
+   "t": "Facebook Video Transcript Extractor",
+   "d": "Get the spoken words of Facebook videos and Reels as text, SRT and VTT.",
+   "f": "video-youtube.json",
+   "usd": 0.01,
+   "u": 6
+  },
+  {
+   "a": "facebook-video-downloader",
+   "t": "Facebook Video Downloader - Reels HD & SD Links",
+   "d": "Get direct HD and SD download links for public Facebook videos and Reels, with link…",
+   "f": "video-youtube.json",
+   "usd": 0.0065,
+   "u": 5
+  },
+  {
+   "a": "instagram-transcript-scraper",
+   "t": "Instagram Transcript Scraper — Reels to Text",
+   "d": "Instagram reel transcripts from links, creator names or keywords: full text, timed…",
+   "f": "video-youtube.json",
+   "usd": 0.01,
+   "u": 5
+  },
+  {
+   "a": "youtube-to-mp3-downloader",
+   "t": "YouTube to MP3 Downloader - Audio, Talks & Podcasts",
+   "d": "Convert authorized YouTube videos and playlists to MP3, M4A, Opus, WAV or FLAC with your…",
+   "f": "video-youtube.json",
+   "usd": 0.006,
+   "u": 5
+  },
+  {
+   "a": "instagram-reels-search-scraper",
+   "t": "Instagram Reels Search Scraper - Keyword & Hashtag",
+   "d": "Search public Instagram Reels by keyword or hashtag.",
+   "f": "video-youtube.json",
+   "usd": 0.0015,
+   "u": 4,
+   "r": true
+  },
+  {
+   "a": "instagram-stories-downloader",
+   "t": "Instagram Stories Downloader",
+   "d": "Download active Instagram stories and highlights from public profiles.",
+   "f": "video-youtube.json",
+   "usd": 0.01,
+   "u": 3
+  },
+  {
+   "a": "douyin-transcripts-scraper",
+   "t": "Douyin Transcripts Scraper",
+   "d": "Get Douyin video transcripts from links, share text or IDs, with timed cues, word…",
+   "f": "video-youtube.json",
+   "usd": 0.014,
+   "u": 1
+  },
+  {
+   "a": "facebook-page-video-downloader",
+   "t": "Facebook Page Video Downloader",
+   "d": "Discover videos from public Facebook Page Videos and Reels tabs, paginate and…",
+   "f": "video-youtube.json",
+   "usd": 0.0005,
+   "u": 1
+  },
+  {
+   "a": "instagram-video-downloader",
+   "t": "Instagram Video Downloader",
+   "d": "Download public Instagram Reels, video posts and IGTV by URL, with direct MP4 link,…",
+   "f": "video-youtube.json",
+   "usd": 0.007,
+   "u": 1
+  },
+  {
+   "a": "loom-video-downloader",
+   "t": "Loom Video Downloader: MP4 Link and Details",
+   "d": "Turn public Loom share and embed links into temporary MP4 download links with title,…",
+   "f": "video-youtube.json",
+   "usd": 0.0025,
+   "u": 1
+  },
+  {
+   "a": "pinterest-video-downloader",
+   "t": "Pinterest Video Downloader — MP4 + HLS Links",
+   "d": "Download Pinterest videos with direct MP4 and HLS links, thumbnail, creator, duration…",
+   "f": "video-youtube.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "rumble-video-scraper",
+   "t": "Rumble Scraper: Videos, Channels, Comments & Transcripts",
+   "d": "Scrape Rumble videos by search term, channel or link: title, views, date, duration and…",
+   "f": "video-youtube.json",
+   "usd": 0.0007,
+   "u": 1
+  },
+  {
+   "a": "snapchat-video-downloader",
+   "t": "Snapchat Video Downloader",
+   "d": "Download public Snapchat Spotlight videos as MP4 files from video links, share links or…",
+   "f": "video-youtube.json",
+   "usd": 0.005,
+   "u": 1
+  },
+  {
+   "a": "tiktok-live-search-scraper",
+   "t": "TikTok Live Search Scraper",
+   "d": "Search public TikTok LIVE rooms by keyword.",
+   "f": "video-youtube.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "tiktok-live-status-monitor",
+   "t": "TikTok Live Status Monitor",
+   "d": "Check TikTok LIVE status from usernames or profile URLs, with live flag, room title,…",
+   "f": "video-youtube.json",
+   "usd": 0.006,
+   "u": 1
+  },
+  {
+   "a": "tiktok-no-watermark-downloader",
+   "t": "TikTok Video Downloader - No Watermark MP4 + MP3",
+   "d": "Download TikTok videos as no-watermark MP4 files plus optional MP3 audio and cover…",
+   "f": "video-youtube.json",
+   "usd": 0.01,
+   "u": 1
+  },
+  {
+   "a": "tiktok-transcript-scraper",
+   "t": "TikTok Transcript Scraper",
+   "d": "AI transcript extractor for TikTok videos.",
+   "f": "video-youtube.json",
+   "usd": 0.0055,
+   "u": 1
+  },
+  {
+   "a": "video-intelligence-analyzer",
+   "t": "AI Video Analyzer - Transcript, Summary & Hooks",
+   "d": "Turn YouTube, TikTok and Instagram speech into transcripts, source-linked summaries,…",
+   "f": "video-youtube.json",
+   "usd": 0.045,
+   "u": 1
+  },
+  {
+   "a": "video-subtitle-extractor",
+   "t": "Video & Podcast Transcript Extractor",
+   "d": "Transcripts and subtitles from any video, podcast feed or audio file: YouTube, TikTok,…",
+   "f": "video-youtube.json",
+   "usd": 0.005,
+   "u": 1
+  },
+  {
+   "a": "youtube-channel-scraper",
+   "t": "YouTube Channel Scraper",
+   "d": "Scrape public YouTube channel profiles and recent videos by URL, channel ID or @handle,…",
+   "f": "video-youtube.json",
+   "usd": 0.006,
+   "u": 1,
+   "r": true
+  },
+  {
+   "a": "youtube-channel-statistics-scraper",
+   "t": "YouTube Channel Stats Checker: Subscribers, Views & Links",
+   "d": "Bulk enrich known YouTube channels with public statistics only — subscribers, views,…",
+   "f": "video-youtube.json",
+   "usd": 0.0035,
+   "u": 1,
+   "pb": [
+    "youtube-creator-discovery",
+    "creator-vetting-report",
+    "social-presence-competitor-audit"
+   ]
+  },
+  {
+   "a": "youtube-community-posts-scraper",
+   "t": "YouTube Community Posts Scraper",
+   "d": "Scrape public YouTube Community posts from channel handles, channel URLs, channel IDs or…",
+   "f": "video-youtube.json",
+   "usd": 0.0027,
+   "u": 1
+  },
+  {
+   "a": "bilibili-scraper",
+   "t": "Bilibili Scraper - Creator & Video Growth Tracker",
+   "d": "Track Bilibili (哔哩哔哩) creators, keywords and videos.",
+   "f": "video-youtube.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "douyin-video-scraper",
+   "t": "Douyin Video Scraper - Metadata from URLs & Aweme IDs",
+   "d": "Scrape public Douyin (抖音) videos from URLs, share links or aweme IDs, one row per video…",
+   "f": "video-youtube.json",
+   "usd": 0.0072
+  },
+  {
+   "a": "facebook-media-downloader",
+   "t": "Facebook Media Downloader - Photos, Reels, Videos",
+   "d": "Get direct links for public Facebook photos, photo posts, Reels and videos by link, ID…",
+   "f": "video-youtube.json",
+   "usd": 0.008
+  },
+  {
+   "a": "kwai-video-scraper",
+   "t": "Kwai Scraper: Videos, Creators, Hashtags & Search",
+   "d": "Scrape Kwai short videos by keyword, hashtag, creator, playlist or link.",
+   "f": "video-youtube.json",
+   "usd": 0.001
+  },
+  {
+   "a": "loom-transcript-scraper",
+   "t": "Loom Transcript Scraper - Text, SRT & VTT",
+   "d": "Turn public Loom videos, folders or page links into transcripts with speakers, chapters,…",
+   "f": "video-youtube.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "terabox-video-downloader",
+   "t": "Terabox Share Link Scraper (Files, Folders, MD5)",
+   "d": "List the files inside public TeraBox share links: file names, sizes, types, MD5 hashes,…",
+   "f": "video-youtube.json",
+   "usd": 0.004
+  },
+  {
+   "a": "tiktok-profile-videos-scraper",
+   "t": "TikTok Profile Videos Scraper - All Posts & Stats",
+   "d": "Get every public video from TikTok profiles by username, URL or user id: views, likes,…",
+   "f": "video-youtube.json",
+   "usd": 0.00072,
+   "r": true
+  },
+  {
+   "a": "tiktok-slideshow-downloader",
+   "t": "TikTok Slideshow Downloader",
+   "d": "Save public TikTok slideshow photos with custom filenames, labels, SHA-256 checksums and…",
+   "f": "video-youtube.json",
+   "usd": 0.0001
+  },
+  {
+   "a": "tiktok-video-scraper",
+   "t": "TikTok Video Scraper - Video Details & Profile Feeds",
+   "d": "Scrape TikTok video details and creator profile videos, with captions, metrics, direct…",
+   "f": "video-youtube.json",
+   "usd": 0.0045
+  },
+  {
+   "a": "toutiao-scraper",
+   "t": "Toutiao Scraper: Articles, Comments & Hot List",
+   "d": "Scrape Toutiao (今日头条): the hot list, full article and video details, comments and a…",
+   "f": "video-youtube.json",
+   "usd": 0.0018
+  },
+  {
+   "a": "wechat-channels-video-scraper",
+   "t": "WeChat Channels Scraper: Creator Videos, Comments & Details",
+   "d": "Scrape WeChat Channels (视频号): a creator's videos with likes, saves, shares and comment…",
+   "f": "video-youtube.json",
+   "usd": 0.075
+  },
+  {
+   "a": "whatnot-scraper",
+   "t": "Whatnot Scraper: Sellers, Live Shows & Listings",
+   "d": "Scrape Whatnot sellers, live shows, listings, reviews and top-seller boards: prices,…",
+   "f": "video-youtube.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "whop-content-rewards-scraper",
+   "t": "Whop Content Rewards Scraper: Clipping Campaigns",
+   "d": "Get every live Whop Content Rewards clipping and UGC campaign: pay per 1,000 views on…",
+   "f": "video-youtube.json",
+   "usd": 0.0004
+  },
+  {
+   "a": "xigua-video-scraper",
+   "t": "Xigua Video Scraper: Videos, Creators, Comments & Search",
+   "d": "Scrape Xigua Video (西瓜视频): keyword search, a creator's videos, video details, comments…",
+   "f": "video-youtube.json",
+   "usd": 0.0024
+  },
+  {
+   "a": "yahoo-search-scraper",
+   "t": "Yahoo Search Scraper: Web, Images & Videos",
+   "d": "Scrape Yahoo search results for any keyword: web results with ads, AI answer, 'people…",
+   "f": "video-youtube.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "youku-video-scraper",
+   "t": "Youku Scraper: Videos, Shows, Episodes & Hot Lists",
+   "d": "Scrape Youku (优酷) video and episode details by link or ID, every episode of a show, and…",
+   "f": "video-youtube.json",
+   "usd": 0.003
+  },
+  {
+   "a": "youtube-ai-transcript-extractor",
+   "t": "YouTube AI Transcript Extractor",
+   "d": "Extract YouTube transcripts with an AI-generated summary, topics, chapters, action…",
+   "f": "video-youtube.json",
+   "usd": 0.005
+  },
+  {
+   "a": "youtube-channel-search-scraper",
+   "t": "YouTube Channel Search Scraper",
+   "d": "Search public YouTube channels by keyword.",
+   "f": "video-youtube.json",
+   "usd": 0.00125,
+   "pb": [
+    "youtube-creator-discovery"
+   ]
+  },
+  {
+   "a": "youtube-channel-videos-scraper",
+   "t": "YouTube Channel Videos Scraper — Metadata & Metrics",
+   "d": "Scrape public YouTube channel videos and Shorts with titles, descriptions, dates, views,…",
+   "f": "video-youtube.json",
+   "usd": 0.0025,
+   "pb": [
+    "youtube-creator-discovery"
+   ]
+  },
+  {
+   "a": "youtube-comments-scraper",
+   "t": "YouTube Comments Scraper (with Replies)",
+   "d": "Scrape YouTube comments and replies from videos and Shorts by URL or ID.",
+   "f": "video-youtube.json",
+   "usd": 0.0006,
+   "pb": [
+    "social-listening",
+    "youtube-transcripts-and-comments"
+   ],
+   "r": true
+  },
+  {
+   "a": "youtube-playlist-scraper",
+   "t": "YouTube Playlist Scraper — Public Video Metadata",
+   "d": "Extract public YouTube playlist videos in order and optionally download each one as an…",
+   "f": "video-youtube.json",
+   "usd": 0.001
+  },
+  {
+   "a": "youtube-transcript-extractor",
+   "t": "YouTube Transcript and Subtitle Data Scraper",
+   "d": "Extract YouTube transcripts from video URLs, playlists, channels or search queries.",
+   "f": "video-youtube.json",
+   "usd": 0.005,
+   "pb": [
+    "youtube-transcripts-and-comments"
+   ]
+  },
+  {
+   "a": "tiktok-ads-scraper",
+   "t": "TikTok Ads Scraper — Creative Center Top Ads",
+   "d": "Scrape TikTok Creative Center Top Ads: video URLs, brand, likes, CTR rank, budget level,…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0025,
+   "u": 42
+  },
+  {
+   "a": "google-ads-scraper",
+   "t": "Google Ads Scraper — Live Search Sponsored Ads",
+   "d": "Scrape live Google Search sponsored (PPC) ads by keyword, country, city and device: one…",
+   "f": "ads-intelligence.json",
+   "usd": 0.005,
+   "u": 28,
+   "pb": [
+    "competitor-paid-keywords",
+    "advertiser-leads-by-keyword"
+   ]
+  },
+  {
+   "a": "facebook-ads-library-scraper",
+   "t": "Facebook Ads Library Scraper - Meta Ad Spy",
+   "d": "Scrape public Meta/Facebook Ad Library ads by keyword, Ad Library URL, advertiser page…",
+   "f": "ads-intelligence.json",
+   "usd": 0.003,
+   "u": 7,
+   "pb": [
+    "competitor-ad-research",
+    "advertiser-leads-by-keyword"
+   ],
+   "r": true
+  },
+  {
+   "a": "google-ads-transparency-scraper",
+   "t": "Google Ads Transparency Scraper: Ads, Copy & Reach",
+   "d": "Export Google Ads Transparency Center ads by domain, brand or advertiser ID: ad copy,…",
+   "f": "ads-intelligence.json",
+   "usd": 0.003,
+   "u": 3,
+   "pb": [
+    "competitor-ad-research",
+    "advertiser-leads-by-keyword"
+   ],
+   "r": true
+  },
+  {
+   "a": "spyfu-alternative",
+   "t": "SpyFu Alternative: Competitor PPC and SEO Keyword Research",
+   "d": "Find the paid and organic keywords any competitor domain ranks or bids on.",
+   "f": "ads-intelligence.json",
+   "usd": 0.0035,
+   "u": 2,
+   "pb": [
+    "competitor-paid-keywords"
+   ]
+  },
+  {
+   "a": "linkedin-ads-scraper",
+   "t": "LinkedIn Ads Scraper (Ad Library)",
+   "d": "Scrape LinkedIn Ad Library ads by advertiser, payer, keyword or pasted Ad Library URL.",
+   "f": "ads-intelligence.json",
+   "usd": 0.0012,
+   "u": 1,
+   "pb": [
+    "competitor-ad-research"
+   ]
+  },
+  {
+   "a": "motion-ads-alternative",
+   "t": "Meta Ad Creative Analyzer — Motion Alternative",
+   "d": "Analyze public Meta Ad Library creatives for known advertisers.",
+   "f": "ads-intelligence.json",
+   "usd": 0.012,
+   "u": 1,
+   "pb": [
+    "competitor-ad-research"
+   ]
+  },
+  {
+   "a": "snapchat-ads-scraper",
+   "t": "Snapchat Ads Scraper",
+   "d": "Scrape Snapchat ads from the Snap Ads Gallery API and Political Ads Library, with…",
+   "f": "ads-intelligence.json",
+   "usd": 0.002,
+   "u": 1,
+   "r": true
+  },
+  {
+   "a": "finn-listings-scraper",
+   "t": "FINN.no Scraper: Homes, Cars, Jobs & Torget Ads",
+   "d": "Scrape FINN.no homes for sale and rent, cars, boats, motorcycles, jobs and Torget ads by…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "google-redirect-link-resolver",
+   "t": "URL Unshortener & Google Redirect Link Resolver",
+   "d": "Resolve any list of links to their real final address: short links (bit.ly, t.co and…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "kijiji-listings-scraper",
+   "t": "Kijiji Scraper: Canada Ads, Cars & Rentals",
+   "d": "Scrape Kijiji.ca ads by keyword, place, category or link: price, description, city with…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0004
+  },
+  {
+   "a": "meta-ad-library-scraper",
+   "t": "Meta Ad Library Scraper — Ad Creatives, Spend & Targeting",
+   "d": "Extract Facebook and Instagram ad creatives, spend ranges, impressions, targeting data…",
+   "f": "ads-intelligence.json",
+   "usd": 0.001,
+   "r": true
+  },
+  {
+   "a": "pinterest-ads-library-scraper",
+   "t": "Pinterest Ads Library Scraper - EU Ad Repository",
+   "d": "Scrape the Pinterest Ads Library (EU, Norway, Brazil, Turkey): advertiser names,…",
+   "f": "ads-intelligence.json",
+   "usd": 0.00012,
+   "r": true
+  },
+  {
+   "a": "seznam-search-scraper",
+   "t": "Seznam Search Scraper: Czech Web Results & Ads",
+   "d": "Scrape Seznam.cz Czech search results: rank, title, link, snippet, date, ads and related…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "tiktok-ads-library-scraper",
+   "t": "TikTok Ads Library Scraper",
+   "d": "Search TikTok's public Ads Library by advertiser, keyword, business ID or copied library…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0009,
+   "pb": [
+    "competitor-ad-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "willhaben-listings-scraper",
+   "t": "Willhaben.at Scraper: Real Estate, Cars, Jobs & Ads",
+   "d": "Scrape willhaben.at apartments, houses, land, cars, motorbikes, jobs and marketplace ads…",
+   "f": "ads-intelligence.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "apify-store-scraper",
+   "t": "Apify Store Scraper: Actor Stats and Pricing",
+   "d": "Pull Apify Store listings with monthly users, success rate, price, price history and who…",
+   "f": "app-stores.json",
+   "usd": 0.0006,
+   "u": 8
+  },
+  {
+   "a": "shopify-app-store-scraper",
+   "t": "Shopify App Store Scraper",
+   "d": "Scrape Shopify App Store apps, pricing plans, ratings and merchant reviews by search,…",
+   "f": "app-stores.json",
+   "usd": 0.004,
+   "u": 2,
+   "pb": [
+    "ecommerce-and-app-makers"
+   ]
+  },
+  {
+   "a": "google-play-all-in-one-scraper",
+   "t": "Google Play Store Scraper — Apps, Reviews, Charts",
+   "d": "Scrape Google Play app details, reviews, keyword search, top charts, similar apps and…",
+   "f": "app-stores.json",
+   "usd": 0.0006,
+   "u": 1,
+   "pb": [
+    "ecommerce-and-app-makers",
+    "app-store-keyword-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "salesforce-appexchange-scraper",
+   "t": "Salesforce AppExchange Scraper",
+   "d": "Scrape Salesforce AppExchange app listings: name, publisher firmographics (website,…",
+   "f": "app-stores.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "app-store-aso-keyword-scraper",
+   "t": "App Store & Google Play ASO Keyword Rank Scraper",
+   "d": "Track where your app ranks for any keyword in the App Store and Google Play, see the top…",
+   "f": "app-stores.json",
+   "usd": 0.001,
+   "pb": [
+    "app-store-keyword-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "apple-app-store-all-in-one-scraper",
+   "t": "Apple App Store Scraper — Apps, Reviews & Charts",
+   "d": "Scrape Apple App Store app details, reviews, keyword search, top charts and developer…",
+   "f": "app-stores.json",
+   "usd": 0.002,
+   "pb": [
+    "ecommerce-and-app-makers",
+    "app-store-keyword-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "appstore-reviews-scraper",
+   "t": "App Store Reviews Scraper - iOS & macOS Reviews",
+   "d": "Scrape Apple App Store reviews for any iOS/macOS app across multiple countries in one run.",
+   "f": "app-stores.json",
+   "usd": 0.00015,
+   "pb": [
+    "review-mining"
+   ],
+   "r": true
+  },
+  {
+   "a": "playstation-store-scraper",
+   "t": "PlayStation Store Scraper — Games & Prices",
+   "d": "Scrape PlayStation Store games with prices, discounts, platforms, availability and…",
+   "f": "app-stores.json",
+   "usd": 0.001
+  },
+  {
+   "a": "scrape-steam-store",
+   "t": "Steam Store Scraper — Games, Prices & Tags",
+   "d": "Scrape Steam games by keyword, top-seller and sale lists, tags or App ID.",
+   "f": "app-stores.json",
+   "usd": 0.002
+  },
+  {
+   "a": "etsy-reviews-scraper",
+   "t": "Etsy Reviews Scraper",
+   "d": "Scrape Etsy product reviews from listing URLs and shop pages: star rating, review text,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.004,
+   "u": 62
+  },
+  {
+   "a": "walmart-reviews-scraper",
+   "t": "Walmart Reviews Scraper - by Link or Item ID",
+   "d": "Get every written Walmart.com customer review by product link or item ID: stars, title,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.001,
+   "u": 33
+  },
+  {
+   "a": "jd-com-product-reviews-scraper",
+   "t": "JD.com Scraper: EAN Barcodes, Variants & Prices",
+   "d": "Get JD.com (京东) product data by link, SKU, keyword or shop: verified EAN barcodes, every…",
+   "f": "reviews-reputation.json",
+   "usd": 0.003,
+   "u": 9
+  },
+  {
+   "a": "software-reviews-all-in-one-scraper",
+   "t": "Software Reviews Scraper — G2, Capterra, TrustRadius",
+   "d": "Public B2B software reviews from G2, Capterra, TrustRadius and Software Advice in one…",
+   "f": "reviews-reputation.json",
+   "usd": 0.007,
+   "u": 4
+  },
+  {
+   "a": "clutch-reviews-scraper",
+   "t": "Clutch Reviews Scraper",
+   "d": "Scrape client reviews from any Clutch.co agency profile, with overall, quality,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0022,
+   "u": 3
+  },
+  {
+   "a": "google-maps-reviews-scraper",
+   "t": "Google Maps Reviews Scraper",
+   "d": "Scrape Google Maps reviews by URL, data ID, Place ID, CID, or business name.",
+   "f": "reviews-reputation.json",
+   "usd": 0.0003,
+   "u": 3,
+   "pb": [
+    "unhappy-customers-of-rival",
+    "review-mining"
+   ]
+  },
+  {
+   "a": "amazon-reviews-scraper",
+   "t": "Amazon Reviews Scraper — Ratings & Sentiment",
+   "d": "Extract Amazon product reviews with star rating, review text, verified-purchase status,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.004,
+   "u": 2
+  },
+  {
+   "a": "bbb-scraper",
+   "t": "BBB Scraper — Ratings, Accreditation & Contacts",
+   "d": "Scrape Better Business Bureau (bbb.org) businesses by keyword + location or profile URL.",
+   "f": "reviews-reputation.json",
+   "usd": 0.0085,
+   "u": 2,
+   "pb": [
+    "regional-directory-leads"
+   ]
+  },
+  {
+   "a": "capterra-reviews-scraper",
+   "t": "Capterra Reviews Scraper",
+   "d": "Scrape Capterra software reviews and product metadata: star ratings, written reviews,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.002,
+   "u": 2,
+   "pb": [
+    "unhappy-customers-of-rival"
+   ]
+  },
+  {
+   "a": "booking-reviews-scraper",
+   "t": "Booking.com Reviews Scraper",
+   "d": "Extract Booking.com guest reviews at scale — 24 structured fields per review…",
+   "f": "reviews-reputation.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "flipkart-reviews-scraper",
+   "t": "Flipkart Reviews Scraper",
+   "d": "Scrape Flipkart product reviews by product or reviews URL, with rating, title, text,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.004,
+   "u": 1
+  },
+  {
+   "a": "g2-product-reviews-scraper",
+   "t": "G2 Reviews Scraper — Ratings, Pros & Cons",
+   "d": "Get G2 product reviews and details: star ratings, pros, cons, reviewer role and company…",
+   "f": "reviews-reputation.json",
+   "usd": 0.007,
+   "u": 1,
+   "pb": [
+    "unhappy-customers-of-rival"
+   ],
+   "r": true
+  },
+  {
+   "a": "gartner-peer-insights-scraper",
+   "t": "Gartner Peer Insights Scraper",
+   "d": "Scrape public Gartner Peer Insights product profiles, ratings, market listings and…",
+   "f": "reviews-reputation.json",
+   "usd": 0.006,
+   "u": 1
+  },
+  {
+   "a": "glassdoor-reviews-scraper",
+   "t": "Glassdoor Reviews Scraper",
+   "d": "Scrape public Glassdoor employee reviews for company reputation research.",
+   "f": "reviews-reputation.json",
+   "usd": 0.0005,
+   "u": 1,
+   "pb": [
+    "employee-reviews"
+   ]
+  },
+  {
+   "a": "reviewmeta-alternative",
+   "t": "Amazon Review Analyzer — ReviewMeta Alternative",
+   "d": "Analyze an Amazon review export for repeated text, similar long reviews, and…",
+   "f": "reviews-reputation.json",
+   "usd": 0.05,
+   "u": 1
+  },
+  {
+   "a": "trustpilot-company-scraper",
+   "t": "Trustpilot Company Scraper — Profiles, Search & Categories",
+   "d": "Scrape Trustpilot company profiles, search results and category leaderboards from…",
+   "f": "reviews-reputation.json",
+   "usd": 0.005,
+   "u": 1
+  },
+  {
+   "a": "agoda-reviews-scraper",
+   "t": "Agoda Reviews Scraper",
+   "d": "Scrape Agoda hotel guest reviews by hotel URL or ID: rating, title, text, pros and cons,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "airbnb-reviews-scraper",
+   "t": "Airbnb Reviews Scraper — Ratings, Comments & Host Replies",
+   "d": "Scrape all reviews for any Airbnb listing: rating, comment, date, reviewer, host…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0018
+  },
+  {
+   "a": "brand-sentiment-analyzer",
+   "t": "Brand Reputation Brief — Press vs Customer Reviews",
+   "d": "Reputation brief for any company: press tone vs customer star-review tone, review-star…",
+   "f": "reviews-reputation.json",
+   "usd": 0.004
+  },
+  {
+   "a": "clutch-scraper",
+   "t": "Clutch.co Scraper - Agency Leads, Ratings & Pricing",
+   "d": "Scrape Clutch.co listing pages into B2B agency records: names, profiles, websites,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.003,
+   "pb": [
+    "agency-directory-leads"
+   ]
+  },
+  {
+   "a": "kununu-reviews-scraper",
+   "t": "Kununu Reviews Scraper — Employee Ratings & Feedback",
+   "d": "Scrape public Kununu employer reviews for DACH employer-brand monitoring, recruiting…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0015,
+   "pb": [
+    "employee-reviews"
+   ]
+  },
+  {
+   "a": "podium-alternative",
+   "t": "Google Reviews Reply Queue: Needs-Reply Drafts",
+   "d": "Analyze Google Maps reviews or review records you supply.",
+   "f": "reviews-reputation.json",
+   "usd": 0.012
+  },
+  {
+   "a": "reclameaqui-complaints-scraper",
+   "t": "Reclame Aqui Scraper: Complaints, Replies & Scores",
+   "d": "Scrape Reclame Aqui (Brazil): complaints with full text, company replies, status,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.004
+  },
+  {
+   "a": "social-media-sentiment-analyzer",
+   "t": "Social Media Sentiment Analyzer",
+   "d": "Analyze social media sentiment for any keyword, hashtag, or brand across Reddit,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.003,
+   "r": true
+  },
+  {
+   "a": "target-product-reviews-scraper",
+   "t": "Target Product Reviews Scraper - Ratings & Text",
+   "d": "Scrape Target product reviews from URLs or TCINs, with ratings, text, verified status,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0002
+  },
+  {
+   "a": "tripadvisor-reviews-scraper",
+   "t": "Tripadvisor Reviews Scraper — Ratings, Text & Owner Replies",
+   "d": "Scrape all reviews from any Tripadvisor hotel, restaurant or attraction URL: rating,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.001,
+   "pb": [
+    "review-mining"
+   ]
+  },
+  {
+   "a": "trustpilot-reviews-scraper",
+   "t": "Trustpilot Reviews Scraper — Ratings, Replies & Sentiment",
+   "d": "Extract Trustpilot reviews in bulk with rating, text, reviewer, date, verified status,…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0005,
+   "pb": [
+    "unhappy-customers-of-rival",
+    "review-mining"
+   ],
+   "r": true
+  },
+  {
+   "a": "trustradius-reviews-scraper",
+   "t": "TrustRadius Reviews Scraper",
+   "d": "Export TrustRadius review quotes, scores and reviewer company details with your…",
+   "f": "reviews-reputation.json",
+   "usd": 0.005
+  },
+  {
+   "a": "yandex-maps-reviews-scraper",
+   "t": "Yandex Maps Reviews Scraper",
+   "d": "Scrape public Yandex Maps (Яндекс Карты) place reviews by org URL or business ID, with…",
+   "f": "reviews-reputation.json",
+   "usd": 0.00029
+  },
+  {
+   "a": "yelp-reviews-scraper",
+   "t": "Yelp Reviews Scraper: Dates, Owner Replies, Photos",
+   "d": "Get Yelp reviews from business URLs or slugs: real review dates, star ratings, full…",
+   "f": "reviews-reputation.json",
+   "usd": 0.0008,
+   "pb": [
+    "review-mining",
+    "local-discovery-yelp-tripadvisor"
+   ]
+  },
+  {
+   "a": "amazon-product-details-scraper",
+   "t": "Amazon Product Details Scraper",
+   "d": "Amazon Product Details Scraper: scrape Amazon products by ASIN lookup, link or keyword…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.004,
+   "u": 233,
+   "pb": [
+    "amazon-and-tiktok-shop-research"
+   ]
+  },
+  {
+   "a": "douyin-product-search-scraper",
+   "t": "Douyin Product Search Scraper - 抖音商城 by Keyword",
+   "d": "Search Douyin Shop (抖音商城) products by keyword for China ecommerce research and affiliate…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.008,
+   "u": 128
+  },
+  {
+   "a": "amazon-product-search-scraper",
+   "t": "Amazon Product Search Scraper: Rank, Price & Details",
+   "d": "Search Amazon by keyword or URL across 18 marketplaces and see where every product…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 111
+  },
+  {
+   "a": "amazon-bestsellers-scraper",
+   "t": "Amazon Bestsellers Scraper",
+   "d": "Scrape Amazon Best Sellers rankings: this Amazon bestsellers scraper returns the top 100…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.005,
+   "u": 82
+  },
+  {
+   "a": "aliexpress-all-in-one-scraper",
+   "t": "AliExpress Scraper - Products, Details, Reviews & Sellers",
+   "d": "Scrape AliExpress products by keyword, image, seller or link: prices, orders, variants,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 60
+  },
+  {
+   "a": "ebay-all-in-one-scraper",
+   "t": "eBay Scraper — Listings, Prices & Item Details (8 Sites)",
+   "d": "Scrape active eBay listings by keyword or item URL on 8 eBay sites: price, shipping,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 60
+  },
+  {
+   "a": "home-depot-scraper",
+   "t": "Home Depot Scraper — Prices, Specs & Reviews",
+   "d": "Scrape Home Depot products by keyword, product URL or 9-digit item ID: price, sale…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.005,
+   "u": 47
+  },
+  {
+   "a": "mercadolibre-all-in-one-scraper",
+   "t": "Mercado Libre & Mercado Livre Product Scraper",
+   "d": "Extract MercadoLibre and Mercado Livre listings from searches, item IDs or URLs: prices,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.005,
+   "u": 43
+  },
+  {
+   "a": "cargurus-scraper",
+   "t": "CarGurus Scraper — US, Canada & UK Listings with Deal Ratings",
+   "d": "Used-car listings from CarGurus (US, Canada, UK): price, mileage, deal rating, market…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0015,
+   "u": 40
+  },
+  {
+   "a": "myntra-product-scraper",
+   "t": "Myntra Product Scraper",
+   "d": "Scrape Myntra.com products by keyword, listing or category URL, or product URL and ID:…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 36
+  },
+  {
+   "a": "shopee-scraper",
+   "t": "Shopee Scraper — Products, Prices & Sellers",
+   "d": "Scrape Shopee product listings in Singapore, Malaysia, the Philippines, Thailand,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.005,
+   "u": 28
+  },
+  {
+   "a": "jumia-product-scraper",
+   "t": "Jumia Product Scraper — Prices, SKUs & Sellers",
+   "d": "Collect public Jumia product records in eight African markets from keywords, categories,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0009,
+   "u": 20
+  },
+  {
+   "a": "aliexpress-product-search-scraper",
+   "t": "AliExpress Product Search Scraper",
+   "d": "Search AliExpress by keyword (several at once) or search URL: title, price, discount,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 18
+  },
+  {
+   "a": "amazon-search-scraper",
+   "t": "Amazon Search Scraper: Rank, Price & ASIN, 18 Stores",
+   "d": "Scrape Amazon search result pages by keyword or URL across 18 marketplaces.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 16,
+   "pb": [
+    "amazon-and-tiktok-shop-research"
+   ]
+  },
+  {
+   "a": "etsy-all-in-one-scraper",
+   "t": "Etsy Scraper — Products, Reviews & Shop Data",
+   "d": "Scrape Etsy product listings, prices, ratings, seller info, Star Seller & Bestseller…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 16,
+   "pb": [
+    "new-online-stores-and-sellers"
+   ]
+  },
+  {
+   "a": "shein-product-scraper",
+   "t": "Shein Scraper — Prices, Sizes, Stock & Reviews",
+   "d": "Shein scraper for priced products by keyword or category URL, plus product link or goods…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.004,
+   "u": 15
+  },
+  {
+   "a": "taobao-product-detail-scraper",
+   "t": "Taobao Tmall Product Detail Scraper — SKUs",
+   "d": "Scrape public Taobao and Tmall product details from item URLs or numeric IDs.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.008,
+   "u": 13
+  },
+  {
+   "a": "taobao-tmall-search-scraper",
+   "t": "Taobao Tmall Search Scraper",
+   "d": "Search public Taobao and Tmall listings by keyword or world.taobao.com product or…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0025,
+   "u": 10
+  },
+  {
+   "a": "udemy-course-scraper",
+   "t": "Udemy Course Scraper",
+   "d": "Find Udemy courses by keyword, search, topic, instructor or course link.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 10
+  },
+  {
+   "a": "goofish-scraper",
+   "t": "Goofish Scraper — Xianyu C2C Listings, Item Detail & Seller",
+   "d": "Scrape Goofish (闲鱼 / Xianyu), Alibaba's secondhand marketplace, by keyword, item URL or…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.005,
+   "u": 6
+  },
+  {
+   "a": "tiktok-shop-scraper",
+   "t": "TikTok Shop Scraper — Products, Prices & Reviews",
+   "d": "Scrape TikTok Shop from a search keyword, product URL, shop URL or category slug, with…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 6,
+   "pb": [
+    "amazon-and-tiktok-shop-research",
+    "tiktok-shop-affiliate-creators"
+   ]
+  },
+  {
+   "a": "mercadolibre-search-scraper",
+   "t": "MercadoLibre Search Scraper — Price, Seller & Rating",
+   "d": "Scrape MercadoLibre search results across 11 Latin American countries: title, price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 5
+  },
+  {
+   "a": "ozon-scraper",
+   "t": "Ozon Scraper — Russia Marketplace Products, Prices & Reviews",
+   "d": "Scrape Ozon.ru products by keyword, category URL or product URL: title, price, rating,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 5
+  },
+  {
+   "a": "1688-product-listings-scraper",
+   "t": "1688 Product Listings Scraper",
+   "d": "Search 1688.com B2B wholesale listings by keyword or URL: title, CNY price range, MOQ,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 4
+  },
+  {
+   "a": "google-shopping-scraper",
+   "t": "Google Shopping Scraper — Prices & Price Drops",
+   "d": "Scrape Google Shopping product titles, prices, sellers, ratings, discounts and shipping…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0018,
+   "u": 4
+  },
+  {
+   "a": "goofish-search-scraper",
+   "t": "Goofish Search Scraper — 闲鱼 Keyword Listings",
+   "d": "Search Goofish (闲鱼 / Xianyu) by keyword or search URL and get indexed public listings…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0035,
+   "u": 3
+  },
+  {
+   "a": "costco-scraper",
+   "t": "Costco Scraper — Prices, Item Numbers, Ratings & Specs",
+   "d": "Scrape Costco.com by keyword or product and category URL, with prices, item numbers,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.007,
+   "u": 2
+  },
+  {
+   "a": "coupang-scraper",
+   "t": "Coupang Product Scraper",
+   "d": "Get Coupang products from category pages, deals pages, product links or keywords: KRW…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.004,
+   "u": 2
+  },
+  {
+   "a": "craigslist-all-in-one-scraper",
+   "t": "Craigslist Scraper - Jobs, Housing, Cars, For Sale & Services",
+   "d": "Scrape Craigslist in 700+ cities across jobs, housing, cars, for-sale and services.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0015,
+   "u": 2
+  },
+  {
+   "a": "depop-scraper",
+   "t": "Depop Scraper — Listings, Prices & Seller Stats",
+   "d": "Scrape public Depop listings by keyword or product URL with prices, brands, sizes,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 2
+  },
+  {
+   "a": "ecommerce-store-scraper",
+   "t": "Ecommerce Scraper — Shopify, WooCommerce & Any Store",
+   "d": "Extract products, prices, discounts, variants, stock and images from Shopify,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0015,
+   "u": 2
+  },
+  {
+   "a": "etsy-product-search-scraper",
+   "t": "Etsy Product Search Scraper - Prices, Discounts & Ranks",
+   "d": "Search Etsy product listings by keyword for price monitoring, product discovery and…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 2
+  },
+  {
+   "a": "leboncoin-scraper",
+   "t": "Leboncoin Scraper - Listings, Prices & Sellers",
+   "d": "Scrape public Leboncoin listings from search URLs, ad URLs or keywords for French…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0009,
+   "u": 2
+  },
+  {
+   "a": "wayfair-scraper",
+   "t": "Wayfair Scraper — Furniture Prices, Specs & Reviews",
+   "d": "Scrape Wayfair by keyword, category URL or product URL: title, price, original price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 2
+  },
+  {
+   "a": "wildberries-product-detail-scraper",
+   "t": "Wildberries Product Detail Scraper",
+   "d": "Scrape Wildberries products by URL or NM-ID: RUB price (live when served, else labelled…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0049,
+   "u": 2
+  },
+  {
+   "a": "alibaba-listings-scraper",
+   "t": "Alibaba Listings Scraper — Suppliers, MOQ & Price",
+   "d": "Search Alibaba.com B2B listings by keyword or URL, with title, price range, MOQ,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "amazon-kdp-niche-analyzer",
+   "t": "Amazon KDP Niche Analyzer",
+   "d": "Analyze Amazon KDP niches by keyword or book link: Kindle and paperback competitors with…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0021,
+   "u": 1
+  },
+  {
+   "a": "amazon-seller-scraper",
+   "t": "Amazon Seller Scraper",
+   "d": "Scrape Amazon sellers — business name, legal address, feedback ratings, rating…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.008,
+   "u": 1
+  },
+  {
+   "a": "autotrader-uk-scraper",
+   "t": "Autotrader UK Scraper — Car Listings, Prices & Dealers",
+   "d": "Scrape used & new car listings from autotrader.co.uk with full spec, dealer contact,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0005,
+   "u": 1
+  },
+  {
+   "a": "camelcamelcamel-alternative",
+   "t": "Amazon Shopping-List Price Check — Buy-Now Verdicts",
+   "d": "Give each Amazon product its own target price.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0075,
+   "u": 1
+  },
+  {
+   "a": "ebay-sold-comps-analytics-scraper",
+   "t": "eBay Price Comps & Analytics",
+   "d": "Live eBay listings with asking prices, units-sold counts and a price report (min, max,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "etsy-listings-scraper",
+   "t": "Etsy Listings Scraper - Search Results & URLs",
+   "d": "Find publicly indexed Etsy listings from keywords, with validated IDs, canonical URLs,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "etsy-shop-details-scraper",
+   "t": "Etsy Shop Details Scraper",
+   "d": "Extract public Etsy shop profiles by URL, shop name or niche keyword.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.01,
+   "u": 1
+  },
+  {
+   "a": "facebook-marketplace-scraper",
+   "t": "Facebook Marketplace Scraper",
+   "d": "Scrape Facebook Marketplace search results and listing details, with prices, photos,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "naver-product-details-scraper",
+   "t": "Naver Product Details Scraper",
+   "d": "Scrape Naver Brand Store product links: KRW price, stock, images, brand, category,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.06,
+   "u": 1
+  },
+  {
+   "a": "sephora-product-scraper",
+   "t": "Sephora Product Scraper",
+   "d": "Extract public Sephora US products from keyword searches or product pages.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0042,
+   "u": 1
+  },
+  {
+   "a": "taobao-seller-catalog-scraper",
+   "t": "Taobao Seller Catalog Scraper",
+   "d": "Scrape a public Taobao or Tmall seller catalog from world.taobao.com/dianpu shop pages.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0011,
+   "u": 1
+  },
+  {
+   "a": "walmart-data-extractor",
+   "t": "Walmart Product, Price and Review Data Scraper",
+   "d": "Extract Walmart products from keyword searches, product URLs, or item IDs.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "wildberries-product-search-scraper",
+   "t": "Wildberries Product Search Scraper",
+   "d": "Scrape Wildberries search results by keyword: prices, old prices, discounts, ratings,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "wiser-alternative",
+   "t": "Competitor Price Monitor — Wiser Alternative",
+   "d": "Monitor prices and availability on known competitor product pages.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.012,
+   "u": 1
+  },
+  {
+   "a": "alibaba-products-scraper",
+   "t": "Alibaba Products Scraper — Suppliers, Prices & MOQ",
+   "d": "Scrape Alibaba.com B2B products by keyword or URL: tier prices, MOQ, supplier name,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "allegro-product-scraper",
+   "t": "Allegro Scraper: Products, Prices & Sellers",
+   "d": "Get Allegro offers from Poland, Czech Republic, Slovakia and Hungary: price, price with…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "amazon-competitor-price-tracker",
+   "t": "Amazon Competitor Price Tracker",
+   "d": "Track Amazon competitor prices against your reference ASIN, with price delta, Buy Box…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.01
+  },
+  {
+   "a": "amazon-price-history-scraper",
+   "t": "Amazon Price History Scraper - ASIN Price Alerts",
+   "d": "Track Amazon product prices over time from ASINs or product URLs.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.008
+  },
+  {
+   "a": "australian-grocery-prices-scraper",
+   "t": "Woolworths, Coles & ALDI Grocery Prices Scraper",
+   "d": "Get Australian grocery prices from Woolworths, Coles and ALDI in one table: price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "autoscout24-car-listings-scraper",
+   "t": "AutoScout24 Scraper: Cars, Prices & Dealer Phones",
+   "d": "Scrape AutoScout24 car listings in 8 EU countries: price, price label, mileage, specs,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00045
+  },
+  {
+   "a": "autotrader-ca-scraper",
+   "t": "AutoTrader.ca Scraper — Cars, Price, Mileage & Dealer",
+   "d": "Scrape AutoTrader.ca car listings by make, model, city, price and mileage, with dealer…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00045
+  },
+  {
+   "a": "blinkit-products-scraper",
+   "t": "Blinkit Products Scraper: Prices & Stock by Pincode",
+   "d": "Scrape Blinkit products by search, category or link for any Indian pincode, city or map…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.001
+  },
+  {
+   "a": "copart-car-auction-scraper",
+   "t": "Copart Car Auction Scraper: Lots, Bids & VINs",
+   "d": "Scrape Copart car auction lots in 8 countries: bid, Buy It Now, damage, title, odometer,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "ean-gtin-image-extractor",
+   "t": "EAN / UPC / GTIN Barcode to Product Image Lookup",
+   "d": "Look up EAN-8, UPC-A, EAN-13, GTIN-14 and ISBN-13 barcodes and get product image links…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.004
+  },
+  {
+   "a": "emag-romania-product-scraper",
+   "t": "eMAG Romania Product Scraper",
+   "d": "Scrape emag.ro products by keyword, category or product link: price, old price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0005
+  },
+  {
+   "a": "ev-charging-stations-scraper",
+   "t": "EV Charging Stations Scraper",
+   "d": "Scrape EV charging stations by city, country, radius or road trip: operator, address,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.001
+  },
+  {
+   "a": "flipkart-listings-scraper",
+   "t": "Flipkart Listings Scraper",
+   "d": "Extract public Flipkart search and category listings: product titles, prices, MRP,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0014
+  },
+  {
+   "a": "flipkart-product-scraper",
+   "t": "Flipkart Product Scraper",
+   "d": "Scrape Flipkart product details and search results: price, MRP, discount, rating, specs,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0022
+  },
+  {
+   "a": "fragrantica-scraper",
+   "t": "Fragrantica Scraper — Perfume Profiles & Notes",
+   "d": "Extract structured Fragrantica perfume profiles with brand, perfumer, note pyramid, main…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.004
+  },
+  {
+   "a": "gumroad-scraper",
+   "t": "Gumroad Product Scraper",
+   "d": "Scrape public Gumroad products from keyword search, creator or product URLs for product…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.004
+  },
+  {
+   "a": "gumtree-listings-scraper",
+   "t": "Gumtree Scraper: UK Listings, Cars, Property, Jobs",
+   "d": "Scrape Gumtree UK, Australia and South Africa ads: price as a number, full text, town,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "idealo-price-scraper",
+   "t": "idealo Scraper: Prices, Shop Offers & Specs",
+   "d": "Scrape idealo.de price comparison: products, lowest price, every shop offer with…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "indiamart-suppliers-scraper",
+   "t": "IndiaMART Scraper: Suppliers, Prices, GST & Specs",
+   "d": "Get Indian B2B suppliers and products from IndiaMART: price, unit, specs, supplier,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "kickstarter-campaign-scraper",
+   "t": "Kickstarter Campaign Scraper",
+   "d": "Collect public Kickstarter campaigns by search term or project URL for research and…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002,
+   "pb": [
+    "developer-and-startup-builders"
+   ]
+  },
+  {
+   "a": "kleinanzeigen-listings-scraper",
+   "t": "Kleinanzeigen Scraper: Listings, Prices & Sellers",
+   "d": "Scrape Kleinanzeigen.de ads in any category: price as a number, full description,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00085
+  },
+  {
+   "a": "la-centrale-scraper",
+   "t": "La Centrale Scraper — French Used Cars, Prices & Dealers",
+   "d": "Scrape lacentrale.fr used-car listings by search URL or make and model, with price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002
+  },
+  {
+   "a": "lazada-scraper",
+   "t": "Lazada Scraper — Prices, Ratings & Seller Data",
+   "d": "Scrape Lazada products across all 6 Southeast Asian markets (SG, MY, ID, PH, TH, VN) by…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0024
+  },
+  {
+   "a": "lowes-products-scraper",
+   "t": "Lowe's Products Scraper: Price, Stock & Specs",
+   "d": "Scrape Lowe's products by keyword, category or link: price, sale, rating, store stock,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "made-in-china-scraper",
+   "t": "Made-in-China Scraper: Products, Suppliers & Prices",
+   "d": "Get Chinese B2B products and suppliers from Made-in-China.com: price range, minimum…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "marktplaats-listings-scraper",
+   "t": "Marktplaats.nl Scraper: Listings, Cars & Sellers",
+   "d": "Scrape Marktplaats.nl ads by keyword, category, search link or seller: price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.001
+  },
+  {
+   "a": "mercadolibre-exodus-enrichment-private",
+   "t": "Product Listing File Checker for Marketplace Sellers",
+   "d": "Check your own product listing rows before you publish: titles, contact details, links,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00015
+  },
+  {
+   "a": "mercari-japan-scraper",
+   "t": "Mercari Japan Scraper — Listings & Sold Prices",
+   "d": "Scrape Mercari Japan listings and sold prices by keyword or jp.mercari.com URL, with JPY…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003
+  },
+  {
+   "a": "milanuncios-scraper",
+   "t": "Milanuncios Scraper — Spain Classifieds Ads & Prices",
+   "d": "Scrape Milanuncios.com Spanish classifieds by keyword, category, province or URL.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "mobile-de-scraper",
+   "t": "Mobile.de Scraper — Vehicle Inventory Monitor",
+   "d": "Scrape public Mobile.de vehicle listings from search or listing URLs.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "myntra-product-search-scraper",
+   "t": "Myntra Product Search Scraper",
+   "d": "Search Myntra by keyword or category URL and get fashion product cards: brand, name,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.002
+  },
+  {
+   "a": "naver-product-shopping-scraper",
+   "t": "Naver Product Shopping Scraper",
+   "d": "Search Naver Shopping for product prices, sellers, brands, categories, ratings, reviews,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0
+  },
+  {
+   "a": "noon-products-scraper",
+   "t": "Noon Scraper: Products, Prices & Sellers",
+   "d": "Get Noon products from the UAE, Egypt, Kuwait, Qatar, Bahrain and Oman: price, sale…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "offerup-listings-scraper",
+   "t": "OfferUp Scraper: Listings by Keyword, ZIP & City",
+   "d": "Scrape OfferUp listings by keyword, ZIP or US city: price, photos, seller, post date.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "olx-listings-scraper",
+   "t": "OLX Scraper: Brazil, Poland, India, Ukraine & More",
+   "d": "Get OLX ads from 9 countries in one tool: Brazil, Poland, Ukraine, Romania, Portugal,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "openrouter-models-scraper",
+   "t": "OpenRouter Models Scraper: Prices, Speed & Rankings",
+   "d": "Scrape every AI model on OpenRouter: prices, context length, providers, speed, uptime,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "poizon-product-scraper",
+   "t": "POIZON Scraper: Sneaker & Fashion Prices by Size (Russia)",
+   "d": "Scrape POIZON Russia (thepoizon.ru): sneakers, clothes and bags with rouble prices for…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "poshmark-listings-scraper",
+   "t": "Poshmark Listings Scraper",
+   "d": "Scrape public Poshmark browse and listing pages for resale sourcing, price research and…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003
+  },
+  {
+   "a": "price-from-url-api",
+   "t": "Product Page Price Scraper",
+   "d": "Read published price, currency, stock and discount from public product page links or…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00065
+  },
+  {
+   "a": "rakuten-product-scraper",
+   "t": "Rakuten Japan Scraper: Products, Prices & Reviews",
+   "d": "Scrape Rakuten Ichiba (Japan) products by keyword, category, shop, ranking or link:…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0005
+  },
+  {
+   "a": "shopify-all-in-one-scraper",
+   "t": "Shopify Scraper: Products, Reviews & Store Emails",
+   "d": "Scrape any public Shopify store in one run: products with prices, variants and stock,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00085
+  },
+  {
+   "a": "shopify-products-scraper",
+   "t": "Shopify Products Scraper & Store Search",
+   "d": "Scrape any Shopify store, or search it by keyword: prices, variants, images, stock and…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.001
+  },
+  {
+   "a": "shopify-store-leads-scraper",
+   "t": "Shopify Store Leads Scraper - New Stores & Change Alerts",
+   "d": "Find newly launched Shopify stores by niche, country, apps, theme, catalog size and…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.003,
+   "pb": [
+    "new-online-stores-and-sellers"
+   ]
+  },
+  {
+   "a": "target-product-search-scraper",
+   "t": "Target Product Search Scraper — Price & Stock Data",
+   "d": "Search Target.com by keyword for current and regular prices, sale flags, stock, ratings,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.00075
+  },
+  {
+   "a": "tokopedia-scraper",
+   "t": "Tokopedia Scraper",
+   "d": "Scrape Tokopedia product details, category listings and shop catalogs by URL: price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.005
+  },
+  {
+   "a": "trendyol-product-scraper",
+   "t": "Trendyol Scraper: Product Prices, Sellers, Ratings",
+   "d": "Scrape Trendyol products by search words or links: price, sale and basket price,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0005
+  },
+  {
+   "a": "vinted-scraper",
+   "t": "Listings & Price Extractor for Vinted",
+   "d": "Scrape public Vinted listings by search or catalog and item URL for resale sourcing,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "wallapop-listings-scraper",
+   "t": "Wallapop Scraper: Listings, Prices, Cars & Sellers",
+   "d": "Get Wallapop ads from Spain, Italy and Portugal: price, full text, city, photos, car…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0001
+  },
+  {
+   "a": "woocommerce-product-scraper",
+   "t": "WooCommerce Product Scraper",
+   "d": "Scrape public WooCommerce product catalogs for price, stock, rating and category…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.001
+  },
+  {
+   "a": "yandex-market-scraper",
+   "t": "Yandex Market Scraper",
+   "d": "Scrape Yandex Market (Яндекс Маркет) products by keyword, category URL or product URL,…",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "zara-product-scraper",
+   "t": "Zara Product Scraper — Prices, Stock & Variants",
+   "d": "Extract validated Zara product data from product URLs, search terms or category pages.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0028
+  },
+  {
+   "a": "zepto-products-scraper",
+   "t": "Zepto Scraper: Prices & Stock by Pincode",
+   "d": "Scrape Zepto product data for any Indian pincode, city or map point.",
+   "f": "ecommerce-marketplaces.json",
+   "usd": 0.0011
+  },
+  {
+   "a": "google-jobs-scraper",
+   "t": "Google Jobs Scraper — Salary, Apply Links & MCP-Ready",
+   "d": "Fast Google Jobs scraper: job title, company, location, parsed salary and currency,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.003,
+   "u": 58,
+   "pb": [
+    "hiring-signal-leads",
+    "job-search-shortlist"
+   ]
+  },
+  {
+   "a": "foundit-jobs-scraper",
+   "t": "Foundit (Monster India) Jobs Scraper: Salary, Skills, Monitor",
+   "d": "Scrape public Foundit (formerly Monster India) jobs in India, Singapore, Malaysia and…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0025,
+   "u": 40
+  },
+  {
+   "a": "jobs-scraper",
+   "t": "Jobs Scraper: Indeed, LinkedIn & Glassdoor Jobs API",
+   "d": "Search Indeed, LinkedIn and Glassdoor in one run.",
+   "f": "jobs-hiring.json",
+   "usd": 0.004,
+   "u": 23
+  },
+  {
+   "a": "visa-sponsored-jobs-scraper",
+   "t": "Visa Sponsorship Jobs Scraper: Relocation Jobs",
+   "d": "Find visa-sponsored jobs abroad from a relocation job board, Japan Dev, about 50…",
+   "f": "jobs-hiring.json",
+   "usd": 0.003,
+   "u": 15,
+   "pb": [
+    "job-search-shortlist"
+   ]
+  },
+  {
+   "a": "linkedin-jobs-scraper",
+   "t": "LinkedIn Jobs Scraper: Search Jobs, Pay & Skills, No Login",
+   "d": "Search LinkedIn jobs by keyword and place without logging in.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0006,
+   "u": 8,
+   "pb": [
+    "funding-and-news-signals",
+    "hiring-signal-leads",
+    "job-search-shortlist",
+    "job-market-and-salary-research"
+   ]
+  },
+  {
+   "a": "monster-jobs-scraper",
+   "t": "Monster Jobs Scraper",
+   "d": "Scrape Monster.com jobs by keyword and location with salary, company, location, posted…",
+   "f": "jobs-hiring.json",
+   "usd": 0.005,
+   "u": 7
+  },
+  {
+   "a": "hh-ru-jobs-scraper",
+   "t": "HH.RU Jobs Scraper — Russian Hiring Intelligence",
+   "d": "Scrape HH.RU (HeadHunter) jobs with full details: salary, employer rating, metro, remote…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015,
+   "u": 3
+  },
+  {
+   "a": "apec-jobs-scraper",
+   "t": "APEC Jobs Scraper",
+   "d": "Scrape APEC.fr French executive (cadre) job postings by keyword, département/city or…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0018,
+   "u": 2
+  },
+  {
+   "a": "wellfound-jobs-scraper",
+   "t": "Wellfound Jobs Scraper - Startup Jobs, Pay & Company Data",
+   "d": "Scrape Wellfound startup jobs with salary, equity, remote status, skills, company data…",
+   "f": "jobs-hiring.json",
+   "usd": 0.00095,
+   "u": 2
+  },
+  {
+   "a": "career-site-job-scraper",
+   "t": "Career Site Jobs Scraper (12 hiring systems, new-only mode)",
+   "d": "Scrape live jobs from company career pages or company names.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015,
+   "u": 1
+  },
+  {
+   "a": "dice-com-jobs-scraper",
+   "t": "Dice.com Jobs Scraper — Tech Jobs, Pay & Skills",
+   "d": "Search public Dice.com tech jobs by role, city or remote.",
+   "f": "jobs-hiring.json",
+   "usd": 0.001,
+   "u": 1
+  },
+  {
+   "a": "glassdoor-scraper",
+   "t": "Glassdoor Salary & Interview Scraper",
+   "d": "Scrape public Glassdoor jobs, reviews, company profiles and salary pages for recruiting,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015,
+   "u": 1,
+   "pb": [
+    "job-market-and-salary-research"
+   ]
+  },
+  {
+   "a": "indeed-job-scraper",
+   "t": "Indeed Job Scraper — Salaries, Remote & Full Details",
+   "d": "Scrape Indeed.com job listings by keyword or URL.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0008,
+   "u": 1,
+   "pb": [
+    "hiring-signal-leads",
+    "job-search-shortlist"
+   ]
+  },
+  {
+   "a": "stepstone-jobs-scraper",
+   "t": "StepStone and IrishJobs Jobs Scraper",
+   "d": "Scrape StepStone.de job postings by keyword and German city or region, with title,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "apna-jobs-scraper",
+   "t": "Apna Jobs Scraper - India Job Listings & Salaries",
+   "d": "Scrape Apna.co jobs across India by role and city, every city, or pasted links.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "ashby-jobs-scraper",
+   "t": "Ashby Jobs Scraper",
+   "d": "Read public Ashby job boards: real company names, pay as numbers, city and country,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0012,
+   "pb": [
+    "ats-board-job-shortlist"
+   ]
+  },
+  {
+   "a": "ats-jobs-scraper",
+   "t": "ATS Jobs Scraper with Salary Data",
+   "d": "Scrape jobs with structured pay (min, max, currency, period), workplace type and a…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "bayt-jobs-scraper",
+   "t": "Bayt Jobs Data Scraper for MENA Listings",
+   "d": "Search Bayt job listings by keyword, market, category, or public URL.",
+   "f": "jobs-hiring.json",
+   "usd": 0.002
+  },
+  {
+   "a": "builtin-jobs-scraper",
+   "t": "Built In Jobs Scraper - Tech Jobs & Company Profiles",
+   "d": "Scrape Built In tech job ads across the US and its 8 city sites: title, company, salary…",
+   "f": "jobs-hiring.json",
+   "usd": 0.00095
+  },
+  {
+   "a": "bundesagentur-job-scraper",
+   "t": "Arbeitsagentur Jobs Scraper: Germany Jobs & Apprenticeships",
+   "d": "Scrape German jobs and apprenticeships from the official Arbeitsagentur Jobsuche: 15+…",
+   "f": "jobs-hiring.json",
+   "usd": 0.001
+  },
+  {
+   "a": "computrabajo-jobs-scraper",
+   "t": "Computrabajo Jobs Scraper: Salaries & Companies",
+   "d": "Scrape Computrabajo job ads in 19 Latin American countries: title, company and rating,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "efinancialcareers-jobs-scraper",
+   "t": "eFinancialCareers Jobs Scraper",
+   "d": "Scrape eFinancialCareers finance, banking and fintech jobs by keyword, location, sector,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "fiverr-gigs-scraper",
+   "t": "Fiverr Scraper: Gigs, Prices, Sellers & Reviews",
+   "d": "Collect Fiverr gigs with prices, packages, delivery times, ratings and reviews, plus…",
+   "f": "jobs-hiring.json",
+   "usd": 0.001
+  },
+  {
+   "a": "francetravail-jobs-scraper",
+   "t": "France Travail Scraper: French Jobs & Salaries",
+   "d": "Scrape France Travail (Pôle emploi) job offers: full text, salary as numbers, contract,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "freelancer-projects-scraper",
+   "t": "Freelancer.com Scraper: Projects & Freelancers",
+   "d": "Collect Freelancer.com projects and freelancers: budgets in US dollars, bids, skills,…",
+   "f": "jobs-hiring.json",
+   "usd": 9e-05
+  },
+  {
+   "a": "glassdoor-jobs-scraper",
+   "t": "Glassdoor Jobs Scraper",
+   "d": "Scrape Glassdoor jobs fast over plain HTTP: salary and its source, employer rating,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015,
+   "pb": [
+    "job-market-and-salary-research"
+   ]
+  },
+  {
+   "a": "greenhouse-jobs-scraper",
+   "t": "Greenhouse Jobs Scraper",
+   "d": "Get public Greenhouse job postings with pay ranges, deadlines, remote flag and apply…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015,
+   "pb": [
+    "ats-board-job-shortlist"
+   ]
+  },
+  {
+   "a": "gulftalent-job-scraper",
+   "t": "GulfTalent Job Scraper — Hiring Signals",
+   "d": "Search public GulfTalent jobs across six Gulf markets or scrape direct search URLs.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0018
+  },
+  {
+   "a": "gupy-jobs-scraper",
+   "t": "Gupy Jobs Scraper",
+   "d": "Scrape public Gupy Brazil job listings from company career pages (*.gupy.io) and the…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "handshake-jobs-scraper",
+   "t": "Handshake Jobs Scraper: Public Job Listings",
+   "d": "Extract anonymous public Handshake job listings from public search or direct job URLs.",
+   "f": "jobs-hiring.json",
+   "usd": 0.001
+  },
+  {
+   "a": "hellowork-jobs-scraper",
+   "t": "HelloWork Jobs Scraper — France Hiring Data",
+   "d": "Search public HelloWork France job listings.",
+   "f": "jobs-hiring.json",
+   "usd": 0.001
+  },
+  {
+   "a": "hiringcafe-jobs-scraper",
+   "t": "HiringCafe Jobs Scraper",
+   "d": "Extract public HiringCafe job-search results with normalized job, compensation, skills,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "indeed-alternative",
+   "t": "Company Job Board Monitor: Greenhouse, Lever, Ashby",
+   "d": "Read the open jobs of chosen companies from their public Greenhouse, Lever (US and EU)…",
+   "f": "jobs-hiring.json",
+   "usd": 0.001
+  },
+  {
+   "a": "infojobs-jobs-scraper",
+   "t": "InfoJobs Jobs Scraper",
+   "d": "Scrape InfoJobs.net (Spain) job listings — title, company, salary range, contract,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0016
+  },
+  {
+   "a": "instahyre-jobs-scraper",
+   "t": "Instahyre Jobs Scraper - India Tech Jobs, Alerts, Fit Score",
+   "d": "Instahyre jobs in India with skills, cities, company size and founding year, plus full…",
+   "f": "jobs-hiring.json",
+   "usd": 0.00016
+  },
+  {
+   "a": "jobs-sh-scraper",
+   "t": "Jobs SHZ Scraper — Schleswig-Holstein Vacancies",
+   "d": "Extract public Jobs SHZ vacancies in Schleswig-Holstein with employer, city, salary when…",
+   "f": "jobs-hiring.json",
+   "usd": 0.003
+  },
+  {
+   "a": "jobstreet-jobs-scraper",
+   "t": "JobStreet Jobs Scraper — APAC Hiring Data",
+   "d": "Search public JobStreet listings in Malaysia, Singapore, Indonesia, and the Philippines.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "lever-jobs-scraper",
+   "t": "Lever Jobs Scraper",
+   "d": "Get every open job from public Lever career boards, including European-hosted boards.",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015,
+   "pb": [
+    "ats-board-job-shortlist"
+   ]
+  },
+  {
+   "a": "linkedin-company-jobs-scraper",
+   "t": "LinkedIn Company Jobs Scraper",
+   "d": "Scrape a LinkedIn company's live job postings: title, location, postedAt, apply URL +…",
+   "f": "jobs-hiring.json",
+   "usd": 0.004
+  },
+  {
+   "a": "multiple-job-board-scraper",
+   "t": "Multiple Job Board Scraper: 9 Job Boards",
+   "d": "Search 9 public job boards in one run.",
+   "f": "jobs-hiring.json",
+   "usd": 0.003
+  },
+  {
+   "a": "mycareersfuture-jobs-scraper",
+   "t": "MyCareersFuture Jobs Scraper",
+   "d": "Scrape public Singapore MyCareersFuture.gov.sg jobs by keyword, UEN, filters, or job…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0014
+  },
+  {
+   "a": "naukrigulf-jobs-scraper",
+   "t": "NaukriGulf Jobs Scraper - Gulf Job Listings",
+   "d": "Scrape NaukriGulf job ads from the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "pracuj-jobs-scraper",
+   "t": "Pracuj.pl Jobs Scraper - Polish Job Ads & Salaries",
+   "d": "Scrape Pracuj.pl, Poland's largest job site: title, company, salary split into min/max,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.00095
+  },
+  {
+   "a": "remote-jobs-aggregator",
+   "t": "Remote Jobs Scraper & Aggregator: Remote OK, Jobicy, WWR",
+   "d": "Remote jobs from Remote OK, Jobicy, Arbeitnow and We Work Remotely in one deduplicated…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0017,
+   "pb": [
+    "job-search-shortlist"
+   ]
+  },
+  {
+   "a": "seek-job-scraper",
+   "t": "SEEK Job Scraper — Australia & New Zealand",
+   "d": "Search public SEEK Australia and New Zealand jobs with pay, work type, remote and date…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "subito-listings-scraper",
+   "t": "Subito.it Scraper: Listings, Property, Cars & Jobs",
+   "d": "Scrape Subito.it ads in any category: property for sale or rent, cars, jobs, phones,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "totaljobs-jobs-scraper",
+   "t": "TotalJobs UK Jobs Scraper",
+   "d": "Scrape Totaljobs.com UK job listings — title, company, salary, location, full description.",
+   "f": "jobs-hiring.json",
+   "usd": 0.00039
+  },
+  {
+   "a": "upwork-job-scraper",
+   "t": "Upwork Job Scraper",
+   "d": "Scrape Upwork job search results: title, budget, skills, experience level and posting…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0035
+  },
+  {
+   "a": "welcome-to-the-jungle-jobs-scraper",
+   "t": "Welcome to the Jungle Jobs Scraper",
+   "d": "Extract structured public job postings from Welcome to the Jungle company and job pages…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "workable-jobs-scraper",
+   "t": "Workable Jobs Scraper",
+   "d": "Scrape every open job from Workable company boards: titles, locations, teams, numeric…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0012,
+   "pb": [
+    "ats-board-job-shortlist"
+   ]
+  },
+  {
+   "a": "workday-jobs-scraper",
+   "t": "Workday Jobs Scraper — Public Career Boards",
+   "d": "Extract public Workday jobs, descriptions, locations, and apply URLs from company career…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "xing-jobs-scraper",
+   "t": "XING Jobs Scraper",
+   "d": "Extract public XING job listings with title, employer, location, salary estimate,…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "zhaopin-jobs-scraper",
+   "t": "Zhaopin Jobs Scraper / 智联招聘 — China Jobs & Salary API",
+   "d": "Scrape public Zhaopin (智联招聘) China job listings with normalized monthly CNY salary…",
+   "f": "jobs-hiring.json",
+   "usd": 0.0018
+  },
+  {
+   "a": "ziprecruiter-jobs-scraper",
+   "t": "Job Listings Scraper for ZipRecruiter",
+   "d": "Search public US ZipRecruiter listings by keyword, location, or a public search URL.",
+   "f": "jobs-hiring.json",
+   "usd": 0.005
+  },
+  {
+   "a": "hotels-com-scraper",
+   "t": "Hotels.com Rate Scraper & OTA Price Compare",
+   "d": "Scrape Hotels.com nightly rates and full hotel data by destination or property, with…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0045,
+   "u": 7
+  },
+  {
+   "a": "skyscanner-flight-scraper",
+   "t": "Skyscanner Flight Scraper",
+   "d": "Scrape Skyscanner flights with prices, airlines, segments, baggage, CO2 estimates and…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0012,
+   "u": 4
+  },
+  {
+   "a": "cian-ru-scraper",
+   "t": "CIAN.ru Scraper: Listings, Prices, GPS and Photos",
+   "d": "Scrape public CIAN.ru listings for sale or rent by search link, listing link or filters.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0012,
+   "u": 3
+  },
+  {
+   "a": "kayak-flights-scraper",
+   "t": "Kayak Flights Scraper",
+   "d": "Scrape Kayak flight search results by route and dates: price, booking site,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0012,
+   "u": 3
+  },
+  {
+   "a": "pararius-rentals-scraper",
+   "t": "Pararius Rentals Scraper — Netherlands apartments for rent",
+   "d": "Scrape Pararius Netherlands rental listings by city, search URL or listing URL, with…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003,
+   "u": 3
+  },
+  {
+   "a": "zumper-scraper",
+   "t": "Zumper Scraper — US Apartments & Houses for Rent",
+   "d": "Scrape Zumper rental listings by US city, Zumper search URL or area, with rent range,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0015,
+   "u": 3
+  },
+  {
+   "a": "bayut-scraper",
+   "t": "Bayut Scraper — UAE Property Listings, Agents & Agencies",
+   "d": "Scrape Bayut.com UAE property listings for sale and rent, plus agencies and agents.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0009,
+   "u": 2
+  },
+  {
+   "a": "google-flights-scraper",
+   "t": "Google Flights Scraper — Fares, Stops, Layovers & CO₂",
+   "d": "Scrape Google Flights one-way and round-trip fares by route and date: price, airlines,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.001,
+   "u": 2
+  },
+  {
+   "a": "kayak-car-rental-scraper",
+   "t": "Kayak Car Rental Scraper",
+   "d": "Scrape Kayak car rental offers by pickup location, dates, or Kayak car-search URLs.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0016,
+   "u": 2
+  },
+  {
+   "a": "propertyguru-all-in-one-scraper",
+   "t": "PropertyGuru SG & MY Listings Scraper",
+   "d": "Scrape PropertyGuru Singapore and Malaysia sale and rent listings: price, beds, baths,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.001,
+   "u": 2
+  },
+  {
+   "a": "airbnb-occupancy-pricing-scraper",
+   "t": "Airbnb Occupancy & Pricing Scraper",
+   "d": "Scrape Airbnb occupancy and nightly prices for short-term rental comps.",
+   "f": "real-estate-travel.json",
+   "usd": 0.006,
+   "u": 1
+  },
+  {
+   "a": "airdna-alternative",
+   "t": "AirDNA Alternative — STR Revenue Analyzer",
+   "d": "Paste your own rental export (CSV or calendar) to get occupancy, ADR, RevPAR, revenue…",
+   "f": "real-estate-travel.json",
+   "usd": 0.4,
+   "u": 1
+  },
+  {
+   "a": "booking-scraper-pro",
+   "t": "Booking Scraper PRO",
+   "d": "Scrape Booking.com hotels and properties with prices, review scores, stars, location and…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "crexi-scraper",
+   "t": "Crexi Scraper — CRE Listings, Financials & Broker Leads",
+   "d": "Scrape Crexi commercial real estate: for-sale listings, property details, financials,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0012,
+   "u": 1
+  },
+  {
+   "a": "getyourguide-scraper",
+   "t": "GetYourGuide Scraper — Tours and Activities",
+   "d": "Extract GetYourGuide activities from destination, category, and activity URLs for travel…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0022,
+   "u": 1
+  },
+  {
+   "a": "google-hotels-search-scraper",
+   "t": "Google Hotels Search Scraper",
+   "d": "Scrape Google Hotels search results: hotel name, rating, review count, price, check-in…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "homes-com-listing-scraper",
+   "t": "Homes.com Listing Scraper",
+   "d": "Get Homes.com listings for any city, ZIP code, filtered search or property page: price,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.001,
+   "u": 1
+  },
+  {
+   "a": "idealista-scraper",
+   "t": "Idealista Scraper — Spain, Italy & Portugal Real Estate",
+   "d": "Scrape property listings from Idealista.com, Idealista.it, and Idealista.pt.",
+   "f": "real-estate-travel.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "immobilienscout24-scraper",
+   "t": "ImmobilienScout24 Scraper — German Buy & Rent Listings",
+   "d": "Get German and Austrian rent and sale listings from ImmobilienScout24 as clean rows:…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0015,
+   "u": 1
+  },
+  {
+   "a": "propertyfinder-scraper",
+   "t": "Property Finder Scraper — UAE & MENA Listings",
+   "d": "Extract public Property Finder search and property-page listings into structured data…",
+   "f": "real-estate-travel.json",
+   "usd": 0.001,
+   "u": 1
+  },
+  {
+   "a": "rentometer-alternative",
+   "t": "Rent Estimate by Address — Rentometer Alternative",
+   "d": "Get a fair monthly rent estimate for any US address in seconds.",
+   "f": "real-estate-travel.json",
+   "usd": 0.08,
+   "u": 1
+  },
+  {
+   "a": "rightmove-all-in-one-scraper",
+   "t": "Rightmove Scraper - UK Property, Rent, Sold & Agents",
+   "d": "Scrape Rightmove UK homes for sale, homes to rent, sold prices and estate agents by…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0012,
+   "u": 1
+  },
+  {
+   "a": "tripadvisor-scraper",
+   "t": "TripAdvisor Scraper – Hotels, Restaurants & Reviews",
+   "d": "Get TripAdvisor hotels, restaurants and attractions for any place: name, type, short…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003,
+   "u": 1,
+   "pb": [
+    "local-discovery-yelp-tripadvisor"
+   ]
+  },
+  {
+   "a": "vrbo-scraper",
+   "t": "VRBO Scraper - Vacation Rentals, Prices & Reviews",
+   "d": "Scrape VRBO vacation rentals by destination or URL: listings, full property details,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003,
+   "u": 1
+  },
+  {
+   "a": "yad2-listings-scraper",
+   "t": "Yad2 Scraper: Israel Property, Cars & Listings",
+   "d": "Scrape Yad2.co.il listings: homes for sale or rent, shops and offices, new building…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0006,
+   "u": 1
+  },
+  {
+   "a": "zillow-all-in-one-scraper",
+   "t": "Zillow Scraper — Property Listings, Filters & Addresses",
+   "d": "Scrape Zillow by city, ZIP, address or URL.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0035,
+   "u": 1
+  },
+  {
+   "a": "zillow-search-scraper",
+   "t": "Zillow Search Scraper",
+   "d": "Search Zillow listings in bulk by ZIP, city, search URL or map bounding box.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0014,
+   "u": 1
+  },
+  {
+   "a": "airbnb-calendar-availability-scraper",
+   "t": "Airbnb Calendar Availability Scraper",
+   "d": "Read calendar links you are authorized to use (Airbnb, Vrbo, Booking.com, Google,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "airbnb-scraper",
+   "t": "Airbnb Scraper",
+   "d": "Airbnb listings, prices, ratings and GPS by city, map area or link.",
+   "f": "real-estate-travel.json",
+   "usd": 0.002
+  },
+  {
+   "a": "beike-property-scraper",
+   "t": "Beike Scraper: China Rentals & New Homes (ke.com)",
+   "d": "Scrape Beike (贝壳找房, ke.com) rentals and new-home projects across 67 Chinese cities:…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0018
+  },
+  {
+   "a": "craigslist-fsbo-rentals-scraper",
+   "t": "Craigslist Housing Scraper - FSBO, Rentals & Price Monitor",
+   "d": "Monitor Craigslist owner-filtered sales and rentals: new listings, price and title…",
+   "f": "real-estate-travel.json",
+   "usd": 0.00025
+  },
+  {
+   "a": "crexi-commercial-real-estate-scraper",
+   "t": "Crexi Property Listings Scraper",
+   "d": "Scrape Crexi commercial real estate for-sale listings: asking price, cap rate, NOI,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0027
+  },
+  {
+   "a": "domain-com-au-real-estate-scraper",
+   "t": "Domain.com.au Real Estate Scraper",
+   "d": "Scrape Domain.com.au sale, rent and sold property listings for comps, rental monitoring…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003
+  },
+  {
+   "a": "dubizzle-listings-scraper",
+   "t": "Dubizzle Scraper: Cars, Property & Classifieds",
+   "d": "Get Dubizzle UAE listings: used cars with make, model, year and kilometres; property for…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0005
+  },
+  {
+   "a": "expedia-hotels-scraper",
+   "t": "Expedia Hotels Scraper",
+   "d": "Reads Expedia.com hotel search results by destination and dates, or a Hotel-Search URL:…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0035
+  },
+  {
+   "a": "flight-award-availability-scraper",
+   "t": "Flight Award Availability Scraper — Miles, Taxes & Cabins",
+   "d": "Scrape airline award availability (miles, taxes and cabin seats) from Flightpoints and…",
+   "f": "real-estate-travel.json",
+   "usd": 0.003
+  },
+  {
+   "a": "fotocasa-all-in-one-scraper",
+   "t": "Fotocasa All-in-One Scraper — Spain Buy & Rent Listings",
+   "d": "Scrape fotocasa.es Spanish homes by city or search link: buy, rent, share, transfer.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "immobiliare-it-all-in-one-scraper",
+   "t": "Immobiliare.it All-in-One Scraper — Italy Buy & Rent Listings",
+   "d": "Scrape immobiliare.it Italian real estate by city or search URL, for sale and rent.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "immowelt-all-in-one-scraper",
+   "t": "Immowelt Scraper — German Rent & Sale Listings",
+   "d": "Get German property listings from Immowelt without a login.",
+   "f": "real-estate-travel.json",
+   "usd": 0.000135
+  },
+  {
+   "a": "inmuebles24-property-scraper",
+   "t": "Inmuebles24 Property Scraper - Mexico Sale & Rent",
+   "d": "Get Mexico homes for sale and rent from Inmuebles24 by city, neighborhood or search…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0008
+  },
+  {
+   "a": "klook-activities-scraper",
+   "t": "Klook Scraper: Activities, Tours, Prices & Reviews",
+   "d": "Scrape Klook activities, tours and attraction tickets for any of 1,800+ cities: price,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.00149
+  },
+  {
+   "a": "loopnet-scraper",
+   "t": "LoopNet Scraper — CRE Listings, Prices & Details",
+   "d": "Extract LoopNet commercial real estate listings from locations, search URLs, or property…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "nyc-acris-records-scraper",
+   "t": "NYC ACRIS Property Records Scraper",
+   "d": "Search official NYC ACRIS property records: deeds, mortgages, satisfactions and liens by…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0015
+  },
+  {
+   "a": "otodom-property-scraper",
+   "t": "Otodom Property Scraper - Polish Homes, Prices & Agencies",
+   "d": "Scrape Otodom.pl property listings in Poland: homes for sale or rent with price, price…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "propertyfinder-agent-scraper",
+   "t": "Property Finder Agent Scraper",
+   "d": "Scrape Property Finder UAE agents: agency, licence, languages, nationality, ratings,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.004,
+   "pb": [
+    "real-estate-agent-leads"
+   ]
+  },
+  {
+   "a": "propertyfinder-listings-scraper",
+   "t": "Property Finder UAE Listings Scraper",
+   "d": "Scrape public Property Finder UAE search results in bulk for market research and…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "realestate-com-au-property-scraper",
+   "t": "Realestate.com.au Property Listings Scraper",
+   "d": "Get homes for sale, for rent and recently sold from realestate.com.au by suburb,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0006
+  },
+  {
+   "a": "realtor-ca-listings-scraper",
+   "t": "Realtor.ca Listings & Price Changes Scraper",
+   "d": "Scrape public Realtor.ca Canadian MLS listings by city, map bounds, listing URL or MLS…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0012
+  },
+  {
+   "a": "redfin-all-in-one-scraper",
+   "t": "Redfin Scraper — Homes for Sale & Sold Comps by ZIP",
+   "d": "Get Redfin homes for sale or recently sold in any US ZIP, city, neighborhood or county:…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "seloger-property-scraper",
+   "t": "SeLoger Scraper: French Homes for Sale and Rent",
+   "d": "Get homes for sale or rent from SeLoger.com by town, postcode or department: price,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "vivareal-property-scraper",
+   "t": "VivaReal Property Scraper - Brazil Sale & Rent",
+   "d": "Get homes for sale and for rent from VivaReal (Brazil) by city or neighborhood: price,…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0004
+  },
+  {
+   "a": "zillow-agents-scraper",
+   "t": "Zillow Agents Scraper — Profiles & Leads",
+   "d": "Scrape Zillow real estate agents by city, ZIP, directory URL, or profile URL.",
+   "f": "real-estate-travel.json",
+   "usd": 0.0015,
+   "pb": [
+    "real-estate-agent-leads"
+   ]
+  },
+  {
+   "a": "zonaprop-property-scraper",
+   "t": "Zonaprop Property Scraper - Argentina Sale & Rent",
+   "d": "Get Argentina homes for sale and rent from Zonaprop by neighborhood, city or search…",
+   "f": "real-estate-travel.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "zoopla-scraper",
+   "t": "Zoopla UK Properties Scraper",
+   "d": "Scrape Zoopla.co.uk UK property listings for sale and to rent by location or URL.",
+   "f": "real-estate-travel.json",
+   "usd": 0.001
+  },
+  {
+   "a": "google-trends-scraper",
+   "t": "Google Trends Scraper — Interest, Regions & Queries",
+   "d": "Extract all 5 Google Trends data types: keyword interest over time, by region, related…",
+   "f": "news-events-trends.json",
+   "usd": 0.003,
+   "u": 73,
+   "pb": [
+    "keyword-demand-research"
+   ],
+   "r": true
+  },
+  {
+   "a": "google-news-scraper",
+   "t": "Google News Scraper — Full Text & Real Article URLs",
+   "d": "Extract Google News articles by keyword, topic or region, with title, publisher, real…",
+   "f": "news-events-trends.json",
+   "usd": 0.003,
+   "u": 6,
+   "pb": [
+    "funding-and-news-signals",
+    "market-and-news-monitor",
+    "digital-pr-journalist-requests"
+   ]
+  },
+  {
+   "a": "eventbrite-events-scraper",
+   "t": "Eventbrite Events Scraper — Tickets, Venues & Organizers",
+   "d": "Scrape Eventbrite events by URL, city, category, date or free-text search, with 30+…",
+   "f": "news-events-trends.json",
+   "usd": 0.005,
+   "u": 4,
+   "pb": [
+    "event-organizer-leads"
+   ]
+  },
+  {
+   "a": "reuters-news-scraper",
+   "t": "Reuters News Scraper",
+   "d": "Scrape Reuters headlines, publish times, sections, images and tags from the public news…",
+   "f": "news-events-trends.json",
+   "usd": 0.0027,
+   "u": 2
+  },
+  {
+   "a": "yahoo-finance-scraper",
+   "t": "Yahoo Finance Scraper — Quotes, Financials, History, Options",
+   "d": "Scrape Yahoo Finance quotes, historical OHLC, income, balance-sheet and cash-flow…",
+   "f": "news-events-trends.json",
+   "usd": 0.0015,
+   "u": 2
+  },
+  {
+   "a": "10times-events-scraper",
+   "t": "10times Events Scraper — Trade Shows & Conferences",
+   "d": "Scrape trade shows, conferences and exhibitions from 10times.com, covering 200K+ events…",
+   "f": "news-events-trends.json",
+   "usd": 0.005,
+   "u": 1
+  },
+  {
+   "a": "bloomberg-news-scraper",
+   "t": "Bloomberg News Scraper",
+   "d": "Scrape Bloomberg news headlines, summaries, authors, tickers and images from Bloomberg's…",
+   "f": "news-events-trends.json",
+   "usd": 0.002,
+   "u": 1
+  },
+  {
+   "a": "google-alerts-alternative",
+   "t": "News & RSS Monitor — Google Alerts Alternative",
+   "d": "Monitor topics and brands through GDELT and selected public feeds.",
+   "f": "news-events-trends.json",
+   "usd": 0.003,
+   "u": 1,
+   "pb": [
+    "market-and-news-monitor"
+   ]
+  },
+  {
+   "a": "google-scholar-scraper",
+   "t": "Google Scholar Paper and Author Data Scraper",
+   "d": "Search Google Scholar and extract papers, citation formats, author profiles, publication…",
+   "f": "news-events-trends.json",
+   "usd": 0.005,
+   "u": 1
+  },
+  {
+   "a": "adobe-stock-scraper",
+   "t": "Adobe Stock Scraper: Keywords, Download Ranks & Trends",
+   "d": "Find Adobe Stock keywords worth shooting: opportunity score from competing assets,…",
+   "f": "news-events-trends.json",
+   "usd": 0.045
+  },
+  {
+   "a": "arxiv-papers-scraper",
+   "t": "arXiv Papers Scraper: Search, Citations & Full Text",
+   "d": "Scrape arXiv papers by keyword, author, category, date or ID: title, authors, abstract,…",
+   "f": "news-events-trends.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "cendoj-spanish-court-rulings-scraper",
+   "t": "CENDOJ Spanish Court Rulings Scraper",
+   "d": "Search Spanish court rulings on CENDOJ by keyword, ROJ/ECLI, court, area of law, region…",
+   "f": "news-events-trends.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "data-center-locations-scraper",
+   "t": "Data Center Locations Scraper",
+   "d": "Scrape data centers by city, state, country, operator or radius: name, operator,…",
+   "f": "news-events-trends.json",
+   "usd": 0.0025
+  },
+  {
+   "a": "earnings-call-transcript-api",
+   "t": "Earnings Call Transcript API",
+   "d": "Earnings call transcripts by ticker, company name, quarter or year: speaker turns,…",
+   "f": "news-events-trends.json",
+   "usd": 0.001
+  },
+  {
+   "a": "economic-indicators-scraper",
+   "t": "Economic Indicators Scraper: GDP, Inflation & Rates by Country",
+   "d": "Get official GDP, inflation, unemployment, population, trade, interest and exchange…",
+   "f": "news-events-trends.json",
+   "usd": 0.001
+  },
+  {
+   "a": "fda-adverse-events-recalls-scraper",
+   "t": "FDA Scraper: Adverse Events, Recalls & Drug Data",
+   "d": "Official US FDA data in one Actor: drug, device and food side-effect reports, drug,…",
+   "f": "news-events-trends.json",
+   "usd": 0.0005
+  },
+  {
+   "a": "feedly-alternative",
+   "t": "RSS Feed Aggregator — Feedly Alternative",
+   "d": "Aggregate RSS, Atom, and JSON feeds into a clean article dataset.",
+   "f": "news-events-trends.json",
+   "usd": 0.002
+  },
+  {
+   "a": "financial-times-news-scraper",
+   "t": "Financial Times News Scraper",
+   "d": "Financial Times news scraper for FT headlines, teasers, pictures and links.",
+   "f": "news-events-trends.json",
+   "usd": 0.00022
+  },
+  {
+   "a": "google-events-api",
+   "t": "Google Events API for AI Agents",
+   "d": "Find Google Events by keyword and location for event discovery, calendar assistants,…",
+   "f": "news-events-trends.json",
+   "usd": 0.0035
+  },
+  {
+   "a": "meetup-events-scraper",
+   "t": "Meetup Events Scraper",
+   "d": "Scrape public Meetup.com events by keyword and location, group URL or event URL.",
+   "f": "news-events-trends.json",
+   "usd": 0.002,
+   "pb": [
+    "event-organizer-leads"
+   ]
+  },
+  {
+   "a": "scrape-luma-events",
+   "t": "Luma Events & Hosts Scraper",
+   "d": "Collect public Luma (lu.ma) events and organiser profiles by city, category, search…",
+   "f": "news-events-trends.json",
+   "usd": 0.002,
+   "pb": [
+    "event-organizer-leads"
+   ]
+  },
+  {
+   "a": "wikipedia-article-scraper",
+   "t": "Wikipedia Scraper: Articles, Infobox & Company Facts",
+   "d": "Scrape Wikipedia in any language: search articles, read full articles by title or link,…",
+   "f": "news-events-trends.json",
+   "usd": 0.0007
+  },
+  {
+   "a": "google-images-scraper",
+   "t": "Google Images Scraper: Full-Size URLs, Filters, Cheap",
+   "d": "Scrape Google Images by keyword or pasted link: full-size image URL, source page, size…",
+   "f": "content-tools.json",
+   "usd": 0.0002,
+   "u": 6
+  },
+  {
+   "a": "ai-text-humanizer",
+   "t": "AI Text Humanizer — Write Naturally",
+   "d": "Rewrite stiff or machine-sounding drafts into clear, natural writing.",
+   "f": "content-tools.json",
+   "usd": 0.7,
+   "u": 2
+  },
+  {
+   "a": "website-uptime-monitor",
+   "t": "Website Uptime Monitor & SSL Expiry Checker",
+   "d": "Check website uptime, SSL certificate expiry, response time, redirects, page title and…",
+   "f": "content-tools.json",
+   "usd": 0.002,
+   "u": 2,
+   "pb": [
+    "local-business-leads",
+    "no-website-businesses",
+    "slow-website-businesses",
+    "website-redesign-pitch-list"
+   ]
+  },
+  {
+   "a": "ai-content-detector",
+   "t": "AI Content Detector - AI Text & ChatGPT Checker API",
+   "d": "Check pasted text for AI writing.",
+   "f": "content-tools.json",
+   "usd": 0.02,
+   "u": 1
+  },
+  {
+   "a": "google-lens-visual-search",
+   "t": "Google Lens Visual Search API — Image Matches",
+   "d": "Find Google visual-search matches for public image URLs.",
+   "f": "content-tools.json",
+   "usd": 0.0125,
+   "u": 1
+  },
+  {
+   "a": "theresanaiforthat-ai-tools-scraper",
+   "t": "TheresAnAIForThat Scraper: AI Tools & Launches",
+   "d": "Scrape There's An AI For That (TheresAnAIForThat): AI tools by search words, task,…",
+   "f": "content-tools.json",
+   "usd": 0.0015,
+   "u": 1
+  },
+  {
+   "a": "website-change-triggers",
+   "t": "Website Change Monitor & Sales Trigger Alerts",
+   "d": "Website change monitor that turns real changes on business sites into plain-English…",
+   "f": "content-tools.json",
+   "usd": 0.004,
+   "u": 1,
+   "pb": [
+    "website-change-trigger-watch"
+   ]
+  },
+  {
+   "a": "website-url-extractor",
+   "t": "Website URL Extractor — Sitemap & Link Crawler, URL Lists",
+   "d": "Extract unique URLs from any website: crawl links or read XML sitemaps with lastmod dates.",
+   "f": "content-tools.json",
+   "usd": 0.0008,
+   "u": 1
+  },
+  {
+   "a": "x-article-to-markdown-scraper",
+   "t": "X Article to Markdown Converter",
+   "d": "Convert X long-form Articles to Markdown from status URLs or tweet IDs.",
+   "f": "content-tools.json",
+   "usd": 0.008,
+   "u": 1
+  },
+  {
+   "a": "braintwin",
+   "t": "Braintwin: Shared Memory for AI Agents",
+   "d": "Shared memory for AI agents.",
+   "f": "content-tools.json",
+   "usd": 0.002
+  },
+  {
+   "a": "chatgpt-apps-directory-scraper",
+   "t": "ChatGPT Apps Scraper: Directory, Claude & MCP",
+   "d": "Scrape the ChatGPT apps directory and the Claude marketplace: app name, maker, category,…",
+   "f": "content-tools.json",
+   "usd": 0.003
+  },
+  {
+   "a": "dnstwister-typosquatting-detector",
+   "t": "Typosquatting & Lookalike Domain Detector",
+   "d": "Find registered typo, homoglyph, combo-squat, subdomain and TLD lookalikes of your…",
+   "f": "content-tools.json",
+   "usd": 0.003
+  },
+  {
+   "a": "firecrawl-alternative",
+   "t": "Website to Markdown Converter — Firecrawl Alternative",
+   "d": "Convert public websites to clean Markdown with a bounded crawl.",
+   "f": "content-tools.json",
+   "usd": 0.002
+  },
+  {
+   "a": "frase-alternative",
+   "t": "SEO Content Brief Generator",
+   "d": "Turn pages you choose, or search results you already have, into SEO content briefs:…",
+   "f": "content-tools.json",
+   "usd": 0.0499
+  },
+  {
+   "a": "google-lens-ocr-api",
+   "t": "Image to Text OCR API — Photos, Scans & PDF",
+   "d": "Read text from images, screenshots and scanned PDFs.",
+   "f": "content-tools.json",
+   "usd": 0.0009
+  },
+  {
+   "a": "huggingface-all-in-one-scraper",
+   "t": "Hugging Face Scraper — Models, Datasets & Spaces",
+   "d": "Scrape the Hugging Face Hub from any URL or text query, with automatic detection of…",
+   "f": "content-tools.json",
+   "usd": 0.0012,
+   "pb": [
+    "developer-and-startup-builders"
+   ]
+  },
+  {
+   "a": "metascraper-metadata-extractor",
+   "t": "URL Metadata Scraper — Open Graph & Link Previews",
+   "d": "Get title, description, preview image, author, dates, Open Graph, Twitter cards and…",
+   "f": "content-tools.json",
+   "usd": 0.0018
+  },
+  {
+   "a": "pingdom-alternative",
+   "t": "Website Release Check: Post-Deploy Smoke Test",
+   "d": "Run a post-deploy smoke test: check page status, text, headers, redirects, speed and…",
+   "f": "content-tools.json",
+   "usd": 0.0004
+  },
+  {
+   "a": "scrapingbee-alternative",
+   "t": "Web Page Scraper — ScrapingBee Alternative",
+   "d": "Fetch up to 1,000 public web pages as Markdown, text, HTML or cleaned HTML.",
+   "f": "content-tools.json",
+   "usd": 0.008
+  },
+  {
+   "a": "unsplash-image-scraper",
+   "t": "Unsplash Image Scraper",
+   "d": "Collect free Unsplash photos from searches, collections, topics or photographers: image…",
+   "f": "content-tools.json",
+   "usd": 0.003
+  },
+  {
+   "a": "wayback-machine-scraper",
+   "t": "Wayback Machine Scraper: Snapshots & Site History",
+   "d": "Scrape the Internet Archive Wayback Machine: every saved copy of a page with date,…",
+   "f": "content-tools.json",
+   "usd": 0.0005
+  },
+  {
+   "a": "website-screenshot-scraper",
+   "t": "Website Screenshot API: Full Page, Mobile & PDF",
+   "d": "Take screenshots of any web page: visible area or full page, desktop, tablet or mobile…",
+   "f": "content-tools.json",
+   "usd": 0.003
+  },
+  {
+   "a": "yandex-reverse-image-search-api",
+   "t": "Yandex Reverse Image Search API",
+   "d": "Reverse-search public image URLs on Yandex Images.",
+   "f": "content-tools.json",
+   "usd": 0.02
+  },
+  {
+   "a": "github-deep-scraper",
+   "t": "GitHub Scraper API: Repos, Issues, PRs & Users",
+   "d": "Scrape GitHub repos, issues, PRs, users, followers, forks, trending repos and…",
+   "f": "other.json",
+   "usd": 0.00015,
+   "u": 14,
+   "pb": [
+    "developer-and-startup-builders"
+   ]
+  },
+  {
+   "a": "dark-web-search",
+   "t": "Dark Web Search - Onion Index Results API",
+   "d": "Search a public Tor hidden-service index for brand, domain or keyword mentions and get…",
+   "f": "other.json",
+   "usd": 0.001,
+   "u": 3
+  },
+  {
+   "a": "check-gmail-username-availability",
+   "t": "Gmail Username Availability Checker",
+   "d": "Bulk-check whether @gmail.com usernames are available, taken, or reserved, verified live…",
+   "f": "other.json",
+   "usd": 0.008,
+   "u": 1
+  },
+  {
+   "a": "dark-web-scraper",
+   "t": "Dark Web Scraper: Safe Tor .onion Page Reader",
+   "d": "Scrape supplied Tor .onion or HTTPS pages through bundled Tor.",
+   "f": "other.json",
+   "usd": 0.006,
+   "u": 1
+  },
+  {
+   "a": "fuel-prices-api",
+   "t": "Fuel Prices API",
+   "d": "Get U.S. EIA weekly retail gasoline and diesel prices by nation, PADD, state and city,…",
+   "f": "other.json",
+   "usd": 0.001
+  },
+  {
+   "a": "geocoding-api-byok",
+   "t": "Geocoding API — Address & Coordinate Lookup",
+   "d": "Geocode forward addresses and reverse coordinates through OpenCage.",
+   "f": "other.json",
+   "usd": 0.006
+  },
+  {
+   "a": "zhihu-scraper",
+   "t": "Zhihu Scraper: Search, Answers, Comments & Hot List",
+   "d": "Scrape Zhihu (知乎) search results with full text, a question's answers, comments with…",
+   "f": "other.json",
+   "usd": 0.001
+  }
+ ]
+}

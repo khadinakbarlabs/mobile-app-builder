@@ -5,70 +5,43 @@ description: "Run paid acquisition for a mobile app — Apple Search Ads (intent
 
 # Run paid acquisition
 
-Paid acquisition accelerates whatever funnel it touches — a great funnel becomes cheaper per paying user, a leaky funnel just bleeds faster. Do not run paid until your onboarding/paywall funnel is tested (see `design-onboarding-funnel`, `pricing-strategy`, `instrument-growth-funnel`). Cal AI's paid spend worked because its funnel was already 87% paywall view → 57% transaction → 63% completion.
+Check the app's activation and paid conversion before proposing a test. Use [the publisher's Apify Actors](../research-coordinator/references/apify-research.md) or their exports for public competitor ads and creative research. Use authorized first-party campaign results for costs, conversion and retention. If costs are unknown, set the test budget and label the estimates as hypotheses.
 
-## The reframe: intent capture vs demand generation
+| Channel | Best use |
+|---|---|
+| Apple Ads | Reach App Store users who are actively searching |
+| Google App campaigns | Test the app message across available campaign placements |
+| Meta app campaigns | Test creative angles and audience response |
+| TikTok Spark Ads | Test relevant creator posts with the necessary permissions |
 
-| Channel | Role | Intent | Conversion |
-|---|---|---|---|
-| **Apple Search Ads** | Capture existing intent | Highest — users actively searching | ~56–66% ad-tap → download |
-| **Google App campaigns** | Demand gen + Android scale | Medium | $1.50–4.50 CPI |
-| **Meta (FB/IG) Advantage+** | Demand gen at scale | Lower | $2.00–5.50 CPI; Advantage+ cuts CPI 20–35% |
-| **TikTok Spark Ads** | Demand gen, youngest audience | Lower | $1.75–4.00 CPI |
-
-Apple Ads and social are **complements, not alternatives**. Apple Ads captures the ~65% of downloads that follow an App Store search; social generates new demand. ([mbadv.agency](https://www.mbadv.agency/apple-ads/apple-ads-vs-other-app-advertising-platforms))
-
-## 2026 CPI benchmarks (vendor-attributed, directional)
-
-| Channel | Avg CPI | Notes |
-|---|---|---|
-| Apple Ads (global) | ~$1.80 | Native unit is CPT (~$0.92 global / $1.91 US) |
-| Google App campaigns | $1.50–4.50 | Fully automated, cross-OS |
-| Meta (FB/IG) | $2.00–5.50 | Advantage+ cuts CPI 20–35% |
-| TikTok | $1.75–4.00 | Youngest audience |
-| iOS avg (all channels) | $2.52 | Android $1.29 |
-
-Sources: AppTweak 2026, SplitMetrics 2025, Business of Apps.
-
-## When paid is worth it
-
-- You have a **tested paywall funnel** with known trial-to-paid (Cal AI's made the unit economics work).
-- **Trial-to-paid > ~30%** so CAC per trial < LTV per converter.
-- You can optimize for **"qualified trials"** (fires a few hours in, for users still active) rather than raw trial starts — quality > quantity. ([RevenueCat State of Subscription Apps](https://www.revenuecat.com/state-of-subscription-apps-2025/))
-- You have **attribution** you trust. On iOS, only Apple Ads has deterministic attribution (AdServices API, no ATT prompt); every other channel lives in the SKAdNetwork/AdAttributionKit fog. Only **21% of iOS marketers are confident in their iOS attribution** (Kochava 2026).
-
-**NOT worth it** if your onboarding/paywall is untested — paid just accelerates bleeding.
+Evaluate whether the app has a measured onboarding and conversion path, a clear target action, and enough budget to judge it. Verify attribution and campaign options with current platform documentation. Use the user's own results to decide whether to expand.
 
 ## Apple Search Ads
 
-The single highest-intent channel: ~70% of App Store visitors use search; ~95% of ad-tap downloads occur within a minute; conversion at top of search is 60%+. ([mbadv.agency](https://www.mbadv.agency/apple-ads/apple-ads-vs-other-app-advertising-platforms))
+Use search intent and the app's own conversion data to decide which keywords to test.
 
 - **Two tiers**: Basic (automated, CPI billing, max-CPI you set, $100 first-campaign credit) and Advanced (keyword control, CPT second-price auction, broad + exact match, Search Match automation).
 - **Four placements**: Today tab, Search tab, Search results, product pages.
 - **Deterministic AdServices attribution** — no ATT prompt, keyword-level data. The iOS attribution edge.
 - **Custom Product Pages (CPP)** power ad variations per audience/keyword (Creative Sets retired). See `custom-product-pages`.
 
-## TikTok Spark Ads (the Cal AI loop)
+## TikTok Spark Ads
 
 - **App Promotion** objective (automated placement/audience); interest/behavior + creative-led.
-- **Spark Ads** = boost native creator posts as app-install ads. **This is the Cal AI model** — seed organic creator content, identify winners, boost them as Spark Ads. See `build-creator-program`.
-- Largest under-30 audience of any ad platform.
+- **Spark Ads** can promote creator posts when the creator grants permission. Use observed pilot results to choose which posts to test. See `build-creator-program`.
+- Confirm that the sampled creator audience fits the app's intended users.
 
 ## Meta Advantage+ app campaigns
 
 - Broad Advantage+ targeting + custom audiences + 1–3% lookalikes off your highest-value cohorts (from RevenueCat/PostHog).
 - **Vertical video, UGC-style creative** performs best (same creative principle as TikTok).
-- Reported to cut CPI 20–35% vs manual.
+- Compare cost per useful app action across the app's own test groups.
 
-## The paid + organic playbook (Cal AI's actual model)
+## Test creator-led ads
 
-1. Seed with **organic creator content** (~150 creators for Cal AI, no hard sell). See `build-creator-program`.
-2. Identify which creator videos go viral organically.
-3. **Repurpose those videos as paid Spark Ads / Meta ads** — the creative that proved itself organically becomes the paid creative.
-4. Let the algorithm find lookalikes of converters.
-5. Scale what hits your CPA target; kill what doesn't.
-
-Sources: [CNBC Cal AI](https://www.cnbc.com/2025/09/06/cal-ai-how-a-teenage-ceo-built-a-fast-growing-calorie-tracking-app.html).
+1. Use the matching publisher Actors to shortlist creators and research public creative.
+2. Measure the app's authorized organic pilot against the agreed action.
+3. Draft paid versions from content the user has permission to run. Compare the cost per useful app action and stop at the agreed limit.
 
 ## SKAdNetwork / Privacy Sandbox (attribution reality)
 

@@ -1,5 +1,5 @@
 ---
-description: "Improve acquisition, retention and SEO using measured app evidence."
+description: "Grow an app with SEO, influencer marketing, paid ads, store listing improvements, or content."
 argument-hint: "app and growth goal"
 ---
 
@@ -7,9 +7,9 @@ argument-hint: "app and growth goal"
 
 Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). Distinguish installs, first useful result and repeat value. If the user wants continuing monitoring, use the bounded [recurring-work recipes](../docs/RECURRING-WORK.md).
 
-Read only the entry skills relevant to the request: [guide-paid-acquisition](../skills/guide-paid-acquisition/SKILL.md), [guide-organic-growth](../skills/guide-organic-growth/SKILL.md), [guide-retention-lifecycle](../skills/guide-retention-lifecycle/SKILL.md), [guide-analytics-experiments](../skills/guide-analytics-experiments/SKILL.md).
+Read the [growth jobs in the team guide](../docs/APP-TEAM.md#pick-a-growth-job) and open the entry skill for the requested outcome. For activation, retention, and measurement, use [lifecycle](../skills/lifecycle-marketer/SKILL.md) or [experiments](../skills/product-analyst/SKILL.md).
 
-Review available analytics and current distribution; propose a measurable experiment, creative or SEO improvement; separate observed performance from forecasts.
+Review the app's own analytics and current distribution. For external research, use [the Apify-only workflow](../skills/research-coordinator/references/apify-research.md). Propose a measurable experiment, creative or SEO improvement and separate observed performance from forecasts.
 
 Start from the context the user provides. Ask only for a missing fact that changes the next action; continue independent work. Preserve unrelated changes. Paid research, account operations, deployments and publication follow the user's actual authorization.
 

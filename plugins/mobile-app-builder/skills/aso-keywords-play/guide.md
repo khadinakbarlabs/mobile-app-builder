@@ -52,21 +52,7 @@ Structure:
 
 ## Keyword research
 
-### Free
-- Google search "best [keyword] app" — see what comes up
-- Play Store search → autocomplete (Google's search index)
-- Reddit subreddit search
-
-### Paid
-- AppTweak Play Keywords
-- Mobile Action
-- Sensor Tower
-
-### Free DIY
-```bash
-# Use Apify keyword scraper
-# Or Apify "Play Store Search Scraper" actor
-```
+Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use the Google Play Actor to sample listing positions by term, market and date. Use the Google keyword Actor for Google web demand and the Reddit Actor for user wording. Keep web demand estimates separate from Play Store search volume.
 
 ## Common gotchas
 
@@ -77,7 +63,7 @@ Structure:
 
 ## Test
 
-After 4 weeks of any change, check rankings in AppTweak. If didn't move, iterate copy.
+After the test window, repeat the same Google Play Actor queries for the same locale. Use the comparison and any authorized first-party conversion data to decide whether to revise the copy.
 
 ## Pair with
 - `position-pitch-android` (positioning informs keyword)

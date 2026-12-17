@@ -1,0 +1,316 @@
+{
+ "area": "ads",
+ "snapshot": "2026-12-17",
+ "playbooks": [
+  {
+   "id": "competitor-ad-research",
+   "area": "ads",
+   "status": "pilot (Meta targeted, Google advertiser lookup live in VibeLeads); LinkedIn ads untested",
+   "goal": "See what ads named competitors run on Meta, Google, LinkedIn and TikTok: creative, copy, landing page and how long they have run.",
+   "askFirst": [
+    "Which competitors (names or domains)?",
+    "Which countries and platforms?",
+    "How many ads per competitor (default 10)?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/facebook-ads-library-scraper",
+     "why": "Meta Ad Library by advertiser name or page id.",
+     "input": {
+      "mode": "advertiser",
+      "companyNames": [
+       "<competitor>"
+      ],
+      "country": "US",
+      "status": "active",
+      "maxResults": 30,
+      "enrichDetails": false
+     },
+     "keepFields": [
+      "adId",
+      "adUrl",
+      "pageName",
+      "isActive",
+      "startDate",
+      "publisherPlatforms",
+      "headline",
+      "adCopy",
+      "ctaText",
+      "landingPageUrl"
+     ],
+     "inputVerified": true,
+     "priceEvents": "ad-scraped $0.003; detail-enriched $0.002"
+    },
+    {
+     "actor": "khadinakbar/google-ads-transparency-scraper",
+     "why": "Google Ads Transparency Center by domain.",
+     "input": {
+      "domains": [
+       "<competitor domain>"
+      ],
+      "countryCode": "US",
+      "maxAdsPerTarget": 20
+     },
+     "keepFields": [
+      "advertiser_name",
+      "advertiser_domain",
+      "ad_headline",
+      "ad_text",
+      "ad_format",
+      "destination_url",
+      "regions_shown",
+      "first_shown_date",
+      "last_shown_date"
+     ],
+     "inputVerified": true,
+     "priceEvents": "scraped-ad $0.003"
+    },
+    {
+     "actor": "khadinakbar/linkedin-ads-scraper",
+     "why": "LinkedIn ad library.",
+     "input": {
+      "searchTerms": [
+       "<competitor>"
+      ],
+      "country": "US",
+      "maxResults": 20
+     },
+     "keepFields": [
+      "adId",
+      "advertiserName",
+      "adFormat",
+      "adRunStart",
+      "estimatedImpressions",
+      "targetingSummary"
+     ],
+     "inputVerified": true,
+     "priceEvents": "ad-found $0.0012; detail-enriched $0.001"
+    },
+    {
+     "actor": "khadinakbar/tiktok-ads-library-scraper",
+     "why": "TikTok ads (EU library).",
+     "input": {
+      "searchQuery": "<competitor>",
+      "country": "DE",
+      "maxResults": 20
+     },
+     "keepFields": [
+      "adId",
+      "advertiserName",
+      "title",
+      "callToAction",
+      "landingPageUrl"
+     ],
+     "inputVerified": true,
+     "priceEvents": "ad-scraped $0.006; detail-enriched $0.002"
+    },
+    {
+     "actor": "khadinakbar/motion-ads-alternative",
+     "why": "Optional: group ads into creative concepts, hooks and run length.",
+     "input": {
+      "advertiserNames": [
+       "<competitor>"
+      ],
+      "country": "US",
+      "activeStatus": "active"
+     },
+     "keepFields": [
+      "advertiserName",
+      "adCount",
+      "hook",
+      "callsToAction",
+      "mediaMix",
+      "longestObservedRunDays"
+     ],
+     "inputVerified": true,
+     "priceEvents": "creative-insight $0.02"
+    }
+   ],
+   "mergeKey": "advertiser domain + ad id",
+   "deliverable": "Per competitor: ad count, platforms, oldest active ad (a proxy for what works), top hooks, offers, landing pages, with links. Label every number \"observed in public library on <date>\".",
+   "costHint": "Ad $0.003 (Meta, Google), $0.0012 (LinkedIn), $0.006 (TikTok); concept analysis $0.02.",
+   "risks": [
+    "Meta Ad Library: Meta distinguishes authorised from unauthorised automated collection. Confirm the provider route and keep to metadata and links with attribution; ad activity found is 'observed', not a full spend or reach figure.",
+    "Confirm advertiser identity before attributing ads; spend and reach are only shown for some regions."
+   ]
+  },
+  {
+   "id": "competitor-paid-keywords",
+   "area": "ads",
+   "status": "candidate (qualification needed)",
+   "goal": "Find the keywords a competitor bids on, with CPC, volume and ranking pages.",
+   "askFirst": [
+    "Competitor domain?",
+    "Country?",
+    "Organic, paid or both?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/spyfu-alternative",
+     "why": "Domain keyword and ad history.",
+     "input": {
+      "mode": "domain_keywords",
+      "target": "<competitor domain>",
+      "locationName": "United States",
+      "languageCode": "en",
+      "maxResults": 100
+     },
+     "keepFields": [
+      "keyword",
+      "searchVolume",
+      "cpcUsd",
+      "competition",
+      "rank",
+      "rankingUrl"
+     ],
+     "inputVerified": true,
+     "priceEvents": "seo-api-request $0.05; seo-record $0.0035"
+    },
+    {
+     "actor": "khadinakbar/google-ads-scraper",
+     "why": "Live paid ads on the target keywords.",
+     "input": {
+      "queries": [
+       "<top keywords>"
+      ],
+      "countryCode": "us",
+      "maxAdsPerQuery": 10
+     },
+     "keepFields": [
+      "query",
+      "advertiser",
+      "title",
+      "description",
+      "finalUrl",
+      "position"
+     ],
+     "inputVerified": true,
+     "priceEvents": "ad-found $0.005"
+    },
+    {
+     "actor": "khadinakbar/ahrefs-alternative",
+     "why": "Organic keyword export for the same domain.",
+     "input": {
+      "mode": "organic_keywords",
+      "target": "<domain>",
+      "locationName": "United States",
+      "maxResults": 100
+     },
+     "keepFields": [
+      "keyword",
+      "position",
+      "estimatedVisits",
+      "url"
+     ],
+     "inputVerified": true,
+     "note": "mode and output names are indicative; read the schema."
+    }
+   ],
+   "mergeKey": "keyword",
+   "deliverable": "Keyword table (volume, CPC, difficulty, competitor position) with the label \"estimated\" and the date.",
+   "costHint": "SpyFu-alternative request $0.05 plus $0.0035 per record.",
+   "risks": [
+    "Paid-keyword history and bids are modelled estimates; label them so.",
+    "Search results: Google's terms limit scraping; the managed SERP route has provider terms (Scrappa, DataForSEO). Keep outputs to cleared fields, no raw SERP archives, and do not republish snippets."
+   ]
+  },
+  {
+   "id": "advertiser-leads-by-keyword",
+   "area": "ads",
+   "status": "live in VibeLeads (playbook google-advertiser-leads) and shelf (route search_advertisers, meta_advertisers)",
+   "goal": "Find companies that pay for ads on a keyword or in a niche, as leads for ad agencies and tool sellers.",
+   "askFirst": [
+    "Keywords or named brands?",
+    "Which platform: Google search ads, Meta, LinkedIn, TikTok?",
+    "Country?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/google-ads-scraper",
+     "why": "Companies paying for search ads on a keyword.",
+     "input": {
+      "queries": [
+       "<keyword>"
+      ],
+      "countryCode": "us",
+      "maxAdsPerQuery": 20,
+      "maxPagesPerQuery": 1
+     },
+     "keepFields": [
+      "query",
+      "advertiser",
+      "title",
+      "finalUrl",
+      "displayUrl",
+      "position"
+     ],
+     "inputVerified": true,
+     "priceEvents": "ad-found $0.005"
+    },
+    {
+     "actor": "khadinakbar/google-ads-transparency-scraper",
+     "why": "Look up named brands: ads and regions.",
+     "input": {
+      "advertiserNames": [
+       "<brand>"
+      ],
+      "countryCode": "US",
+      "maxAdsPerTarget": 10
+     },
+     "keepFields": [
+      "advertiser_name",
+      "advertiser_domain",
+      "ad_format",
+      "first_shown_date",
+      "last_shown_date"
+     ],
+     "inputVerified": true,
+     "priceEvents": "scraped-ad $0.003"
+    },
+    {
+     "actor": "khadinakbar/facebook-ads-library-scraper",
+     "why": "Meta advertisers by keyword.",
+     "input": {
+      "mode": "keyword",
+      "searchTerms": [
+       "<keyword>"
+      ],
+      "country": "US",
+      "status": "active",
+      "maxResults": 50
+     },
+     "keepFields": [
+      "pageName",
+      "pageUrl",
+      "adCopy",
+      "landingPageUrl",
+      "startDate"
+     ],
+     "inputVerified": true,
+     "priceEvents": "ad-scraped $0.003; detail-enriched $0.002"
+    },
+    {
+     "actor": "khadinakbar/contact-details-scraper",
+     "why": "Public contacts from landing domains.",
+     "input": {
+      "domains": "<landing domains>"
+     },
+     "keepFields": [
+      "domain",
+      "emails",
+      "phones_e164"
+     ],
+     "inputVerified": true,
+     "priceEvents": "domain-result $0.003"
+    }
+   ],
+   "mergeKey": "advertiser domain",
+   "deliverable": "CSV of advertisers with observed ad count and dates, landing page, contact. Confirm advertiser identity and current activity before pitching.",
+   "costHint": "About $0.30 per 100 (VibeLeads Google advertiser playbook); $0.003-$0.005 per ad.",
+   "risks": [
+    "Meta Ad Library: Meta distinguishes authorised from unauthorised automated collection. Confirm the provider route and keep to metadata and links with attribution; ad activity found is 'observed', not a full spend or reach figure.",
+    "Outreach rules: drafts only, nothing is sent without the user's yes in chat. Contacts are never guessed. Prefer emails marked verified or shared-inbox. Include sender identity, postal address and an opt-out line (CAN-SPAM); check recipient country rules (GDPR/PECR); check the do-not-contact list before drafting."
+   ]
+  }
+ ]
+}

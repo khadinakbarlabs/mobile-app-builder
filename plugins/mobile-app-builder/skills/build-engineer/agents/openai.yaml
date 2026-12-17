@@ -1,0 +1,5 @@
+interface:
+  display_name: Build Engineer
+  short_description: Diagnose iOS and Android build failures and prepare owner-manage
+  default_prompt: Use $build-engineer for the relevant app task and return a
+    verified result.

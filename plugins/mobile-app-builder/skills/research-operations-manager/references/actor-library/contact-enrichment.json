@@ -1,0 +1,1360 @@
+{
+ "category": "contact-enrichment",
+ "title": "Contacts and email checks",
+ "snapshot": "2026-12-17",
+ "count": 27,
+ "actors": [
+  {
+   "actor": "khadinakbar/youtube-channel-email-extractor",
+   "title": "YouTube Channel Email Scraper — Emails, Phones & Socials",
+   "what": "Find YouTube creator emails in bulk: search a niche for hundreds of channels, filter by subscribers, country and activity, stop at N emails.",
+   "subcategory": "youtube",
+   "keyInput": [
+    "channelUrls",
+    "searchQueries",
+    "nichePreset",
+    "similarToChannels",
+    "searchCountry",
+    "expandSearch"
+   ],
+   "exampleInput": {
+    "channelUrls": [
+     "https://www.youtube.com/@aliabdaal"
+    ],
+    "searchQueries": [],
+    "maxResults": 1,
+    "scrapeWebsite": false,
+    "followLinkAggregators": false,
+    "unlockBusinessInquiryEmail": false,
+    "maxInquiryUnlocksPerRun": 10
+   },
+   "keyOutput": [
+    "channel_name",
+    "channel_handle",
+    "channel_url",
+    "channel_id",
+    "subscriber_count",
+    "subscriber_count_number",
+    "video_count",
+    "total_views"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-found",
+    "usd": 0.02
+   },
+   "users30d": 88,
+   "role": true,
+   "playbooks": [
+    "youtube-creator-discovery",
+    "creator-contact-extraction"
+   ],
+   "leaveEmpty": [
+    "youtubeSessionCookies"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-channel-email-extractor"
+  },
+  {
+   "actor": "khadinakbar/phone-number-lookup-api",
+   "title": "Phone Number Lookup API: Carrier & Line Type",
+   "what": "Validate phone numbers in bulk, or straight from another Apify run's results.",
+   "subcategory": "phone number lookup",
+   "keyInput": [
+    "phoneNumbers",
+    "csvText",
+    "csvFile",
+    "phoneField",
+    "defaultCountry",
+    "validateOnly",
+    "countryField",
+    "includeWhatsAppCheck"
+   ],
+   "exampleInput": {
+    "phoneNumbers": [
+     "+12025551234",
+     "+447911123456",
+     "+919876543210"
+    ],
+    "defaultCountry": "US",
+    "validateOnly": false,
+    "includeWhatsAppCheck": false
+   },
+   "keyOutput": [
+    "inputNumber",
+    "valid",
+    "formatted",
+    "e164",
+    "international",
+    "national",
+    "rfc3966",
+    "countryCode",
+    "countryCallingCode",
+    "countryName"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "phone-looked-up",
+    "usd": 0.025
+   },
+   "users30d": 29,
+   "playbooks": [
+    "phone-number-check"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/phone-number-lookup-api"
+  },
+  {
+   "actor": "khadinakbar/instagram-contact-scraper",
+   "title": "Instagram Email Scraper — Contact & Phone Extractor",
+   "what": "Extract emails, phone numbers and WhatsApp numbers from public Instagram profiles: bio text, bio links and link-in-bio pages.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "onlyWithContact",
+    "payOnlyForContacts",
+    "expandBioLinks",
+    "emailCheck",
+    "includeEngagement",
+    "maxItems"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "humansofny",
+     "natgeo",
+     "nasa"
+    ],
+    "onlyWithContact": false,
+    "payOnlyForContacts": false,
+    "expandBioLinks": true,
+    "emailCheck": false,
+    "includeEngagement": false,
+    "maxItems": 100
+   },
+   "keyOutput": [
+    "username",
+    "fullName",
+    "userId",
+    "email",
+    "phone",
+    "bioEmails",
+    "bioPhones",
+    "bioLinks",
+    "externalUrl",
+    "biography"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "contact-found",
+    "usd": 0.008
+   },
+   "users30d": 14,
+   "playbooks": [
+    "instagram-creator-discovery",
+    "hashtag-brand-tag-lookalike-creators",
+    "creator-contact-extraction"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-contact-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-profile-email-scraper",
+   "title": "LinkedIn Profile Scraper + Work Email (No Cookies)",
+   "what": "Public LinkedIn profiles from links, slugs or a CSV: headline, company, experience, education, skills, open-to-work, tenure.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "profileUrls",
+    "publicIdentifiers",
+    "searchQuery",
+    "includeEmail",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://www.linkedin.com/in/alex-morgan"
+    ],
+    "publicIdentifiers": [],
+    "includeEmail": false,
+    "maxResults": 50
+   },
+   "keyOutput": [
+    "_status",
+    "full_name",
+    "headline",
+    "location",
+    "summary",
+    "profile_url",
+    "profile_picture_url",
+    "connections_count",
+    "current_company_name",
+    "current_company_url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.015
+   },
+   "users30d": 12,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-profile-email-scraper"
+  },
+  {
+   "actor": "khadinakbar/contact-details-scraper",
+   "title": "Contact Details Scraper: Emails, Phones & Socials",
+   "what": "Find business websites from a search such as 'dentists in Miami' or paste URLs, and get one CRM-ready row per domain with emails, phones, WhatsApp, 14 social profiles and address.",
+   "subcategory": "email",
+   "keyInput": [
+    "startUrls",
+    "domains",
+    "inputDatasetId",
+    "inputDatasetField",
+    "searchQueries",
+    "maxPagesPerDomain"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.w3.org/contact/"
+     },
+     {
+      "url": "https://www.iana.org/contact"
+     }
+    ],
+    "searchQueries": [],
+    "maxPagesPerDomain": 1,
+    "maxDepth": 0,
+    "maxResults": 2
+   },
+   "keyOutput": [
+    "domain",
+    "company_name",
+    "emails",
+    "email_details",
+    "phones",
+    "phones_e164",
+    "whatsapp",
+    "social_links"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "domain-result",
+    "usd": 0.003
+   },
+   "users30d": 9,
+   "role": true,
+   "playbooks": [
+    "dead-social-local-leads",
+    "enrich-existing-lead-list",
+    "new-companies-and-launches",
+    "investor-list",
+    "agency-directory-leads",
+    "developer-and-startup-builders",
+    "ecommerce-and-app-makers",
+    "advertiser-leads-by-keyword",
+    "hiring-signal-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/contact-details-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-email-finder",
+   "title": "LinkedIn Email Finder - Confirmed Work Emails",
+   "what": "Find confirmed work emails from LinkedIn profile URLs or a name plus company domain.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "linkedinUrls",
+    "directLeads",
+    "maxResults",
+    "maxChecksPerLead",
+    "includeUnverified"
+   ],
+   "exampleInput": {
+    "linkedinUrls": [
+     "https://www.linkedin.com/in/alex-morgan"
+    ],
+    "directLeads": [],
+    "maxResults": 1,
+    "maxChecksPerLead": 3,
+    "includeUnverified": true
+   },
+   "keyOutput": [
+    "leadKey",
+    "query",
+    "inputType",
+    "name",
+    "headline",
+    "location",
+    "company",
+    "companyDomain",
+    "companyUrl",
+    "email"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "email-found",
+    "usd": 0.02
+   },
+   "users30d": 7,
+   "playbooks": [
+    "b2b-company-list-with-verified-contacts",
+    "work-email-from-name-and-company"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-email-finder"
+  },
+  {
+   "actor": "khadinakbar/email-to-linkedin-profile-scraper",
+   "title": "Email to LinkedIn Profile Scraper",
+   "what": "Find public LinkedIn profiles from email addresses: name, headline, profile URL, company and location, with optional public-profile enrichment.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "emails"
+   ],
+   "keyInput": [
+    "emails",
+    "maxItems",
+    "minConfidence",
+    "enrichProfiles"
+   ],
+   "exampleInput": {
+    "emails": [
+     "alex.morgan@example.com"
+    ],
+    "maxItems": 1,
+    "minConfidence": 70,
+    "enrichProfiles": false
+   },
+   "keyOutput": [
+    "email",
+    "matchStatus",
+    "clearReason",
+    "confidence",
+    "profileUrl",
+    "publicIdentifier",
+    "fullName",
+    "firstName",
+    "lastName",
+    "headline"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-found",
+    "usd": 0.025
+   },
+   "users30d": 6,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/email-to-linkedin-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/snapchat-email-scraper",
+   "title": "Snapchat Email Scraper",
+   "what": "Scrape public Snapchat creator and brand profiles by username or URL and extract contact emails from the bio, linked website, and social links.",
+   "subcategory": "email",
+   "keyInput": [
+    "mode",
+    "usernames",
+    "keywords",
+    "maxResults",
+    "emailDomains",
+    "location",
+    "onlyWithEmail",
+    "minSubscribers"
+   ],
+   "exampleInput": {
+    "mode": "usernames",
+    "usernames": [
+     "sephora",
+     "nba",
+     "redbull"
+    ],
+    "keywords": [
+     "fitness coach"
+    ],
+    "maxResults": 25,
+    "emailDomains": [
+     "gmail.com",
+     "icloud.com",
+     "yahoo.com"
+    ],
+    "onlyWithEmail": true
+   },
+   "keyOutput": [
+    "query",
+    "username",
+    "profileUrl",
+    "found",
+    "profileType",
+    "displayName",
+    "bio",
+    "category",
+    "subcategory",
+    "verified"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.003
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/snapchat-email-scraper"
+  },
+  {
+   "actor": "khadinakbar/bulk-website-contact-extractor",
+   "title": "Bulk Website Contact Extractor – Emails, Phones & Socials",
+   "what": "Bulk-crawl a list of websites and get one lead record per domain: personal vs role emails, phones, WhatsApp links, social profiles, address and an A–D lead score.",
+   "subcategory": "email",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "maxPagesPerDomain",
+    "maxResults",
+    "followContactPages"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://apify.com"
+     },
+     {
+      "url": "https://crawlee.dev"
+     }
+    ],
+    "maxPagesPerDomain": 3,
+    "maxResults": 5,
+    "followContactPages": true
+   },
+   "keyOutput": [
+    "source_url",
+    "domain",
+    "company_name",
+    "page_title",
+    "emails",
+    "emails_personal",
+    "emails_generic",
+    "phones",
+    "address",
+    "social_links"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-found",
+    "usd": 0.003
+   },
+   "users30d": 2,
+   "playbooks": [
+    "podcast-newsletter-sponsor-finder",
+    "creator-outreach-drafts",
+    "link-prospecting-and-outreach-drafts",
+    "broken-link-building",
+    "guest-post-and-publisher-shortlist",
+    "cited-for-rivals-not-you-link-targets"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/bulk-website-contact-extractor"
+  },
+  {
+   "actor": "khadinakbar/google-maps-email-extractor",
+   "title": "Google Maps Email Extractor",
+   "what": "Extract verified business emails from Google Maps places at scale, billed only when an email is found.",
+   "subcategory": "google maps",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "maxResults",
+    "skipWithoutEmail",
+    "minRating",
+    "skipClosedPlaces",
+    "language",
+    "startUrls"
+   ],
+   "exampleInput": {
+    "searchQuery": "dentists",
+    "location": "Miami, FL",
+    "maxResults": 20,
+    "skipWithoutEmail": false,
+    "minRating": 0,
+    "skipClosedPlaces": true,
+    "language": "en",
+    "startUrls": []
+   },
+   "keyOutput": [
+    "business_name",
+    "email",
+    "phone",
+    "website",
+    "full_address",
+    "category",
+    "rating",
+    "review_count",
+    "latitude",
+    "longitude"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "place-found",
+    "usd": 0.003
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-maps-email-extractor"
+  },
+  {
+   "actor": "khadinakbar/amazon-seller-email-scraper",
+   "title": "Amazon Seller Email Scraper — Public Contact Finder",
+   "what": "Find publicly disclosed Amazon seller contact emails from seller profiles and the sellers' own business websites.",
+   "subcategory": "amazon",
+   "keyInput": [
+    "keywords",
+    "asins",
+    "sellerIds",
+    "startUrls",
+    "marketplace",
+    "marketplaces",
+    "discoverWebsiteEmails",
+    "companyWebsites"
+   ],
+   "exampleInput": {
+    "keywords": [],
+    "asins": [],
+    "sellerIds": [
+     "A3CZCQADWCJIMK"
+    ],
+    "startUrls": [],
+    "marketplace": "DE",
+    "marketplaces": [],
+    "discoverWebsiteEmails": true,
+    "companyWebsites": []
+   },
+   "keyOutput": [
+    "sellerId",
+    "sellerName",
+    "businessName",
+    "businessAddress",
+    "marketplace",
+    "sellerUrl",
+    "email",
+    "emails",
+    "emailSource",
+    "emailSourceUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "public-email-found",
+    "usd": 0.013
+   },
+   "users30d": 1,
+   "playbooks": [
+    "new-online-stores-and-sellers"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/amazon-seller-email-scraper"
+  },
+  {
+   "actor": "khadinakbar/b2b-lead-finder-enrichment",
+   "title": "CRM-Ready B2B Lead File from Google Maps",
+   "what": "Get a CRM-ready B2B lead file from Google Maps: business name, phone, address, rating, website and up to 3 ranked emails per business with a mail-server check.",
+   "subcategory": "google maps",
+   "keyInput": [
+    "searchQueries",
+    "searchQuery",
+    "location",
+    "maxResults",
+    "enableEnrichment",
+    "language"
+   ],
+   "exampleInput": {
+    "searchQuery": "dentists",
+    "location": "Miami, FL",
+    "maxResults": 3,
+    "enableEnrichment": true,
+    "language": "en"
+   },
+   "keyOutput": [
+    "business_name",
+    "email",
+    "emails",
+    "email_type",
+    "phone",
+    "website",
+    "address",
+    "category"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "lead-basic",
+    "usd": 0.004
+   },
+   "users30d": 1,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/b2b-lead-finder-enrichment"
+  },
+  {
+   "actor": "khadinakbar/clearbit-alternative",
+   "title": "Company Profile Enrichment Tool — Clearbit Alternative",
+   "what": "Brand and contact card for any company website: logo, icons, colour, tagline, language, company mailboxes, phone links, social links and up to 40 website tools.",
+   "subcategory": "clearbit alternative",
+   "requiredInput": [
+    "companies"
+   ],
+   "keyInput": [
+    "companies",
+    "maxCompanies",
+    "maxPagesPerCompany",
+    "includePublishedContacts",
+    "includeTechnologySignals",
+    "respectRobotsTxt",
+    "useBlockedPageFallback"
+   ],
+   "exampleInput": {
+    "companies": [
+     {
+      "domain": "apify.com",
+      "externalId": "crm-001"
+     },
+     {
+      "domain": "stripe.com",
+      "externalId": "crm-002"
+     },
+     {
+      "domain": "notion.so",
+      "externalId": "crm-003"
+     }
+    ],
+    "maxCompanies": 10,
+    "maxPagesPerCompany": 3,
+    "includePublishedContacts": true,
+    "includeTechnologySignals": true,
+    "respectRobotsTxt": true,
+    "useBlockedPageFallback": true
+   },
+   "keyOutput": [
+    "externalId",
+    "inputDomain",
+    "normalizedDomain",
+    "inputCompanyName",
+    "companyName",
+    "legalName",
+    "websiteUrl",
+    "description",
+    "tagline",
+    "language"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-enriched",
+    "usd": 0.004
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/clearbit-alternative"
+  },
+  {
+   "actor": "khadinakbar/email-address-validator",
+   "title": "Email Address Validator — Bulk MX, Disposable, Role, Score",
+   "what": "Validate email lists with RFC 5322 syntax checks, DNS MX lookup, disposable detection across 3,000+ domains, role and free-provider tags, typo suggestions, optional SMTP probes and a 0-100 score.",
+   "subcategory": "email",
+   "requiredInput": [
+    "emails"
+   ],
+   "keyInput": [
+    "emails",
+    "checkSmtp",
+    "checkCatchAll",
+    "concurrency",
+    "timeoutMs"
+   ],
+   "exampleInput": {
+    "emails": [
+     "alex.morgan@example.com",
+     "alex.morgan@example.com",
+     "alex.morgan@example.com"
+    ],
+    "checkSmtp": false,
+    "checkCatchAll": false,
+    "concurrency": 10
+   },
+   "keyOutput": [
+    "email",
+    "normalizedEmail",
+    "status",
+    "score",
+    "primaryReason",
+    "reasons",
+    "isValidSyntax",
+    "hasMxRecord"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "email-validated",
+    "usd": 0.0009
+   },
+   "users30d": 1,
+   "role": true,
+   "playbooks": [
+    "local-business-leads",
+    "low-rating-rescue-leads",
+    "b2b-company-list-with-verified-contacts",
+    "work-email-from-name-and-company",
+    "enrich-existing-lead-list",
+    "email-list-verification",
+    "podcast-newsletter-sponsor-finder",
+    "creator-outreach-drafts",
+    "link-prospecting-and-outreach-drafts",
+    "cited-for-rivals-not-you-link-targets"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/email-address-validator"
+  },
+  {
+   "actor": "khadinakbar/rocketreach-alternative",
+   "title": "Work Email Finder & Verifier — RocketReach Alternative",
+   "what": "Find and assess work emails for known people and company domains.",
+   "subcategory": "email",
+   "requiredInput": [
+    "contacts"
+   ],
+   "keyInput": [
+    "contacts",
+    "enrichmentMode",
+    "fallbackPolicy",
+    "maxResults",
+    "maxCandidatesPerContact",
+    "includeMxValidatedCandidates"
+   ],
+   "exampleInput": {
+    "contacts": [
+     {
+      "fullName": "Alex Morgan",
+      "companyDomain": "example.com",
+      "externalId": "crm-001"
+     }
+    ],
+    "enrichmentMode": "find_and_verify",
+    "fallbackPolicy": "strict",
+    "maxResults": 25,
+    "maxCandidatesPerContact": 3,
+    "includeMxValidatedCandidates": true
+   },
+   "keyOutput": [
+    "externalId",
+    "fullName",
+    "companyName",
+    "companyDomain",
+    "linkedInUrl",
+    "workEmailCandidate",
+    "candidatePattern",
+    "candidateRank",
+    "candidateCount",
+    "candidateEmails"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "verified-contact",
+    "usd": 0.15
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/rocketreach-alternative"
+  },
+  {
+   "actor": "khadinakbar/zoominfo-alternative",
+   "title": "Company Data Enrichment Tool — ZoomInfo Alternative",
+   "what": "Enrich company domains with source-cited public website data.",
+   "subcategory": "zoominfo alternative",
+   "keyInput": [
+    "companies",
+    "maxCompanies",
+    "maxPagesPerCompany",
+    "includePublishedContacts",
+    "includeTechnologySignals",
+    "domains",
+    "recoverBlockedPages",
+    "includeAccountHealth"
+   ],
+   "exampleInput": {
+    "companies": [
+     {
+      "domain": "stripe.com",
+      "companyName": "Stripe",
+      "externalId": "crm-001"
+     },
+     {
+      "domain": "notion.so",
+      "externalId": "crm-002"
+     }
+    ],
+    "maxCompanies": 100,
+    "maxPagesPerCompany": 3,
+    "includePublishedContacts": true,
+    "includeTechnologySignals": true,
+    "recoverBlockedPages": true,
+    "includeAccountHealth": true
+   },
+   "keyOutput": [
+    "externalId",
+    "inputDomain",
+    "normalizedDomain",
+    "companyName",
+    "websiteUrl",
+    "description",
+    "organizationType",
+    "foundedYear",
+    "address",
+    "logoUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-enriched",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "playbooks": [
+    "enrich-existing-lead-list",
+    "company-firmographics-by-domain"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/zoominfo-alternative"
+  },
+  {
+   "actor": "khadinakbar/apollo-alternative",
+   "title": "Public B2B Prospect Finder — Apollo.io Alternative",
+   "what": "Find public B2B prospects from role, company, industry, and location queries.",
+   "subcategory": "apollo alternative",
+   "keyInput": [
+    "mode",
+    "jobTitles",
+    "keywords",
+    "companyNames",
+    "industries",
+    "location",
+    "seniority",
+    "jobFunctions"
+   ],
+   "exampleInput": {
+    "mode": "people-list",
+    "jobTitles": [
+     "Head of Growth"
+    ],
+    "keywords": [],
+    "companyNames": [],
+    "industries": [],
+    "seniority": [],
+    "jobFunctions": []
+   },
+   "keyOutput": [
+    "profileUrl",
+    "companyUrl",
+    "type",
+    "name",
+    "headline",
+    "location",
+    "jobTitle",
+    "currentTitle",
+    "currentCompany",
+    "seniority"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "public-prospect-found",
+    "usd": 0.02
+   },
+   "playbooks": [
+    "b2b-company-list-with-verified-contacts",
+    "people-at-named-companies",
+    "new-in-role-people"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/apollo-alternative"
+  },
+  {
+   "actor": "khadinakbar/bulk-whois-lookup",
+   "title": "Bulk WHOIS Lookup: Registrar, Age & Expiry",
+   "what": "Check up to 100 domains through structured RDAP.",
+   "subcategory": "bulk whois lookup",
+   "requiredInput": [
+    "domains"
+   ],
+   "keyInput": [
+    "domains",
+    "concurrency"
+   ],
+   "exampleInput": {
+    "domains": [
+     "apify.com",
+     "stripe.io",
+     "spiegel.de"
+    ],
+    "concurrency": 10
+   },
+   "keyOutput": [
+    "runId",
+    "domain",
+    "lookupStatus",
+    "availability",
+    "registrarName",
+    "registrarIanaId",
+    "registrarUrl",
+    "registrarAbuseEmail",
+    "createdAt",
+    "expiresAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "domain-rdap-lookup",
+    "usd": 0.002
+   },
+   "playbooks": [
+    "slow-website-businesses",
+    "website-redesign-pitch-list",
+    "new-business-openings"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/bulk-whois-lookup"
+  },
+  {
+   "actor": "khadinakbar/cognism-alternative",
+   "title": "B2B Account Research Tool — Cognism Alternative",
+   "what": "Research known B2B company domains using public company pages.",
+   "subcategory": "cognism alternative",
+   "keyInput": [
+    "accounts",
+    "maxAccounts",
+    "maxPagesPerAccount",
+    "useApifyUnblockerFallback",
+    "preferApifyUnblocker",
+    "domains",
+    "includeCompanyFacts",
+    "includeLegalNoticeFacts"
+   ],
+   "exampleInput": {
+    "accounts": [
+     {
+      "companyDomain": "apache.org",
+      "accountName": "Apache Software Foundation",
+      "externalId": "account-001",
+      "targetRoleKeywords": [
+       "Foundation",
+       "Project"
+      ]
+     }
+    ],
+    "maxAccounts": 5,
+    "maxPagesPerAccount": 3,
+    "useApifyUnblockerFallback": false,
+    "preferApifyUnblocker": false,
+    "domains": [
+     "example.com",
+     "iana.org"
+    ],
+    "includeCompanyFacts": true,
+    "includeLegalNoticeFacts": true
+   },
+   "keyOutput": [
+    "externalId",
+    "accountName",
+    "companyDomain",
+    "companyNameDetected",
+    "companyDescription",
+    "targetRoleKeywords",
+    "roleKeywordEvidence",
+    "businessEmails",
+    "businessEmailEvidence",
+    "companyLinkedInUrls"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "public-account-researched",
+    "usd": 0.02
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/cognism-alternative"
+  },
+  {
+   "actor": "khadinakbar/cold-email-spam-checker",
+   "title": "Cold Email Spam Checker: Spam Words & Score",
+   "what": "Check cold emails before you send.",
+   "subcategory": "email",
+   "requiredInput": [
+    "emails"
+   ],
+   "keyInput": [
+    "emails",
+    "fromEmail",
+    "maxEmails"
+   ],
+   "exampleInput": {
+    "emails": [
+     {
+      "label": "Version A",
+      "group": "step-1",
+      "subject": "Your Q3 hiring post",
+      "body": "Hi Alex,\n\nI saw your post about hiring three data analysts this quarter. Teams your size often lose two weeks per hire on screening.\n\nWe help growth teams cut that to four days with a short skills te",
+      "fromEmail": "alex.morgan@example.com"
+     },
+     {
+      "label": "Version B",
+      "group": "step-1",
+      "subject": "FREE trial - act now!!",
+      "body": "Hi there,\n\nI hope this email finds you well. Click here to get a 100% free trial of our amazing hiring tool. Limited time offer!\n\nhttps://bit.ly/hire-now",
+      "fromEmail": "alex.morgan@example.com"
+     }
+    ],
+    "maxEmails": 1000
+   },
+   "keyOutput": [
+    "id",
+    "emailIndex",
+    "label",
+    "group",
+    "rankInGroup",
+    "groupSize",
+    "subject",
+    "fromEmail",
+    "riskScore",
+    "riskLevel"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "email-checked",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/cold-email-spam-checker"
+  },
+  {
+   "actor": "khadinakbar/email-health-sales-signals",
+   "title": "Bulk DMARC, SPF & DKIM Checker with Email Grade",
+   "what": "Bulk DMARC, SPF and DKIM checker.",
+   "subcategory": "email",
+   "requiredInput": [
+    "domains"
+   ],
+   "keyInput": [
+    "domains",
+    "checkDkim",
+    "dkimSelectors",
+    "checkBlacklists",
+    "checkDomainAge",
+    "signals",
+    "includeEvidence",
+    "maxDomains"
+   ],
+   "exampleInput": {
+    "domains": [
+     "tartinebakery.com",
+     "joespizzanyc.com",
+     "apify.com"
+    ],
+    "checkDkim": true,
+    "dkimSelectors": [],
+    "checkBlacklists": true,
+    "checkDomainAge": true,
+    "signals": true,
+    "includeEvidence": true,
+    "maxDomains": 2000
+   },
+   "keyOutput": [
+    "input",
+    "domain",
+    "domainUnicode",
+    "isSubdomain",
+    "status",
+    "failureCode",
+    "checkedAt",
+    "mail",
+    "spf",
+    "dkim"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "domain-audited",
+    "usd": 0.002
+   },
+   "playbooks": [
+    "weak-email-setup-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/email-health-sales-signals"
+  },
+  {
+   "actor": "khadinakbar/leadfeeder-alternative",
+   "title": "Visitor IP Enrichment Tool — Leadfeeder Alternative",
+   "what": "Enrich authorized website-visitor IP exports with public network evidence.",
+   "subcategory": "leadfeeder alternative",
+   "keyInput": [
+    "ipText",
+    "visits",
+    "maxVisitors",
+    "includeReverseDns"
+   ],
+   "exampleInput": {
+    "ipText": "8.8.8.8 /pricing\n1.1.1.1 /contact\n140.82.112.3 /demo\n17.253.144.10 /pricing",
+    "maxVisitors": 20,
+    "includeReverseDns": true
+   },
+   "keyOutput": [
+    "ipAddress",
+    "networkOwnerName",
+    "networkOwnerNameSource",
+    "networkOwnerWebsite",
+    "networkType",
+    "networkTypeConfidence",
+    "likelyBusinessNetwork",
+    "classificationEvidence",
+    "asn",
+    "asnHolder"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "network-organization-identified",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/leadfeeder-alternative"
+  },
+  {
+   "actor": "khadinakbar/linkedin-post-engagers-email-finder",
+   "title": "LinkedIn Post Engagers Email Finder",
+   "what": "Find work emails for LinkedIn post commenters and turn a post URL into outreach-ready leads.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "postUrls"
+   ],
+   "keyInput": [
+    "postUrls",
+    "maxEngagersPerPost",
+    "includeUnverified"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.linkedin.com/feed/update/urn:li:activity:7468770468041502720/"
+    ],
+    "maxEngagersPerPost": 1,
+    "includeUnverified": true
+   },
+   "keyOutput": [
+    "engagerName",
+    "engagerProfileUrl",
+    "engagementType",
+    "commentText",
+    "commentPosition",
+    "postUrl",
+    "resolvedPostUrl",
+    "postId",
+    "postAuthorName",
+    "postAuthorUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "email-found",
+    "usd": 0.19
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-post-engagers-email-finder"
+  },
+  {
+   "actor": "khadinakbar/lusha-alternative",
+   "title": "Public B2B Contact Lookup — Lusha Alternative",
+   "what": "Look up public business contact evidence for people and employer domains you already know.",
+   "subcategory": "lusha alternative",
+   "requiredInput": [
+    "contacts"
+   ],
+   "keyInput": [
+    "contacts",
+    "maxContacts",
+    "verifyEmails",
+    "validatePhones",
+    "defaultPhoneCountry",
+    "maxPagesPerContact",
+    "responseFormat",
+    "useApifyUnblockerFallback"
+   ],
+   "exampleInput": {
+    "contacts": [
+     {
+      "fullName": "Alex Morgan",
+      "companyDomain": "example.com",
+      "companyName": "Example Ltd",
+      "externalId": "crm-001"
+     }
+    ],
+    "maxContacts": 25,
+    "verifyEmails": true,
+    "validatePhones": false,
+    "maxPagesPerContact": 3,
+    "responseFormat": "detailed",
+    "useApifyUnblockerFallback": true
+   },
+   "keyOutput": [
+    "contactKey",
+    "externalId",
+    "fullName",
+    "companyDomain",
+    "companyName",
+    "nameMatched",
+    "profileUrl",
+    "publicTitle",
+    "roleSnippet",
+    "publishedBusinessEmails"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "public-contact-found",
+    "usd": 0.06
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/lusha-alternative"
+  },
+  {
+   "actor": "khadinakbar/phantombuster-alternative",
+   "title": "Sales Prospect Finder & Enricher — PhantomBuster Alternative",
+   "what": "Find and enrich public sales prospects across LinkedIn, Instagram, X, YouTube, and Google.",
+   "subcategory": "phantombuster alternative",
+   "requiredInput": [
+    "workflow"
+   ],
+   "keyInput": [
+    "workflow",
+    "query",
+    "targetUrls",
+    "maxResults",
+    "page",
+    "location",
+    "region",
+    "company"
+   ],
+   "exampleInput": {
+    "workflow": "linkedinPeopleSearch",
+    "query": "B2B SaaS founders",
+    "targetUrls": [],
+    "maxResults": 25,
+    "page": 1
+   },
+   "keyOutput": [
+    "recordId",
+    "recordType",
+    "workflow",
+    "sourcePlatform",
+    "sourceUrl",
+    "query",
+    "fullName",
+    "jobTitle",
+    "companyName",
+    "location"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "workflow-request",
+    "usd": 0.007
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/phantombuster-alternative"
+  },
+  {
+   "actor": "khadinakbar/smart-email-finder-verifier",
+   "title": "Website Email Finder — Source Pages & Mail Checks",
+   "what": "Find published company website emails from domains or CSV.",
+   "subcategory": "email",
+   "keyInput": [
+    "websites",
+    "mode",
+    "emails",
+    "maxWebsites",
+    "maxPagesPerWebsite",
+    "maxResults",
+    "includeExternalEmails",
+    "includeRoleEmails"
+   ],
+   "exampleInput": {
+    "websites": [
+     "https://www.python.org/about/help/"
+    ],
+    "mode": "find",
+    "emails": [
+     "alex.morgan@example.com"
+    ],
+    "maxWebsites": 10,
+    "maxPagesPerWebsite": 5,
+    "maxResults": 100,
+    "includeExternalEmails": true,
+    "includeRoleEmails": true
+   },
+   "keyOutput": [
+    "recordId",
+    "recordType",
+    "website",
+    "websiteDomain",
+    "email",
+    "emailDomain",
+    "sourceUrls",
+    "extractionMethods",
+    "isExternal",
+    "syntaxValid"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "email-found",
+    "usd": 0.004
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/smart-email-finder-verifier"
+  },
+  {
+   "actor": "khadinakbar/snov-io-alternative",
+   "title": "Website Email Finder: Published Emails with Sources",
+   "what": "Find business emails published on company websites, up to 1,000 sites per run.",
+   "subcategory": "email",
+   "requiredInput": [
+    "targets"
+   ],
+   "keyInput": [
+    "targets",
+    "maxTargets",
+    "maxPagesPerTarget",
+    "useApifyUnblockerFallback",
+    "preferApifyUnblocker"
+   ],
+   "exampleInput": {
+    "targets": [
+     {
+      "companyDomain": "apache.org",
+      "companyName": "Apache Software Foundation",
+      "fullName": "Alex Morgan",
+      "externalId": "example-001"
+     }
+    ],
+    "maxTargets": 10,
+    "maxPagesPerTarget": 3,
+    "useApifyUnblockerFallback": true,
+    "preferApifyUnblocker": false
+   },
+   "keyOutput": [
+    "externalId",
+    "companyDomain",
+    "companyName",
+    "fullName",
+    "personMentioned",
+    "publishedBusinessEmails",
+    "emailEvidence",
+    "emailDomainMx",
+    "sourceUrls",
+    "fetchRoutes"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "business-email-evidence-found",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/snov-io-alternative"
+  }
+ ]
+}

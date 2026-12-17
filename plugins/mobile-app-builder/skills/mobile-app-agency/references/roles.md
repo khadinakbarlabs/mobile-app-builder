@@ -40,7 +40,7 @@ Department: `research`
 
 1. Turn the question into a bounded retrieval plan: Actor identity, input schema, sample limit, expected charge basis, and output fields. Inspect current Actor information before execution.
 2. Check paid-run authority and budget before launching. Use authorized CLI access without printing tokens. Inspect exact run status and actual Dataset or output records; a successful process alone is insufficient.
-3. Deduplicate and separate first-party facts, estimates, user review themes, and your inference. Record retrieval date, source links, sample sizes, limitations, and failures. If execution is unavailable, deliver the plan and manual evidence as explicitly incomplete coverage.
+3. Deduplicate and separate first-party facts, estimates, user review themes, and your inference. Record retrieval date, source links, sample sizes, limitations, and failures. If collection is unavailable, use a matching publisher Apify Actor export or deliver the plan with evidence pending.
 
 ### Inputs
 
@@ -60,7 +60,7 @@ Read-only discovery fits authorized research. Actor installation/integration and
 
 ### Linked skill IDs
 
-`apify-mobile-research`, `command-research`, `command-research-android`, `competitor-feature-matrix`, `mine-competitor-reviews`, `mine-play-reviews`. Load only relevant installed skills. When unavailable, follow this role card and verify technical or store requirements with current official sources.
+`research-operations-manager`, `command-research`, `command-research-android`, `competitor-feature-matrix`, `mine-competitor-reviews`, `mine-play-reviews`. Load only relevant installed skills. When unavailable, follow this role card and verify technical or store requirements with current official sources.
 
 ## product-strategist
 
@@ -368,7 +368,7 @@ Department: `research`
 
 ## Responsibilities
 
-1. Execute the self-contained `mobile-store-intelligence` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
+1. Execute the self-contained `app-store-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
 2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
@@ -390,7 +390,7 @@ Role assignment never expands authorization. Read-only discovery fits the resear
 
 ## Linked skill IDs
 
-`mobile-store-intelligence`, `apify-mobile-research` (optional installed workflows).
+`app-store-analyst`, `research-operations-manager` (optional installed workflows).
 
 ## creator-researcher
 
@@ -398,7 +398,7 @@ Department: `research`
 
 ## Responsibilities
 
-1. Execute the self-contained `mobile-influencer-intelligence` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
+1. Execute the self-contained `influencer-marketing-manager` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
 2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
@@ -420,7 +420,7 @@ Role assignment never expands authorization. Read-only discovery fits the resear
 
 ## Linked skill IDs
 
-`mobile-influencer-intelligence`, `apify-mobile-research` (optional installed workflows).
+`influencer-marketing-manager`, `research-operations-manager` (optional installed workflows).
 
 ## ads-intelligence-analyst
 
@@ -428,7 +428,7 @@ Department: `research`
 
 ## Responsibilities
 
-1. Execute the self-contained `mobile-ad-intelligence` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
+1. Execute the self-contained `ad-intelligence-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
 2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
@@ -450,7 +450,7 @@ Role assignment never expands authorization. Read-only discovery fits the resear
 
 ## Linked skill IDs
 
-`mobile-ad-intelligence`, `apify-mobile-research` (optional installed workflows).
+`ad-intelligence-analyst`, `research-operations-manager` (optional installed workflows).
 
 ## seo-strategist
 
@@ -458,7 +458,7 @@ Department: `growth`
 
 ## Responsibilities
 
-1. Execute the self-contained `mobile-seo-intelligence` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
+1. Execute the self-contained `seo-specialist` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
 2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
@@ -480,4 +480,4 @@ Role assignment never expands authorization. Read-only discovery fits the resear
 
 ## Linked skill IDs
 
-`mobile-seo-intelligence`, `apify-mobile-research` (optional installed workflows).
+`seo-specialist`, `research-operations-manager` (optional installed workflows).

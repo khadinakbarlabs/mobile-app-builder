@@ -1,0 +1,1318 @@
+{
+ "category": "b2b-company-data",
+ "title": "B2B company data",
+ "snapshot": "2026-12-17",
+ "count": 27,
+ "actors": [
+  {
+   "actor": "khadinakbar/google-patents-scraper",
+   "title": "Google Patents Scraper — Search, Citations, Family Graph",
+   "what": "Scrape Google Patents across USPTO, EPO, WIPO, JPO, CN, KR and 100+ other patent offices.",
+   "subcategory": "google patents",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "searchQuery",
+    "patentIds",
+    "assigneeName",
+    "inventorName",
+    "countryCodes",
+    "dateFrom",
+    "dateTo"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "searchQuery": "machine learning autonomous vehicle",
+    "patentIds": [
+     "US10000000B2"
+    ],
+    "assigneeName": "Apple Inc.",
+    "inventorName": "Geoffrey Hinton",
+    "countryCodes": [],
+    "dateFrom": "2020-01-01",
+    "dateTo": "2026-01-01"
+   },
+   "keyOutput": [
+    "patentId",
+    "title",
+    "abstract",
+    "filingDate",
+    "publicationDate",
+    "grantDate",
+    "priorityDate",
+    "status",
+    "type",
+    "countryCode"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "patent-found",
+    "usd": 0.002
+   },
+   "users30d": 50,
+   "playbooks": [
+    "patent-and-trademark-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-patents-scraper"
+  },
+  {
+   "actor": "khadinakbar/uspto-trademark-batch-search",
+   "title": "USPTO Trademark Search API — Bulk Phrase, Serial & Owner",
+   "what": "Check phrases against the US trademark register and get one clear or conflict answer each, from live official USPTO data.",
+   "subcategory": "uspto trademark batch",
+   "keyInput": [
+    "searchTerms",
+    "serialNumbers",
+    "registrationNumbers",
+    "ownerNames",
+    "goodsServicesTerms",
+    "statusFilter",
+    "niceClasses",
+    "matchMode"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "star wars"
+    ],
+    "statusFilter": "live",
+    "niceClasses": "25",
+    "matchMode": "contains"
+   },
+   "keyOutput": [
+    "searchTerm",
+    "queryType",
+    "matchFound",
+    "recordStatus",
+    "wordmark",
+    "serialNumber",
+    "registrationNumber",
+    "matchCountForQuery",
+    "resultPosition",
+    "queryVerdict"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "trademark-result",
+    "usd": 0.005
+   },
+   "users30d": 35,
+   "playbooks": [
+    "patent-and-trademark-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/uspto-trademark-batch-search"
+  },
+  {
+   "actor": "khadinakbar/importyeti-scraper",
+   "title": "ImportYeti Scraper — US Customs Importer & Supplier Data",
+   "what": "Search ImportYeti US Customs records for importer and supplier profiles: name, type, country, address, total shipments and latest shipment date, plus top suppliers or buyers, HS codes, port lanes and recent bills of lading.",
+   "subcategory": "importyeti",
+   "keyInput": [
+    "searchQueries",
+    "startUrls",
+    "maxResultsPerQuery",
+    "countryCode",
+    "typeFilter",
+    "minShipments"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "Patagonia"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.importyeti.com/company/patagonia"
+     }
+    ],
+    "maxResultsPerQuery": 10,
+    "typeFilter": "both",
+    "minShipments": 0
+   },
+   "keyOutput": [
+    "companyName",
+    "companyType",
+    "country",
+    "countryCode",
+    "address",
+    "totalShipments",
+    "mostRecentShipment",
+    "otherAddressesCount",
+    "otherNamesCount",
+    "trademarks"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.0065
+   },
+   "users30d": 31,
+   "playbooks": [
+    "importer-supplier-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/importyeti-scraper"
+  },
+  {
+   "actor": "khadinakbar/producthunt-scraper-pro",
+   "title": "Product Hunt Scraper — Launches, Websites & Emails",
+   "what": "Extract Product Hunt launches with product names, upvotes, makers, taglines and website URLs, plus optional email enrichment.",
+   "subcategory": "email",
+   "keyInput": [
+    "mode",
+    "leaderboardPeriod",
+    "searchQuery",
+    "topic",
+    "startUrls",
+    "maxResults",
+    "excludeProductHuntUrls",
+    "productHuntResumeCursor"
+   ],
+   "exampleInput": {
+    "mode": "leaderboard",
+    "leaderboardPeriod": "daily",
+    "startUrls": [
+     {
+      "url": "https://www.producthunt.com/leaderboard/monthly/2026/7"
+     }
+    ],
+    "maxResults": 100
+   },
+   "keyOutput": [
+    "product_name",
+    "tagline",
+    "description",
+    "upvote_count",
+    "comment_count",
+    "reviews_count",
+    "reviews_rating",
+    "daily_rank",
+    "weekly_rank",
+    "monthly_rank"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "apify-default-dataset-item",
+    "usd": 0.002
+   },
+   "users30d": 4,
+   "playbooks": [
+    "new-companies-and-launches"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/producthunt-scraper-pro"
+  },
+  {
+   "actor": "khadinakbar/ycombinator-scraper",
+   "title": "Y Combinator Scraper: YC Companies, Founders & Jobs",
+   "what": "Scrape Y Combinator companies, founders and jobs: filter by batch, industry, region or hiring, with founder bios and socials, open roles with salary, equity and visa, and news.",
+   "subcategory": "ycombinator",
+   "keyInput": [
+    "startUrls",
+    "mode",
+    "query",
+    "batches",
+    "industries",
+    "regions",
+    "topCompany",
+    "isHiring"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.ycombinator.com/companies"
+     }
+    ],
+    "mode": "companies",
+    "batches": [],
+    "industries": [],
+    "regions": [],
+    "topCompany": false,
+    "isHiring": false
+   },
+   "keyOutput": [
+    "itemType",
+    "name",
+    "batch",
+    "status",
+    "oneLiner",
+    "website",
+    "teamSize",
+    "location",
+    "industries",
+    "isHiring"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.005
+   },
+   "users30d": 4,
+   "playbooks": [
+    "yc-startup-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ycombinator-scraper"
+  },
+  {
+   "actor": "khadinakbar/bizbuysell-scraper",
+   "title": "BizBuySell Scraper — Business Listings & Financials",
+   "what": "Scrape BizBuySell business-for-sale listings: asking price, cash flow, revenue, location, industry and broker contact.",
+   "subcategory": "bizbuysell",
+   "keyInput": [
+    "startUrls",
+    "searchKeyword",
+    "searchLocation",
+    "maxItems",
+    "dedupeGlobally",
+    "maxPagesPerSearch"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.bizbuysell.com/businesses-for-sale/"
+     }
+    ],
+    "searchKeyword": "restaurants and food",
+    "searchLocation": "california",
+    "maxItems": 100,
+    "dedupeGlobally": true,
+    "maxPagesPerSearch": 20
+   },
+   "keyOutput": [
+    "listingId",
+    "title",
+    "location",
+    "industry",
+    "askingPrice",
+    "askingPriceValue",
+    "cashFlow",
+    "cashFlowValue",
+    "description",
+    "image"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing-scraped",
+    "usd": 0.003
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/bizbuysell-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-search-scraper",
+   "title": "LinkedIn Company Search Scraper by Size & Industry",
+   "what": "Find LinkedIn companies by keyword, industry, size and location.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "keywords",
+    "keywordList",
+    "industry",
+    "industries",
+    "location",
+    "locations",
+    "companySizes",
+    "searchUrls"
+   ],
+   "exampleInput": {
+    "keywords": "fintech",
+    "keywordList": [
+     "fintech",
+     "payments"
+    ],
+    "industry": "Software Development",
+    "industries": [
+     "Software Development",
+     "Financial Services"
+    ],
+    "location": "San Francisco",
+    "locations": [
+     "Berlin",
+     "Munich"
+    ],
+    "searchUrls": [
+     "https://www.linkedin.com/search/results/companies/"
+    ]
+   },
+   "keyOutput": [
+    "query",
+    "rank",
+    "source",
+    "companyName",
+    "companyId",
+    "slug",
+    "linkedinUrl",
+    "industry",
+    "locationText",
+    "followerCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-found",
+    "usd": 0.001
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/acquire-com-scraper",
+   "title": "Acquire Scraper: Startups for Sale (+ Empire Flippers)",
+   "what": "Acquire.com, Empire Flippers and more startups for sale in one table: asking price, revenue, profit, multiples, niche, trust signals.",
+   "subcategory": "acquire com",
+   "keyInput": [
+    "marketplaces",
+    "listingStatus",
+    "startUrls",
+    "maxItems",
+    "maxListingsToScan",
+    "sortBy",
+    "resumeFromCursor",
+    "categories"
+   ],
+   "exampleInput": {
+    "marketplaces": [
+     "acquire"
+    ],
+    "listingStatus": "forSale",
+    "maxItems": 3,
+    "maxListingsToScan": 300,
+    "sortBy": "recentlyUpdated"
+   },
+   "keyOutput": [
+    "listingId",
+    "url",
+    "title",
+    "description",
+    "category",
+    "categoryLabel",
+    "location",
+    "askingPrice",
+    "askingPriceText",
+    "currency"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing-scraped",
+    "usd": 0.0006
+   },
+   "users30d": 1,
+   "leaveEmpty": [
+    "telegramBotToken",
+    "whatsappAccessToken"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/acquire-com-scraper"
+  },
+  {
+   "actor": "khadinakbar/kompass-scraper",
+   "title": "Kompass Company Directory Scraper",
+   "what": "Extract Kompass company profiles and directory listings into structured company records with public contacts, locations, firmographics and source URLs.",
+   "subcategory": "kompass",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "useProviderFallback",
+    "maxItems",
+    "maxPages",
+    "maxRequests",
+    "maxRunSeconds"
+   ],
+   "exampleInput": {
+    "useProviderFallback": true,
+    "maxItems": 100,
+    "maxPages": 5,
+    "maxRequests": 110,
+    "maxRunSeconds": 300
+   },
+   "keyOutput": [
+    "companyId",
+    "name",
+    "url",
+    "description",
+    "website",
+    "phone",
+    "email",
+    "employees",
+    "yearEstablished",
+    "legalForm"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company",
+    "usd": 0.0135
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/kompass-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-finder-from-website",
+   "title": "LinkedIn Company Finder from Website",
+   "what": "Find public LinkedIn company pages from website URLs or domains, with canonical LinkedIn URL, slug, company name and confidence.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "websites"
+   ],
+   "keyInput": [
+    "websites",
+    "maxItems",
+    "minConfidence",
+    "enrichCompany"
+   ],
+   "exampleInput": {
+    "websites": [
+     "stripe.com"
+    ],
+    "maxItems": 1,
+    "minConfidence": 60,
+    "enrichCompany": false
+   },
+   "keyOutput": [
+    "inputWebsite",
+    "normalizedDomain",
+    "matchStatus",
+    "clearReason",
+    "confidence",
+    "linkedinUrl",
+    "linkedinSlug",
+    "companyName",
+    "snippet",
+    "searchQuery"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-found",
+    "usd": 0.01
+   },
+   "users30d": 1,
+   "playbooks": [
+    "enrich-existing-lead-list",
+    "company-firmographics-by-domain"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-finder-from-website"
+  },
+  {
+   "actor": "khadinakbar/allabolag-company-scraper",
+   "title": "Allabolag Scraper: Swedish Companies & Financials",
+   "what": "Scrape allabolag.se, Sweden's company register: org number, revenue, profit, employees, phone, website, CEO and address by industry, county and town, or by org number.",
+   "subcategory": "allabolag company",
+   "keyInput": [
+    "searchTerms",
+    "county",
+    "municipality",
+    "sort",
+    "orgNumbers",
+    "companyNames",
+    "startUrls",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "bygg"
+    ],
+    "sort": "relevance",
+    "maxResults": 20
+   },
+   "keyOutput": [
+    "orgNumber",
+    "isSoleTrader",
+    "name",
+    "legalName",
+    "companyId",
+    "url",
+    "status",
+    "statusRemarks",
+    "industry",
+    "industries"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/allabolag-company-scraper"
+  },
+  {
+   "actor": "khadinakbar/company-buying-signals-scraper",
+   "title": "Company Buying Signals: Hiring, Funding & Ads",
+   "what": "Get dated buying signals for any company: new jobs, funding, new leaders, expansion, news, Google ads and optional Facebook and Instagram ads, each with a proof link and a 0-100 score.",
+   "subcategory": "company buying signals",
+   "keyInput": [
+    "companies",
+    "market",
+    "daysBack",
+    "maxCompanies",
+    "checkGoogleAds",
+    "checkFacebookInstagramAds",
+    "includeCompaniesWithoutSignals",
+    "watchName"
+   ],
+   "exampleInput": {
+    "companies": [
+     "ramp.com",
+     "vercel.com",
+     "gusto.com"
+    ],
+    "daysBack": 30,
+    "maxCompanies": 100,
+    "checkGoogleAds": true,
+    "checkFacebookInstagramAds": false,
+    "includeCompaniesWithoutSignals": true
+   },
+   "keyOutput": [
+    "companyKey",
+    "input",
+    "companyName",
+    "domain",
+    "website",
+    "status",
+    "signalCount",
+    "newSignalCount",
+    "score",
+    "scoreReasons"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-signals",
+    "usd": 0.005
+   },
+   "playbooks": [
+    "funding-and-news-signals"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/company-buying-signals-scraper"
+  },
+  {
+   "actor": "khadinakbar/crunchbase-company-api",
+   "title": "Crunchbase Company API — Company & Funding Profiles",
+   "what": "Look up Crunchbase organization URLs for company enrichment and investment research.",
+   "subcategory": "crunchbase company",
+   "requiredInput": [
+    "companyUrls"
+   ],
+   "keyInput": [
+    "companyUrls",
+    "maxCompanies",
+    "batchSize",
+    "deadlineSecs",
+    "cacheMaxAgeHours"
+   ],
+   "exampleInput": {
+    "companyUrls": [
+     "https://www.crunchbase.com/organization/stripe"
+    ],
+    "maxCompanies": 50,
+    "batchSize": 5,
+    "deadlineSecs": 3000,
+    "cacheMaxAgeHours": 0
+   },
+   "keyOutput": [
+    "companyUrl",
+    "name",
+    "fetchedAt",
+    "provider",
+    "description",
+    "website",
+    "employeeCount",
+    "region",
+    "country",
+    "hqLocation"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-profile",
+    "usd": 0.009
+   },
+   "playbooks": [
+    "company-firmographics-by-domain"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/crunchbase-company-api"
+  },
+  {
+   "actor": "khadinakbar/dnb-companies-scraper",
+   "title": "Dun & Bradstreet Companies Scraper",
+   "what": "Scrape Dun & Bradstreet business directory companies — firmographics, DUNS, revenue, address, NAICS industries.",
+   "subcategory": "dnb companies",
+   "keyInput": [
+    "startUrls",
+    "industryPath",
+    "countryIsoCode",
+    "regionName",
+    "maxResults",
+    "enrichDetails"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://www.dnb.com/business-directory/company-information.software_publishers.us.california.html"
+    ],
+    "industryPath": "software_publishers",
+    "countryIsoCode": "us",
+    "regionName": "california",
+    "maxResults": 10,
+    "enrichDetails": true
+   },
+   "keyOutput": [
+    "duns",
+    "companyName",
+    "profileUrl",
+    "website",
+    "streetAddress",
+    "locality",
+    "region",
+    "regionCode",
+    "postalCode",
+    "countryName"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-scraped",
+    "usd": 0.0045
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dnb-companies-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-by-domain-scraper",
+   "title": "LinkedIn Company by Domain Scraper",
+   "what": "Resolve company domains to public LinkedIn company pages with a confidence score, outcome and Google search evidence for every match.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "domains"
+   ],
+   "keyInput": [
+    "domains",
+    "maxResultsPerDomain",
+    "includeSerpEvidence",
+    "minConfidence",
+    "enrich"
+   ],
+   "exampleInput": {
+    "domains": [
+     "stripe.com",
+     "https://www.hubspot.com"
+    ],
+    "maxResultsPerDomain": 1,
+    "includeSerpEvidence": true,
+    "minConfidence": 0.6,
+    "enrich": false
+   },
+   "keyOutput": [
+    "inputDomain",
+    "normalizedDomain",
+    "linkedinCompanyUrl",
+    "linkedinSlug",
+    "companyName",
+    "source",
+    "confidence",
+    "outcome",
+    "diagnostics",
+    "errors"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-found",
+    "usd": 0.008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-by-domain-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-custom-headcount-scraper",
+   "title": "LinkedIn Company Custom Headcount Scraper",
+   "what": "Real LinkedIn employee counts by location, function, school, skill or field of study, plus the official company headcount and breakdown tables.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "companyUrls"
+   ],
+   "keyInput": [
+    "companyUrls",
+    "keywords",
+    "locations",
+    "functions",
+    "skills",
+    "schools",
+    "fieldsOfStudy",
+    "whereTheyLive"
+   ],
+   "exampleInput": {
+    "companyUrls": [
+     "https://www.linkedin.com/company/apple"
+    ]
+   },
+   "keyOutput": [
+    "inputCompany",
+    "companyUrl",
+    "companySlug",
+    "companyId",
+    "companyName",
+    "industry",
+    "headquarters",
+    "employeeCount",
+    "employeeRange",
+    "customHeadcount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "headcount-result",
+    "usd": 0.008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-custom-headcount-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-employee-scraper",
+   "title": "LinkedIn Company Employees Scraper",
+   "what": "Get employees of LinkedIn companies from a company URL or just the company name: profile URL, name, headline, title and location, each graded for current-employer confidence with the matched title/location filters.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "companyUrls"
+   ],
+   "keyInput": [
+    "companyUrls",
+    "maxEmployees",
+    "maxEmployeesPerCompany",
+    "mode",
+    "searchQuery",
+    "jobTitles",
+    "locations",
+    "includeProfileDetails"
+   ],
+   "exampleInput": {
+    "companyUrls": [
+     "https://www.linkedin.com/company/apify/"
+    ],
+    "maxEmployees": 100,
+    "maxEmployeesPerCompany": 100,
+    "mode": "auto",
+    "jobTitles": [],
+    "locations": [],
+    "includeProfileDetails": false
+   },
+   "keyOutput": [
+    "companyName",
+    "companySlug",
+    "companyUrl",
+    "employeeName",
+    "profileUrl",
+    "headline",
+    "title",
+    "location",
+    "snippet",
+    "source"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "employee-profile-scraped",
+    "usd": 0.0075
+   },
+   "playbooks": [
+    "b2b-company-list-with-verified-contacts",
+    "people-at-named-companies"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-employee-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-profile-scraper",
+   "title": "LinkedIn Company Profile Scraper",
+   "what": "Scrape public LinkedIn company profiles.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "companyUrls"
+   ],
+   "keyInput": [
+    "companyUrls",
+    "maxCompanies",
+    "includeSimilarCompanies",
+    "includeEmployeesSample",
+    "maxEmployeesSample",
+    "includeRecentPosts",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "companyUrls": [
+     "https://www.linkedin.com/company/stripe"
+    ],
+    "maxCompanies": 100,
+    "includeSimilarCompanies": true,
+    "includeEmployeesSample": false,
+    "maxEmployeesSample": 10,
+    "includeRecentPosts": false,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "status",
+    "inputUrl",
+    "companyName",
+    "handle",
+    "linkedinId",
+    "linkedinUrl",
+    "website",
+    "tagline",
+    "description",
+    "industry"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "company-scraped",
+    "usd": 0.01
+   },
+   "playbooks": [
+    "linkedin-topic-engagers"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-similar-companies-scraper",
+   "title": "LinkedIn Similar Companies & Lookalike Finder",
+   "what": "Find companies similar to any company.",
+   "subcategory": "linkedin",
+   "requiredInput": [
+    "seeds"
+   ],
+   "keyInput": [
+    "seeds",
+    "mode",
+    "maxPerSeed",
+    "keywords",
+    "sameSize",
+    "minScore",
+    "location",
+    "includeDetails"
+   ],
+   "exampleInput": {
+    "seeds": [
+     "hubspot.com"
+    ],
+    "mode": "broad",
+    "maxPerSeed": 25,
+    "sameSize": true,
+    "minScore": 0,
+    "includeDetails": false
+   },
+   "keyOutput": [
+    "id",
+    "rank",
+    "score",
+    "name",
+    "source",
+    "reasons",
+    "sharedWords",
+    "linkedinUrl",
+    "website",
+    "websiteSource"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "similar-company",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-similar-companies-scraper"
+  },
+  {
+   "actor": "khadinakbar/northdata-company-scraper",
+   "title": "North Data Scraper: European Company Register Data",
+   "what": "Get European company register data from North Data: register number, address, status, officers, financials, history and publications.",
+   "subcategory": "northdata company",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "queries",
+    "startUrls",
+    "place",
+    "latitude",
+    "longitude",
+    "radiusKm",
+    "countries"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "queries": [
+     "Siemens AG"
+    ],
+    "startUrls": [
+     "https://www.northdata.com/Siemens%20AG,%20M%C3%BCnchen/HRB%206684"
+    ],
+    "place": "Hamburg",
+    "radiusKm": 5,
+    "countries": [
+     "DE"
+    ]
+   },
+   "keyOutput": [
+    "id",
+    "recordType",
+    "rowType",
+    "name",
+    "legalForm",
+    "northdataUrl",
+    "registerId",
+    "registerCourt",
+    "registerCountry",
+    "euId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "full-profile",
+    "usd": 0.00225
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/northdata-company-scraper"
+  },
+  {
+   "actor": "khadinakbar/package-registry-info-scraper",
+   "title": "Package Registry Scraper: npm, PyPI, Crates & Vulnerabilities",
+   "what": "Get package facts from npm, PyPI, crates.io, RubyGems, Packagist and NuGet in one table: latest version, release dates, license, downloads, GitHub stars, open issues, health score and known security problems.",
+   "subcategory": "package registry info",
+   "keyInput": [
+    "packages",
+    "defaultRegistry",
+    "searchQuery",
+    "searchRegistries",
+    "maxSearchResults",
+    "searchDetails",
+    "includeDownloads",
+    "includeVulnerabilities"
+   ],
+   "exampleInput": {
+    "packages": [
+     "npm:express",
+     "pypi:requests",
+     "crates:serde"
+    ],
+    "defaultRegistry": "npm",
+    "searchRegistries": [
+     "npm"
+    ],
+    "maxSearchResults": 20,
+    "searchDetails": false,
+    "includeDownloads": true,
+    "includeVulnerabilities": true
+   },
+   "keyOutput": [
+    "id",
+    "rowType",
+    "status",
+    "input",
+    "registry",
+    "name",
+    "registryUrl",
+    "requestedVersion",
+    "latestVersion",
+    "description"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "package",
+    "usd": 0.0006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/package-registry-info-scraper"
+  },
+  {
+   "actor": "khadinakbar/pitchbook-scraper",
+   "title": "PitchBook Public Profile Scraper",
+   "what": "Extract public PitchBook profile and research metadata from supplied URLs.",
+   "subcategory": "pitchbook",
+   "keyInput": [
+    "profileUrls",
+    "companyNames",
+    "lookupType",
+    "sitemapType",
+    "sitemapShard",
+    "sitemapOffset",
+    "maxItems"
+   ],
+   "exampleInput": {
+    "profileUrls": [
+     "https://pitchbook.com/profiles/company/127635-40"
+    ],
+    "companyNames": [
+     "Stripe"
+    ],
+    "lookupType": "company",
+    "sitemapShard": 1,
+    "sitemapOffset": 0,
+    "maxItems": 10
+   },
+   "keyOutput": [
+    "entityType",
+    "pitchbookId",
+    "name",
+    "sourceUrl",
+    "canonicalUrl",
+    "title",
+    "description",
+    "website",
+    "yearFounded",
+    "status"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "public-record-extracted",
+    "usd": 0.012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pitchbook-scraper"
+  },
+  {
+   "actor": "khadinakbar/sam-gov-scraper",
+   "title": "SAM.gov Scraper — Federal Contract Opportunities",
+   "what": "Search public SAM.gov federal contract opportunities through SAM.gov's public API.",
+   "subcategory": "sam gov",
+   "keyInput": [
+    "query",
+    "noticeTypes",
+    "naicsCodes",
+    "pscCodes",
+    "setAsideCodes",
+    "states",
+    "agency",
+    "status"
+   ],
+   "exampleInput": {
+    "query": "software",
+    "noticeTypes": [
+     "o",
+     "k",
+     "r"
+    ],
+    "naicsCodes": [
+     "541512"
+    ],
+    "pscCodes": [
+     "R499"
+    ],
+    "setAsideCodes": [
+     "SBA"
+    ],
+    "states": [
+     "VA"
+    ],
+    "agency": "Department of the Navy",
+    "status": "all"
+   },
+   "keyOutput": [
+    "noticeId",
+    "title",
+    "solicitationNumber",
+    "noticeType",
+    "baseNoticeType",
+    "postedDate",
+    "modifiedDate",
+    "responseDeadline",
+    "daysUntilDeadline",
+    "active"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "opportunity-returned",
+    "usd": 0.0025
+   },
+   "playbooks": [
+    "government-tender-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/sam-gov-scraper"
+  },
+  {
+   "actor": "khadinakbar/scrape-public-tenders",
+   "title": "Public Tenders Scraper",
+   "what": "Search public procurement notices from EU TED and UK Contracts Finder and Find a Tender for bid monitoring and govcon business development.",
+   "subcategory": "scrape public tenders",
+   "keyInput": [
+    "keyword",
+    "moreKeywords",
+    "keywordMatch",
+    "excludeKeywords",
+    "cpvCodes",
+    "cpvSearch",
+    "statusFilter",
+    "endingWithinMonths"
+   ],
+   "exampleInput": {
+    "keyword": "software",
+    "keywordMatch": "any",
+    "statusFilter": "open",
+    "endingWithinMonths": 6
+   },
+   "keyOutput": [
+    "source",
+    "tenderId",
+    "ocid",
+    "procedureId",
+    "title",
+    "description",
+    "noticeStage",
+    "noticeType",
+    "status",
+    "isOpen"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tender-found",
+    "usd": 0.00045
+   },
+   "playbooks": [
+    "government-tender-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/scrape-public-tenders"
+  },
+  {
+   "actor": "khadinakbar/sec-edgar-all-in-one-scraper",
+   "title": "SEC EDGAR Scraper — 10-K, 8-K, Form 4 & 13F",
+   "what": "Get SEC EDGAR filings as clean rows: 10-K, 10-Q, 8-K, insider trades with price and value, 13F holdings with change versus last quarter, 13D/13G stakes, Form D raises, XBRL facts and full-text search.",
+   "subcategory": "sec edgar",
+   "keyInput": [
+    "query",
+    "mode",
+    "formTypes",
+    "dateFrom",
+    "dateTo",
+    "maxResults",
+    "includeFullText",
+    "enableAiSummary"
+   ],
+   "exampleInput": {
+    "query": "AAPL",
+    "mode": "auto",
+    "formTypes": [],
+    "dateFrom": "2024-01-01",
+    "dateTo": "2026-05-28",
+    "maxResults": 100,
+    "includeFullText": false,
+    "enableAiSummary": false
+   },
+   "keyOutput": [
+    "_mode",
+    "cik",
+    "ticker",
+    "companyName",
+    "accessionNumber",
+    "formType",
+    "filedAt",
+    "acceptedAt",
+    "periodOfReport",
+    "filingUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.0006
+   },
+   "playbooks": [
+    "funding-and-news-signals"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/sec-edgar-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/startup-investors-scraper",
+   "title": "Startup Investors Scraper — OpenVC VCs, Angels & Check Size",
+   "what": "Scrape public OpenVC investor lists for startup fundraising: VC firms, angels, family offices and accelerators with check size, stages, thesis, geographies and profile links.",
+   "subcategory": "startup investors",
+   "requiredInput": [
+    "lists"
+   ],
+   "keyInput": [
+    "lists",
+    "investorTypes",
+    "stages",
+    "geographies",
+    "checkSizeContains",
+    "leadOnly",
+    "maxInvestors"
+   ],
+   "exampleInput": {
+    "lists": [
+     "ai-investors"
+    ],
+    "leadOnly": false,
+    "maxInvestors": 10
+   },
+   "keyOutput": [
+    "investorId",
+    "name",
+    "investorType",
+    "profileUrl",
+    "logoUrl",
+    "geographies",
+    "checkSizeText",
+    "checkSizeMinUsd",
+    "checkSizeMaxUsd",
+    "stages"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "investor-found",
+    "usd": 0.02
+   },
+   "playbooks": [
+    "investor-list"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/startup-investors-scraper"
+  },
+  {
+   "actor": "khadinakbar/thomasnet-suppliers-scraper",
+   "title": "ThomasNet Suppliers Scraper",
+   "what": "Find industrial suppliers on ThomasNet by keyword.",
+   "subcategory": "thomasnet suppliers",
+   "keyInput": [
+    "searchQueries",
+    "startUrls",
+    "maxResults",
+    "maxPagesPerQuery",
+    "enrichDetails"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "cnc machining"
+    ],
+    "startUrls": [
+     "https://www.thomasnet.com/nsearch.html",
+     "https://www.thomasnet.com/company/fruehauf-manufacturing-30088334/profile"
+    ],
+    "maxResults": 20,
+    "maxPagesPerQuery": 5,
+    "enrichDetails": false
+   },
+   "keyOutput": [
+    "supplierName",
+    "supplierId",
+    "profileUrl",
+    "headline",
+    "companyType",
+    "logoUrl",
+    "city",
+    "state",
+    "postalCode",
+    "country"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "supplier-listing-found",
+    "usd": 0.0015
+   },
+   "playbooks": [
+    "importer-supplier-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/thomasnet-suppliers-scraper"
+  }
+ ]
+}

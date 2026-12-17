@@ -1,0 +1,306 @@
+{
+ "category": "other",
+ "title": "Other public data",
+ "snapshot": "2026-12-17",
+ "count": 7,
+ "actors": [
+  {
+   "actor": "khadinakbar/github-deep-scraper",
+   "title": "GitHub Scraper API: Repos, Issues, PRs & Users",
+   "what": "Scrape GitHub repos, issues, PRs, users, followers, forks, trending repos and developers, dependencies and CI health.",
+   "subcategory": "github deep",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "repo",
+    "repos",
+    "user",
+    "users",
+    "query",
+    "queries",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "mode": "repo",
+    "repo": "facebook/react",
+    "repos": [
+     "facebook/react",
+     "vercel/next.js"
+    ],
+    "user": "torvalds",
+    "users": [
+     "torvalds",
+     "apify"
+    ],
+    "query": "language:typescript stars:>5000 mcp",
+    "queries": [
+     "vector database",
+     "rag framework"
+    ],
+    "maxResults": 1
+   },
+   "keyOutput": [
+    "_note",
+    "_status",
+    "accountType",
+    "additions",
+    "anonymousName",
+    "answerChosenAt",
+    "apiUrl",
+    "archived",
+    "assetCount",
+    "assets"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.00015
+   },
+   "users30d": 14,
+   "playbooks": [
+    "developer-and-startup-builders"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/github-deep-scraper"
+  },
+  {
+   "actor": "khadinakbar/dark-web-search",
+   "title": "Dark Web Search - Onion Index Results API",
+   "what": "Search a public Tor hidden-service index for brand, domain or keyword mentions and get onion URLs, titles, snippets, ranks and collection time.",
+   "subcategory": "dark web search",
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "maxResultsPerQuery",
+    "responseFormat",
+    "uniqueSitesOnly",
+    "seenWithinDays",
+    "titleMustInclude",
+    "titleMustNotInclude"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "Tor privacy research"
+    ],
+    "maxResultsPerQuery": 10,
+    "responseFormat": "concise",
+    "uniqueSitesOnly": false
+   },
+   "keyOutput": [
+    "query",
+    "rank",
+    "title",
+    "url",
+    "onionDomain",
+    "snippet",
+    "source",
+    "sourceUrl",
+    "totalResultsReported",
+    "fetchedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "search-result",
+    "usd": 0.001
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dark-web-search"
+  },
+  {
+   "actor": "khadinakbar/check-gmail-username-availability",
+   "title": "Gmail Username Availability Checker",
+   "what": "Bulk-check whether @gmail.com usernames are available, taken, or reserved, verified live against Google's own account signup check.",
+   "subcategory": "check gmail username",
+   "requiredInput": [
+    "targets"
+   ],
+   "keyInput": [
+    "targets"
+   ],
+   "exampleInput": {
+    "targets": [
+     "john.smith",
+     "googlesupport",
+     "acme.brand.handle.2026"
+    ]
+   },
+   "keyOutput": [
+    "input",
+    "username",
+    "email",
+    "canonicalUsername",
+    "status",
+    "available",
+    "reason",
+    "suggestions",
+    "source",
+    "checkedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "username-checked",
+    "usd": 0.008
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/check-gmail-username-availability"
+  },
+  {
+   "actor": "khadinakbar/dark-web-scraper",
+   "title": "Dark Web Scraper: Safe Tor .onion Page Reader",
+   "what": "Scrape supplied Tor .onion or HTTPS pages through bundled Tor.",
+   "subcategory": "dark web",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "routingMode",
+    "maxPages",
+    "maxDepth",
+    "crawlExternalHosts",
+    "keywordMatches",
+    "responseFormat",
+    "maxContentChars"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://check.torproject.org/"
+     }
+    ],
+    "routingMode": "tor",
+    "maxPages": 3,
+    "maxDepth": 1,
+    "crawlExternalHosts": false,
+    "keywordMatches": [],
+    "responseFormat": "concise",
+    "maxContentChars": 8000
+   },
+   "keyOutput": [
+    "url",
+    "rawUrl",
+    "finalUrl",
+    "route",
+    "depth",
+    "referrer",
+    "ok",
+    "statusCode",
+    "statusMessage",
+    "contentType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page-scraped",
+    "usd": 0.006
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dark-web-scraper"
+  },
+  {
+   "actor": "khadinakbar/fuel-prices-api",
+   "title": "Fuel Prices API",
+   "what": "Get U.S. EIA weekly retail gasoline and diesel prices by nation, PADD, state and city, in USD per gallon with week-ending date and weekly and yearly change. Built for fleet cost tracking, energy research and AI agents.",
+   "subcategory": "fuel prices",
+   "keyInput": [
+    "locations",
+    "fuelType",
+    "placeType",
+    "historyWeeks",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "locations": [
+     "US",
+     "California"
+    ],
+    "fuelType": "both",
+    "placeType": "all",
+    "historyWeeks": 1,
+    "maxResults": 10
+   },
+   "keyOutput": [
+    "agentSummary",
+    "priceRank",
+    "priceRankOf",
+    "locationName",
+    "locationType",
+    "locationCode",
+    "fuelType",
+    "fuelLabel",
+    "priceUsdPerGallon",
+    "currency"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "fuel-price-row",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/fuel-prices-api"
+  },
+  {
+   "actor": "khadinakbar/geocoding-api-byok",
+   "title": "Geocoding API — Address & Coordinate Lookup",
+   "what": "Geocode forward addresses and reverse coordinates through OpenCage.",
+   "subcategory": "geocoding byok",
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "geocoding-api-call",
+    "usd": 0.006
+   },
+   "schema": "store-only",
+   "url": "https://apify.com/khadinakbar/geocoding-api-byok"
+  },
+  {
+   "actor": "khadinakbar/zhihu-scraper",
+   "title": "Zhihu Scraper: Search, Answers, Comments & Hot List",
+   "what": "Scrape Zhihu (知乎) search results with full text, a question's answers, comments with replies, articles and columns, user profiles, user answers and articles, the hot list and search suggestions.",
+   "subcategory": "zhihu",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "searchQueries",
+    "questions",
+    "answers",
+    "articles",
+    "columns",
+    "users",
+    "pins"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "searchQueries": [
+     "人工智能"
+    ]
+   },
+   "keyOutput": [
+    "rowId",
+    "recordType",
+    "mode",
+    "sourceInput",
+    "position",
+    "lookupStatus",
+    "id",
+    "url",
+    "title",
+    "excerpt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "item",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/zhihu-scraper"
+  }
+ ]
+}

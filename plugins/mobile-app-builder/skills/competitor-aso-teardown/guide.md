@@ -5,7 +5,7 @@ description: "Reverse-engineer competitor App Store listings: keywords they targ
 
 # Competitor ASO Teardown
 
-Analyze publicly visible App Store listings and user-provided authorized evidence. Start with `mobile-store-intelligence` and the verified Actor registry in `apify-mobile-research`; use the existing CLI research protocol for any owner-approved budgeted run. Manual inspection of https://apps.apple.com is also supported. Do not install global scraping packages, bypass access controls or inspect private competitor accounts.
+Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Scope public listings through [mobile store intelligence](../mobile-store-intelligence/guide.md) and respect source access rules.
 
 ## Capture evidence
 

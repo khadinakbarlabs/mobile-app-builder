@@ -1,0 +1,5 @@
+interface:
+  display_name: Native Platform Engineer
+  short_description: 'Implement platform-specific widgets, watch features, app clips, '
+  default_prompt: Use $native-platform-engineer for the relevant app task and return
+    a verified result.

@@ -69,14 +69,9 @@ Plus Reddit-specific:
 ### Alternative recommendations (your competitor list)
 "Try [appname] instead" = a competitor you may have missed.
 
-## Tools
+## Collect with Apify
 
-| Tool | Use case |
-|---|---|
-| reddit.com search | Manual, free |
-| Pushshift / via Apify | Scrape large volumes |
-| RedditAPI (via app account) | Programmatic, free, rate-limited |
-| Apify Reddit scraper actor | Bulk scrape with one click |
+Use the publisher's [Reddit Search Scraper](https://apify.com/khadinakbar/reddit-search-scraper) (see the [User Insights Researcher](../user-insights-researcher/guide.md)) or its export for the selected queries, subreddits and supported comments. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). If collection is unavailable, return the proposed queries and sample plan. Report thread links and themes with personal identifiers removed.
 
 ## Output template
 

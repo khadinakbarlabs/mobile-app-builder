@@ -5,7 +5,7 @@ description: "Pull App Store reviews for competitor apps, categorize complaints 
 
 # Mine App Store Competitor Reviews
 
-Collect a bounded sample of publicly available app reviews or an authorized user-provided export, then identify product themes. Use `mobile-store-intelligence` and `apify-mobile-research` for verified Actor routes, schema inspection, authorized spending limits and evidence manifests. Manual public listing inspection is an alternative. Do not install global scraper packages or bypass platform restrictions.
+Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use the App Store Actor to collect a bounded review sample. Preserve customer privacy and respect source restrictions.
 
 ## Evidence handling
 
@@ -19,4 +19,4 @@ Tag product-relevant observations as praise, dissatisfaction, bug, feature reque
 
 Write an anonymized evidence report in the authorized project's research folder. Include themes, counts, short permitted excerpts with source context and original positioning/roadmap hypotheses. Do not reuse review quotations in advertising as endorsements without applicable rights and permission. Keep raw data local to the agreed research location and avoid storing unnecessary personal information.
 
-Pair with `competitor-aso-teardown`, `market-validation` and `mobile-store-intelligence`.
+Pair with `competitor-aso-teardown`, `market-validation` and `app-store-analyst`.

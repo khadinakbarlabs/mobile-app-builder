@@ -5,13 +5,7 @@ Use this operating guide with any Mobile App Builder command or lead agent. Its 
 ## First move
 
 1. Restate the user's desired result in plain language and identify whether this is an idea, an existing app or one focused task.
-2. For an existing repository, read its instructions and inspect only the relevant code, manifests, recent changes and available evidence. The optional local helper can provide a small manifest snapshot:
-
-   ```text
-   node scripts/inspect-project.mjs /path/to/app --goal "Fix the login error" --intent fix --task-id login-repair
-   ```
-
-   The helper reads only selected public project manifests, never environment files, source contents, analytics accounts or credentials. Its output is a starting clue, not proof that a platform builds or a feature works. For an idea without a repository, skip it.
+2. For an existing repository, read its instructions and inspect only the relevant code, manifests, recent changes and available evidence. Start with a small manifest snapshot: read `package.json`, `app.json` or `app.config.*`, `eas.json` and the native project files that exist. Never open environment files or credentials. The snapshot is a starting clue, not proof that a platform builds or a feature works. For an idea without a repository, skip it.
 3. Choose the smallest relevant entry skill and detailed guide. Add another lead only when a handoff is needed. The eight commands are shortcuts, not a fixed process everyone must follow.
 4. Take authorized, reversible steps that move the request forward. Ask one concise question only when a missing answer changes the next dependent action.
 
@@ -22,14 +16,14 @@ These routes share the same public skills and command shortcuts. They do not add
 | Request | First useful result | Relevant entry |
 | --- | --- | --- |
 | Build a feature | One working slice with affected checks; choose auth, storage, native or UI guidance by the feature | `build-app` |
-| Fix a crash or regression | Reproduction, focused repair and the check that would catch it again | `guide-reliability`, `improve-app` |
+| Fix a crash or regression | Reproduction, focused repair and the check that would catch it again | `reliability-engineer`, `improve-app` |
 | Audit the app | Prioritized findings supported by current files or observed behavior; implement fixes within the requested scope | `test-app` |
 | Improve a journey | One observed friction removed and verified in the existing design | `improve-app` |
-| Import a design or artifact | A mapped, reviewable adaptation that preserves working app behavior | `guide-design-handoff`, `guide-workflow-coordination` |
-| Review a change | Actionable findings and affected evidence without unrelated edits | `guide-workflow-coordination` |
+| Import a design or artifact | A mapped, reviewable adaptation that preserves working app behavior | `design-engineer`, `project-coordinator` |
+| Review a change | Actionable findings and affected evidence without unrelated edits | `project-coordinator` |
 | Release a candidate | Exact build/commit, verification gaps and authorized target action | `launch-app` |
-| Continue | The next unresolved checkpoint reconciled with current files | `guide-workflow-coordination` |
-| Research an idea | One product decision supported by public evidence or a supplied export | `research-app` |
+| Continue | The next unresolved checkpoint reconciled with current files | `project-coordinator` |
+| Research an idea | One product decision supported by a matching Apify Actor run or export | `research-app` |
 
 For Chrome extensions, Shopify apps or text processing, use the corresponding product workflow rather than creating a mobile app. Follow explicit user skill selection; do not override it because a keyword matches another route.
 
@@ -67,13 +61,7 @@ Use confidence labels rather than invented precise probabilities. An instinctive
 
 ## Report the result at the right depth
 
-A focused fix needs a short result, changed behavior, affected checks and remaining limitation. A multi-finding audit, comparison, launch review or ongoing watch benefits from a visual report. Prepare a small structured JSON file from real evidence; [the report example](../templates/decision-report.json) shows the accepted shape. Then run:
-
-```text
-node scripts/render-report.mjs /path/to/report.json --output /path/to/report.html
-```
-
-The renderer creates a self-contained, script-free local HTML file and refuses to overwrite an existing file. It does not upload, track or fetch anything. Check the input for personal data and share only an authorized copy. The report shows signals, findings, next actions and limits; it never substitutes a visual score for missing verification. Open the result for the user when the host supports it.
+A focused fix needs a short result, changed behavior, affected checks and remaining limitation. A multi-finding audit, comparison, launch review or ongoing watch benefits from a visual report. Prepare a small structured JSON file from real evidence; [the report example](../templates/decision-report.json) shows the accepted shape. Then write a self-contained, script-free HTML page from it, without overwriting an existing file. Do not upload, track or fetch anything. Check the input for personal data and share only an authorized copy. The report shows signals, findings, next actions and limits; it never substitutes a visual score for missing verification. Open the result for the user when the host supports it.
 
 ## Learn without hidden collection
 

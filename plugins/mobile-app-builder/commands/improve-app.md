@@ -7,7 +7,7 @@ argument-hint: "repository and desired improvement"
 
 Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). Reuse established product decisions and inspect the existing app before choosing the next improvement.
 
-Read only the entry skills relevant to the request: [guide-workflow-coordination](../skills/guide-workflow-coordination/SKILL.md), [guide-architecture-tooling](../skills/guide-architecture-tooling/SKILL.md), [guide-behavior-device](../skills/guide-behavior-device/SKILL.md), [guide-reliability](../skills/guide-reliability/SKILL.md).
+Read only the entry skills relevant to the request: [project-coordinator](../skills/project-coordinator/SKILL.md), [solutions-architect](../skills/solutions-architect/SKILL.md), [device-qa-tester](../skills/device-qa-tester/SKILL.md), [reliability-engineer](../skills/reliability-engineer/SKILL.md).
 
 Inspect current stack, instructions and working changes; reproduce the issue or evaluate the real flow; make a focused improvement and verify affected behavior.
 

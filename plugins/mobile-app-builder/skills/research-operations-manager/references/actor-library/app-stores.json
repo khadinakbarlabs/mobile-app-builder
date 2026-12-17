@@ -1,0 +1,445 @@
+{
+ "category": "app-stores",
+ "title": "App stores",
+ "snapshot": "2026-12-17",
+ "count": 9,
+ "actors": [
+  {
+   "actor": "khadinakbar/apify-store-scraper",
+   "title": "Apify Store Scraper: Actor Stats and Pricing",
+   "what": "Pull Apify Store listings with monthly users, success rate, price, price history and who pays usage.",
+   "subcategory": "apify store",
+   "keyInput": [
+    "searchQuery",
+    "categoryNames",
+    "pricingModels",
+    "developers",
+    "maintainedBy",
+    "sortBy",
+    "minMonthlyUsers",
+    "newerThanDays"
+   ],
+   "exampleInput": {
+    "searchQuery": "instagram",
+    "categoryNames": [],
+    "pricingModels": "All",
+    "developers": [],
+    "maintainedBy": "All Developers",
+    "sortBy": "popularity",
+    "minMonthlyUsers": 0,
+    "newerThanDays": 0
+   },
+   "keyOutput": [
+    "actor_id",
+    "title",
+    "name",
+    "username",
+    "full_name",
+    "url",
+    "description",
+    "developer_username",
+    "developer_url",
+    "publisher_name"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing-scraped",
+    "usd": 0.0006
+   },
+   "users30d": 8,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/apify-store-scraper"
+  },
+  {
+   "actor": "khadinakbar/shopify-app-store-scraper",
+   "title": "Shopify App Store Scraper",
+   "what": "Scrape Shopify App Store apps, pricing plans, ratings and merchant reviews by search, category or app URL.",
+   "subcategory": "shopify",
+   "keyInput": [
+    "queries",
+    "startUrls",
+    "mode",
+    "scrapeReviews",
+    "enrichDetails",
+    "maxApps",
+    "maxReviews",
+    "reviewSort"
+   ],
+   "exampleInput": {
+    "queries": [
+     "email marketing"
+    ],
+    "startUrls": [
+     {
+      "url": "https://apps.shopify.com/klaviyo-email-marketing"
+     }
+    ],
+    "mode": "auto",
+    "scrapeReviews": false,
+    "enrichDetails": false,
+    "maxApps": 50,
+    "maxReviews": 100,
+    "reviewSort": "most_recent"
+   },
+   "keyOutput": [
+    "recordType",
+    "appName",
+    "appSlug",
+    "appUrl",
+    "iconUrl",
+    "tagline",
+    "description",
+    "developer",
+    "developerUrl",
+    "rating"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "app-scraped",
+    "usd": 0.004
+   },
+   "users30d": 2,
+   "playbooks": [
+    "ecommerce-and-app-makers"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/shopify-app-store-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-play-all-in-one-scraper",
+   "title": "Google Play Store Scraper — Apps, Reviews, Charts",
+   "what": "Scrape Google Play app details, reviews, keyword search, top charts, similar apps and developer portfolios.",
+   "subcategory": "google play",
+   "keyInput": [
+    "mode",
+    "appIds",
+    "startUrls",
+    "searchQuery",
+    "country",
+    "language"
+   ],
+   "exampleInput": {
+    "mode": "auto",
+    "appIds": [],
+    "startUrls": [
+     {
+      "url": "https://play.google.com/store/apps/details"
+     }
+    ],
+    "searchQuery": "habit tracker",
+    "country": "us",
+    "language": "en",
+    "maxReviews": 100,
+    "reviewsSort": "newest"
+   },
+   "keyOutput": [
+    "recordType",
+    "appId",
+    "title",
+    "url",
+    "developer",
+    "developerId",
+    "summary",
+    "score"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-scraped",
+    "usd": 0.0006
+   },
+   "users30d": 1,
+   "role": true,
+   "playbooks": [
+    "ecommerce-and-app-makers",
+    "app-store-keyword-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-play-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/salesforce-appexchange-scraper",
+   "title": "Salesforce AppExchange Scraper",
+   "what": "Scrape Salesforce AppExchange app listings: name, publisher firmographics (website, email, country, size), pricing plans, edition matrix, supported languages, average rating and review count.",
+   "subcategory": "salesforce appexchange",
+   "keyInput": [
+    "listingUrls",
+    "listingType",
+    "keyword",
+    "maxResults",
+    "maxScan"
+   ],
+   "exampleInput": {
+    "listingUrls": [
+     "https://appexchange.salesforce.com/appxListingDetail"
+    ],
+    "listingType": "App",
+    "keyword": "marketing",
+    "maxResults": 50,
+    "maxScan": 100
+   },
+   "keyOutput": [
+    "listingId",
+    "appExchangeId",
+    "name",
+    "tagline",
+    "listingType",
+    "technology",
+    "appType",
+    "recordType",
+    "listingUrl",
+    "description"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing-scraped",
+    "usd": 0.003
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/salesforce-appexchange-scraper"
+  },
+  {
+   "actor": "khadinakbar/app-store-aso-keyword-scraper",
+   "title": "App Store & Google Play ASO Keyword Rank Scraper",
+   "what": "Track where your app ranks for any keyword in the App Store and Google Play, see the top apps, get difficulty and popularity scores, and find keywords an app ranks for with search volume.",
+   "subcategory": "app store",
+   "keyInput": [
+    "keywords",
+    "store",
+    "country",
+    "trackApps",
+    "topN",
+    "includeScores"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "meditation app",
+     "sleep tracker"
+    ],
+    "store": "both",
+    "country": "us",
+    "trackApps": [
+     "571800810",
+     "com.calm.android"
+    ],
+    "topN": 10,
+    "includeScores": true,
+    "keywordIdeasForApps": [
+     "com.calm.android"
+    ],
+    "maxIdeasPerApp": 200
+   },
+   "keyOutput": [
+    "type",
+    "id",
+    "keyword",
+    "store",
+    "country",
+    "language",
+    "checkedAt",
+    "rank"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ranking-row",
+    "usd": 0.001
+   },
+   "role": true,
+   "playbooks": [
+    "app-store-keyword-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/app-store-aso-keyword-scraper"
+  },
+  {
+   "actor": "khadinakbar/apple-app-store-all-in-one-scraper",
+   "title": "Apple App Store Scraper — Apps, Reviews & Charts",
+   "what": "Scrape Apple App Store app details, reviews, keyword search, top charts and developer portfolios in one Actor, using Apple's public iTunes and RSS endpoints.",
+   "subcategory": "app store",
+   "keyInput": [
+    "queries",
+    "mode",
+    "country",
+    "countries",
+    "includeReviews",
+    "maxReviewsPerApp"
+   ],
+   "exampleInput": {
+    "queries": [
+     "https://apps.apple.com/us/app/instagram/id389801252",
+     "notes app"
+    ],
+    "mode": "auto",
+    "country": "us",
+    "countries": [
+     "us",
+     "gb",
+     "de"
+    ],
+    "includeReviews": false,
+    "maxReviewsPerApp": 200,
+    "reviewsSort": "mostRecent"
+   },
+   "keyOutput": [
+    "recordType",
+    "query",
+    "country",
+    "scrapedAt",
+    "appId",
+    "bundleId",
+    "appName",
+    "appUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "app-result",
+    "usd": 0.002
+   },
+   "role": true,
+   "playbooks": [
+    "ecommerce-and-app-makers",
+    "app-store-keyword-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/apple-app-store-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/appstore-reviews-scraper",
+   "title": "App Store Reviews Scraper - iOS & macOS Reviews",
+   "what": "Scrape Apple App Store reviews for any iOS/macOS app across multiple countries in one run.",
+   "subcategory": "app store",
+   "requiredInput": [
+    "appIds"
+   ],
+   "keyInput": [
+    "appIds",
+    "countries",
+    "sortBy",
+    "maxReviewsPerApp",
+    "maxReviews",
+    "ratingFilter"
+   ],
+   "exampleInput": {
+    "appIds": [
+     "324684580"
+    ],
+    "countries": [
+     "us"
+    ],
+    "sortBy": "mostRecent",
+    "maxReviewsPerApp": 1,
+    "maxReviews": 1,
+    "ratingFilter": []
+   },
+   "keyOutput": [
+    "reviewId",
+    "appId",
+    "appName",
+    "developerName",
+    "appStoreRating",
+    "appStoreRatingCount",
+    "country",
+    "rating"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "review-returned",
+    "usd": 0.00015
+   },
+   "role": true,
+   "playbooks": [
+    "review-mining"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/appstore-reviews-scraper"
+  },
+  {
+   "actor": "khadinakbar/playstation-store-scraper",
+   "title": "PlayStation Store Scraper — Games & Prices",
+   "what": "Scrape PlayStation Store games with prices, discounts, platforms, availability and product metadata for catalog research and price tracking.",
+   "subcategory": "playstation store",
+   "keyInput": [
+    "searchTerms",
+    "categories",
+    "startUrls",
+    "storefront",
+    "maxResults",
+    "sortBy",
+    "platform",
+    "freeGamesOnly"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "elden ring"
+    ],
+    "categories": [],
+    "startUrls": [],
+    "storefront": "en-us",
+    "maxResults": 25,
+    "sortBy": "default",
+    "platform": "any",
+    "freeGamesOnly": false
+   },
+   "keyOutput": [
+    "gameId",
+    "title",
+    "productUrl",
+    "storefront",
+    "currentPrice",
+    "currentPriceText",
+    "originalPrice",
+    "originalPriceText",
+    "currency",
+    "discountPercent"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "game-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/playstation-store-scraper"
+  },
+  {
+   "actor": "khadinakbar/scrape-steam-store",
+   "title": "Steam Store Scraper — Games, Prices & Tags",
+   "what": "Scrape Steam games by keyword, top-seller and sale lists, tags or App ID.",
+   "subcategory": "scrape steam store",
+   "keyInput": [
+    "searchQuery",
+    "appIds",
+    "maxResults",
+    "countryCode",
+    "language",
+    "includeDetails"
+   ],
+   "exampleInput": {
+    "searchQuery": "Hades",
+    "appIds": [],
+    "maxResults": 10,
+    "countryCode": "us",
+    "language": "english",
+    "includeDetails": true
+   },
+   "keyOutput": [
+    "appId",
+    "name",
+    "type",
+    "storeUrl",
+    "searchQuery",
+    "countryCode",
+    "language",
+    "isFree",
+    "currency",
+    "priceInitialCents"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "game-scraped",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/scrape-steam-store"
+  }
+ ]
+}

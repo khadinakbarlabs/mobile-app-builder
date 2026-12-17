@@ -17,13 +17,13 @@ Each week, inspect this app's current repository and the first-party error or an
 ## Store and competitor changes
 
 ```text
-Each week, review the named Apple App Store and Google Play competitors using public or already authorized sources. Compare listing copy, screenshots, ratings and bounded review themes with the last saved evidence. Show only meaningful changes, source dates and uncertainties. Propose one original experiment. Do not launch collection with a new cost, contact creators, change listings or publish.
+Each week, compare the named competitors using the publisher's App Store and Google Play Actors or their latest exports. Use the signed-in Apify CLI and the agreed run budget for fresh collection. If the CLI is unavailable, report that fresh evidence is pending. Compare listing copy, ratings, screenshots and bounded review themes against the last matching sample. Propose one original experiment. Keep outreach, listing changes and publication outside this check.
 ```
 
 ## SEO and discovery review
 
 ```text
-Each month, compare the app website's technical crawl, search performance and content priorities against the previous verified report, using only sources I have connected. Separate web SEO from app-store optimization. Flag regressions and one priority improvement, with evidence and a check plan. Do not edit production or buy ads.
+Each month, compare the publisher's Apify SEO crawl and search datasets with the last matching reports. Use my own authorized analytics to assess my site's performance. Use the signed-in Apify CLI and the agreed run budget for new evidence. If the CLI is unavailable, report which data is pending. Flag one priority with a check plan. Keep production edits and ad buys outside this check.
 ```
 
 ## Pre-release check

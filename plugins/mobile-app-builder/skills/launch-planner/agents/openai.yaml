@@ -1,0 +1,5 @@
+interface:
+  display_name: Launch Planner
+  short_description: Prepare an app launch plan with audience, milestones, distributi
+  default_prompt: Use $launch-planner for the relevant app task and return
+    a verified result.

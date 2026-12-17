@@ -1,6 +1,0 @@
-interface:
-  display_name: Guide User Research
-  short_description: 'Plan user interviews, synthesize supplied feedback and test
-    app '
-  default_prompt: Use $guide-user-research for the relevant app task and return a
-    verified result.

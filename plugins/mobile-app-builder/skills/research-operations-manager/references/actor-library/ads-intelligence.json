@@ -1,0 +1,752 @@
+{
+ "category": "ads-intelligence",
+ "title": "Ad libraries",
+ "snapshot": "2026-12-17",
+ "count": 16,
+ "actors": [
+  {
+   "actor": "khadinakbar/tiktok-ads-scraper",
+   "title": "TikTok Ads Scraper — Creative Center Top Ads",
+   "what": "Scrape TikTok Creative Center Top Ads: video URLs, brand, likes, CTR rank, budget level, objective & industry.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "country",
+    "countries",
+    "allCountries",
+    "industry",
+    "industries",
+    "allIndustries",
+    "period",
+    "objective"
+   ],
+   "exampleInput": {
+    "country": "US",
+    "countries": [],
+    "allCountries": false,
+    "industry": "All Industries",
+    "industries": [],
+    "allIndustries": false,
+    "period": "30",
+    "objective": "All Objectives"
+   },
+   "keyOutput": [
+    "ad_id",
+    "brand_name",
+    "brand_source",
+    "advertiser_domain",
+    "landing_page",
+    "ad_title",
+    "video_url",
+    "cover_url",
+    "likes",
+    "ctr_top_percent"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-scraped",
+    "usd": 0.0025
+   },
+   "users30d": 42,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-ads-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-ads-scraper",
+   "title": "Google Ads Scraper — Live Search Sponsored Ads",
+   "what": "Scrape live Google Search sponsored (PPC) ads by keyword, country, city and device: one row per ad with advertiser, ad copy, slot, sitelinks and landing URL, plus a free advertiser share-of-voice summary.",
+   "subcategory": "google ads",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "countryCode",
+    "languageCode",
+    "locationName",
+    "device",
+    "maxAdsPerQuery",
+    "maxPagesPerQuery",
+    "includeBottomAds"
+   ],
+   "exampleInput": {
+    "queries": [
+     "car insurance",
+     "project management software"
+    ],
+    "countryCode": "us",
+    "languageCode": "en",
+    "locationName": "New York,New York,United States",
+    "device": "desktop",
+    "maxAdsPerQuery": 20,
+    "maxPagesPerQuery": 1,
+    "includeBottomAds": true
+   },
+   "keyOutput": [
+    "query",
+    "advertiser",
+    "title",
+    "description",
+    "displayUrl",
+    "finalUrl",
+    "position",
+    "rankInBlock",
+    "sitelinks",
+    "extensions"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-found",
+    "usd": 0.005
+   },
+   "users30d": 28,
+   "playbooks": [
+    "competitor-paid-keywords",
+    "advertiser-leads-by-keyword"
+   ],
+   "leaveEmpty": [
+    "serpApiKey"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-ads-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-ads-library-scraper",
+   "title": "Facebook Ads Library Scraper - Meta Ad Spy",
+   "what": "Scrape public Meta/Facebook Ad Library ads by keyword, Ad Library URL, advertiser page ID or name, or ad ID.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "mode",
+    "searchTerms",
+    "companyPageIds",
+    "companyNames",
+    "adIds",
+    "adUrls"
+   ],
+   "exampleInput": {
+    "mode": "auto",
+    "searchTerms": [
+     "running shoes"
+    ],
+    "companyPageIds": [
+     "33693527731"
+    ],
+    "companyNames": [
+     "lululemon"
+    ],
+    "adIds": [
+     "3557423444566854"
+    ],
+    "adUrls": [
+     "https://www.facebook.com/ads/library"
+    ],
+    "country": "US",
+    "status": "ACTIVE"
+   },
+   "keyOutput": [
+    "adId",
+    "adUrl",
+    "pageId",
+    "pageName",
+    "pageUrl",
+    "pageProfilePictureUrl",
+    "pageLikeCount",
+    "pageCategories"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-scraped",
+    "usd": 0.003
+   },
+   "users30d": 7,
+   "role": true,
+   "playbooks": [
+    "competitor-ad-research",
+    "advertiser-leads-by-keyword"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-ads-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-ads-transparency-scraper",
+   "title": "Google Ads Transparency Scraper: Ads, Copy & Reach",
+   "what": "Export Google Ads Transparency Center ads by domain, brand or advertiser ID: ad copy, images, run dates, countries, EU reach and new-ad alerts.",
+   "subcategory": "google ads transparency",
+   "keyInput": [
+    "searchQuery",
+    "searchType",
+    "domains",
+    "advertiserIds",
+    "advertiserNames",
+    "creativeIds"
+   ],
+   "exampleInput": {
+    "searchQuery": "nike.com",
+    "searchType": "domain",
+    "domains": [],
+    "advertiserIds": [],
+    "advertiserNames": [],
+    "creativeIds": [],
+    "countryCode": "US",
+    "countries": []
+   },
+   "keyOutput": [
+    "advertiser_name",
+    "advertiser_id",
+    "advertiser_domain",
+    "ad_id",
+    "ad_headline",
+    "ad_text",
+    "ad_format",
+    "ad_image_url"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-ad",
+    "usd": 0.003
+   },
+   "users30d": 3,
+   "role": true,
+   "playbooks": [
+    "competitor-ad-research",
+    "advertiser-leads-by-keyword"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-ads-transparency-scraper"
+  },
+  {
+   "actor": "khadinakbar/spyfu-alternative",
+   "title": "SpyFu Alternative: Competitor PPC and SEO Keyword Research",
+   "what": "Find the paid and organic keywords any competitor domain ranks or bids on.",
+   "subcategory": "keywords",
+   "keyInput": [
+    "mode",
+    "target",
+    "targets",
+    "keywords",
+    "competitorChannel",
+    "locationName",
+    "languageCode",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "mode": "paid_keywords",
+    "target": "shopify.com",
+    "targets": [
+     "hubspot.com"
+    ],
+    "keywords": [
+     "shopify"
+    ],
+    "competitorChannel": "both",
+    "locationName": "United States",
+    "languageCode": "en",
+    "maxResults": 10
+   },
+   "keyOutput": [
+    "mode",
+    "target",
+    "keyword",
+    "domain",
+    "locationName",
+    "languageCode",
+    "channel",
+    "searchVolume",
+    "cpcUsd",
+    "competition"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "seo-record",
+    "usd": 0.0035
+   },
+   "users30d": 2,
+   "playbooks": [
+    "competitor-paid-keywords"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/spyfu-alternative"
+  },
+  {
+   "actor": "khadinakbar/linkedin-ads-scraper",
+   "title": "LinkedIn Ads Scraper (Ad Library)",
+   "what": "Scrape LinkedIn Ad Library ads by advertiser, payer, keyword or pasted Ad Library URL.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "searchTerms",
+    "query",
+    "keyword",
+    "searchMode",
+    "countries",
+    "country",
+    "dateOption",
+    "startDate"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "monday",
+     "crm software"
+    ],
+    "searchMode": "accountOwner",
+    "countries": [
+     "US"
+    ],
+    "dateOption": "last-year"
+   },
+   "keyOutput": [
+    "adId",
+    "adUrl",
+    "creativeType",
+    "adFormat",
+    "advertiserName",
+    "payerName",
+    "advertiserLogoUrl",
+    "advertiserLinkedInUrl",
+    "headline",
+    "adCopy"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-found",
+    "usd": 0.0012
+   },
+   "users30d": 1,
+   "playbooks": [
+    "competitor-ad-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-ads-scraper"
+  },
+  {
+   "actor": "khadinakbar/motion-ads-alternative",
+   "title": "Meta Ad Creative Analyzer — Motion Alternative",
+   "what": "Analyze public Meta Ad Library creatives for known advertisers.",
+   "subcategory": "motion ads alternative",
+   "requiredInput": [
+    "advertisers"
+   ],
+   "keyInput": [
+    "advertisers",
+    "country",
+    "activeStatus",
+    "maxAdsPerAdvertiser",
+    "maxPagesPerAdvertiser",
+    "onlyNewConceptsSinceLastRun",
+    "stateKey"
+   ],
+   "exampleInput": {
+    "advertisers": [
+     "129669023798560"
+    ],
+    "country": "US",
+    "activeStatus": "ACTIVE",
+    "maxAdsPerAdvertiser": 30,
+    "maxPagesPerAdvertiser": 5,
+    "onlyNewConceptsSinceLastRun": false,
+    "stateKey": "default"
+   },
+   "keyOutput": [
+    "advertiserName",
+    "previewImageUrl",
+    "hook",
+    "adCount",
+    "activeAdCount",
+    "callsToAction",
+    "mediaMix",
+    "longestObservedRunDays",
+    "landingPageUrls",
+    "sourceAdUrls"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "creative-insight",
+    "usd": 0.012
+   },
+   "users30d": 1,
+   "playbooks": [
+    "competitor-ad-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/motion-ads-alternative"
+  },
+  {
+   "actor": "khadinakbar/snapchat-ads-scraper",
+   "title": "Snapchat Ads Scraper",
+   "what": "Scrape Snapchat ads from the Snap Ads Gallery API and Political Ads Library, with creatives, impressions, targeting and spend.",
+   "subcategory": "snapchat ads",
+   "keyInput": [
+    "mode",
+    "advertiserName",
+    "advertiserNames",
+    "countries",
+    "status",
+    "startDate"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "advertiserName": "Nike",
+    "countries": [],
+    "status": "ANY",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "creatorName": "kyliejenner",
+    "politicalYears": [
+     "2025"
+    ]
+   },
+   "keyOutput": [
+    "source",
+    "id",
+    "name",
+    "advertiserName",
+    "payingAdvertiserName",
+    "adAccountName",
+    "profileName",
+    "creatorName"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-scraped",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/snapchat-ads-scraper"
+  },
+  {
+   "actor": "khadinakbar/finn-listings-scraper",
+   "title": "FINN.no Scraper: Homes, Cars, Jobs & Torget Ads",
+   "what": "Scrape FINN.no homes for sale and rent, cars, boats, motorcycles, jobs and Torget ads by section, place or link: price, area, rooms, cars data, salary, map position, photos.",
+   "subcategory": "finn listings",
+   "keyInput": [
+    "section",
+    "location",
+    "searchText",
+    "startUrls",
+    "minPrice",
+    "maxPrice",
+    "minArea",
+    "maxArea"
+   ],
+   "exampleInput": {
+    "section": "homes-for-sale",
+    "location": "Oslo"
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "section",
+    "title",
+    "price",
+    "currency",
+    "priceTotal",
+    "sharedCostMonthly",
+    "location",
+    "latitude"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing",
+    "usd": 0.0007
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/finn-listings-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-redirect-link-resolver",
+   "title": "URL Unshortener & Google Redirect Link Resolver",
+   "what": "Resolve any list of links to their real final address: short links (bit.ly, t.co and more), redirects, Google search links, Google ad links and Google News article links.",
+   "subcategory": "google redirect link",
+   "requiredInput": [
+    "links"
+   ],
+   "keyInput": [
+    "links",
+    "maxRedirects",
+    "followDecodedLinks"
+   ],
+   "exampleInput": {
+    "links": [
+     "https://youtu.be/dQw4w9WgXcQ",
+     "https://www.google.com/url",
+     "http://github.com"
+    ],
+    "maxRedirects": 10,
+    "followDecodedLinks": true
+   },
+   "keyOutput": [
+    "id",
+    "originalUrl",
+    "requestedUrl",
+    "linkType",
+    "status",
+    "finalUrl",
+    "finalDomain",
+    "finalStatusCode",
+    "decodedUrl",
+    "redirectCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "link-resolved",
+    "usd": 0.0006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-redirect-link-resolver"
+  },
+  {
+   "actor": "khadinakbar/kijiji-listings-scraper",
+   "title": "Kijiji Scraper: Canada Ads, Cars & Rentals",
+   "what": "Scrape Kijiji.ca ads by keyword, place, category or link: price, description, city with map position, photos, seller type, car and rental details.",
+   "subcategory": "kijiji listings",
+   "keyInput": [
+    "searchTerms",
+    "location",
+    "category",
+    "searchUrls",
+    "maxItems",
+    "includeDetails",
+    "onlyNewAds",
+    "minPrice"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "iphone"
+    ],
+    "category": "all",
+    "maxItems": 100,
+    "includeDetails": false,
+    "onlyNewAds": false
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "description",
+    "price",
+    "priceType",
+    "originalPrice",
+    "priceDrop",
+    "currency",
+    "categoryId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing-scraped",
+    "usd": 0.0004
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/kijiji-listings-scraper"
+  },
+  {
+   "actor": "khadinakbar/meta-ad-library-scraper",
+   "title": "Meta Ad Library Scraper — Ad Creatives, Spend & Targeting",
+   "what": "Extract Facebook and Instagram ad creatives, spend ranges, impressions, targeting data and landing pages from Meta Ad Library.",
+   "subcategory": "ads library",
+   "keyInput": [
+    "searchQueries",
+    "advertiserNames",
+    "advertiserPageIds",
+    "startUrls",
+    "adId",
+    "countries"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "running shoes"
+    ],
+    "countries": [
+     "US"
+    ],
+    "adStatus": "ALL",
+    "adType": "ALL"
+   },
+   "keyOutput": [
+    "ad_id",
+    "page_id",
+    "page_name",
+    "page_url",
+    "page_like_count",
+    "page_categories",
+    "ad_creative_body",
+    "ad_creative_link_title"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-result",
+    "usd": 0.001
+   },
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/meta-ad-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-ads-library-scraper",
+   "title": "Pinterest Ads Library Scraper - EU Ad Repository",
+   "what": "Scrape the Pinterest Ads Library (EU, Norway, Brazil, Turkey): advertiser names, creatives, targeting, numeric reach and run dates.",
+   "subcategory": "ads library",
+   "keyInput": [
+    "countries",
+    "startDate",
+    "endDate",
+    "advertiserNames",
+    "adIds",
+    "category"
+   ],
+   "exampleInput": {
+    "countries": [
+     "FR",
+     "DE"
+    ],
+    "advertiserNames": [],
+    "category": "ALL",
+    "gender": "ALL",
+    "age": "ALL"
+   },
+   "keyOutput": [
+    "adId",
+    "repositoryUrl",
+    "country",
+    "matchedCountries",
+    "advertiserName",
+    "advertiserNames",
+    "title",
+    "creativeText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-scraped",
+    "usd": 0.00012
+   },
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-ads-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/seznam-search-scraper",
+   "title": "Seznam Search Scraper: Czech Web Results & Ads",
+   "what": "Scrape Seznam.cz Czech search results: rank, title, link, snippet, date, ads and related searches, plus local business listings with phone.",
+   "subcategory": "seznam search",
+   "requiredInput": [
+    "keywords"
+   ],
+   "keyInput": [
+    "keywords",
+    "maxResultsPerKeyword",
+    "includeAds",
+    "includeBusinessBoxes"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "instalatér praha"
+    ],
+    "maxResultsPerKeyword": 10,
+    "includeAds": true,
+    "includeBusinessBoxes": true
+   },
+   "keyOutput": [
+    "rowType",
+    "id",
+    "keyword",
+    "position",
+    "page",
+    "title",
+    "url",
+    "domain",
+    "displayedUrl",
+    "snippet"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.0008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/seznam-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-ads-library-scraper",
+   "title": "TikTok Ads Library Scraper",
+   "what": "Search TikTok's public Ads Library by advertiser, keyword, business ID or copied library URL for EU/EEA competitor ad research.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "libraryUrl",
+    "country",
+    "searchQuery",
+    "searchType",
+    "advertiserBusinessId",
+    "dateFrom"
+   ],
+   "exampleInput": {
+    "libraryUrl": "https://library.tiktok.com/ads",
+    "country": "ALL",
+    "searchQuery": "adidas",
+    "searchType": "keyword",
+    "advertiserBusinessId": "6885261436319171329",
+    "dateFrom": "2026-01-01",
+    "dateTo": "2026-03-31",
+    "maxResults": 5
+   },
+   "keyOutput": [
+    "adId",
+    "adDetailUrl",
+    "libraryUrl",
+    "country",
+    "searchQuery",
+    "advertiserName",
+    "advertiserBusinessId",
+    "advertiserRegistryLocation"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "ad-scraped",
+    "usd": 0.0009
+   },
+   "role": true,
+   "playbooks": [
+    "competitor-ad-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-ads-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/willhaben-listings-scraper",
+   "title": "Willhaben.at Scraper: Real Estate, Cars, Jobs & Ads",
+   "what": "Scrape willhaben.at apartments, houses, land, cars, motorbikes, jobs and marketplace ads by Austrian state or link: price, m², rooms, place, map position, photos, car data.",
+   "subcategory": "willhaben listings",
+   "keyInput": [
+    "section",
+    "region",
+    "startUrls",
+    "titleWords",
+    "minPrice",
+    "maxPrice",
+    "minArea",
+    "maxArea"
+   ],
+   "exampleInput": {
+    "section": "apartments-rent",
+    "region": "wien"
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "section",
+    "title",
+    "price",
+    "priceText",
+    "oldPrice",
+    "currency",
+    "description",
+    "location"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing",
+    "usd": 0.0007
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/willhaben-listings-scraper"
+  }
+ ]
+}

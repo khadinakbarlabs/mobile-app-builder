@@ -1,0 +1,2538 @@
+{
+ "category": "jobs-hiring",
+ "title": "Jobs and hiring",
+ "snapshot": "2026-12-17",
+ "count": 54,
+ "actors": [
+  {
+   "actor": "khadinakbar/google-jobs-scraper",
+   "title": "Google Jobs Scraper — Salary, Apply Links & MCP-Ready",
+   "what": "Fast Google Jobs scraper: job title, company, location, parsed salary and currency, apply links, posting date.",
+   "subcategory": "google jobs",
+   "keyInput": [
+    "searchQueries",
+    "startUrls",
+    "maxResults",
+    "datePosted",
+    "employmentType",
+    "remoteOnly"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "software engineer New York"
+    ],
+    "startUrls": [],
+    "maxResults": 3,
+    "datePosted": "any",
+    "employmentType": "any",
+    "remoteOnly": false
+   },
+   "keyOutput": [
+    "job_title",
+    "company_name",
+    "location",
+    "is_remote",
+    "employment_type",
+    "salary_range",
+    "salary_min",
+    "salary_max",
+    "salary_period",
+    "date_posted"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-result",
+    "usd": 0.003
+   },
+   "users30d": 58,
+   "playbooks": [
+    "hiring-signal-leads",
+    "job-search-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/foundit-jobs-scraper",
+   "title": "Foundit (Monster India) Jobs Scraper: Salary, Skills, Monitor",
+   "what": "Scrape public Foundit (formerly Monster India) jobs in India, Singapore, Malaysia and Indonesia.",
+   "subcategory": "foundit jobs",
+   "keyInput": [
+    "keywords",
+    "location",
+    "keywordList",
+    "locationList",
+    "country",
+    "maxResults",
+    "postedWithinDays",
+    "sortBy"
+   ],
+   "exampleInput": {
+    "keywords": "data engineer",
+    "location": "Bengaluru",
+    "keywordList": [],
+    "locationList": [],
+    "country": "india",
+    "maxResults": 20,
+    "postedWithinDays": "7",
+    "sortBy": "date"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "location",
+    "country",
+    "salaryText",
+    "salaryCurrency",
+    "salaryMin",
+    "salaryMax",
+    "salaryPeriod"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.0025
+   },
+   "users30d": 40,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/foundit-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/jobs-scraper",
+   "title": "Jobs Scraper: Indeed, LinkedIn & Glassdoor Jobs API",
+   "what": "Search Indeed, LinkedIn and Glassdoor in one run.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "platforms",
+    "maxResults",
+    "jobType",
+    "isRemote",
+    "hoursOld",
+    "deduplicate"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "United States",
+    "platforms": [
+     "indeed",
+     "linkedin",
+     "glassdoor"
+    ],
+    "maxResults": 50,
+    "jobType": "all",
+    "isRemote": false,
+    "hoursOld": 0,
+    "deduplicate": true
+   },
+   "keyOutput": [
+    "job_title",
+    "company_name",
+    "location",
+    "is_remote",
+    "salary_min",
+    "salary_max",
+    "salary_currency",
+    "salary_period",
+    "salary_range",
+    "job_type"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-result",
+    "usd": 0.004
+   },
+   "users30d": 23,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/visa-sponsored-jobs-scraper",
+   "title": "Visa Sponsorship Jobs Scraper: Relocation Jobs",
+   "what": "Find visa-sponsored jobs abroad from a relocation job board, Japan Dev, about 50 employer career boards and a public job search.",
+   "subcategory": "visa sponsored jobs",
+   "keyInput": [
+    "searchQuery",
+    "country",
+    "role",
+    "experienceLevel",
+    "postedSince",
+    "maxResults",
+    "includeJobDetails",
+    "persistJobSnapshots"
+   ],
+   "exampleInput": {
+    "searchQuery": "backend",
+    "country": "all",
+    "role": "all",
+    "experienceLevel": "all",
+    "postedSince": "any",
+    "maxResults": 50,
+    "includeJobDetails": true,
+    "persistJobSnapshots": false
+   },
+   "keyOutput": [
+    "jobUrl",
+    "jobId",
+    "title",
+    "company",
+    "companyLogo",
+    "companyWebsite",
+    "companyAbout",
+    "country",
+    "city",
+    "role"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.003
+   },
+   "users30d": 15,
+   "playbooks": [
+    "job-search-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/visa-sponsored-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-jobs-scraper",
+   "title": "LinkedIn Jobs Scraper: Search Jobs, Pay & Skills, No Login",
+   "what": "Search LinkedIn jobs by keyword and place without logging in.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "searchQueries",
+    "locations",
+    "startUrls",
+    "jobIds",
+    "maxResults",
+    "datePosted",
+    "postedWithinHours",
+    "jobType"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "software engineer",
+     "data analyst"
+    ],
+    "locations": [
+     "United States"
+    ],
+    "startUrls": [],
+    "maxResults": 25,
+    "datePosted": "any"
+   },
+   "keyOutput": [
+    "job_id",
+    "job_title",
+    "company_name",
+    "company_url",
+    "location",
+    "work_type",
+    "work_type_source",
+    "employment_type",
+    "seniority_level",
+    "industries"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.0006
+   },
+   "users30d": 8,
+   "playbooks": [
+    "funding-and-news-signals",
+    "hiring-signal-leads",
+    "job-search-shortlist",
+    "job-market-and-salary-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/monster-jobs-scraper",
+   "title": "Monster Jobs Scraper",
+   "what": "Scrape Monster.com jobs by keyword and location with salary, company, location, posted date, description and apply URL.",
+   "subcategory": "monster jobs",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "maxResults",
+    "remote",
+    "jobAgeDays",
+    "newSince",
+    "enrichDetails",
+    "startUrls"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "New York, NY",
+    "maxResults": 1,
+    "remote": "any",
+    "enrichDetails": false
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "company",
+    "companyUrl",
+    "location",
+    "city",
+    "state",
+    "country",
+    "isRemote",
+    "salaryText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.005
+   },
+   "users30d": 7,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/monster-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/hh-ru-jobs-scraper",
+   "title": "HH.RU Jobs Scraper — Russian Hiring Intelligence",
+   "what": "Scrape HH.RU (HeadHunter) jobs with full details: salary, employer rating, metro, remote work, skills.",
+   "subcategory": "hh ru jobs",
+   "keyInput": [
+    "searchQuery",
+    "searchQueries",
+    "startUrls",
+    "vacancyUrls",
+    "areaIds",
+    "experience",
+    "employmentType",
+    "scheduleType"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "searchQueries": [],
+    "startUrls": [],
+    "vacancyUrls": [],
+    "areaIds": [
+     "1"
+    ],
+    "experience": "any",
+    "employmentType": "any",
+    "scheduleType": "any"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyId",
+    "companyUrl",
+    "companySiteUrl",
+    "companyTrusted",
+    "companyAccreditedIT",
+    "companyRating",
+    "companyReviewsCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/hh-ru-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/apec-jobs-scraper",
+   "title": "APEC Jobs Scraper",
+   "what": "Scrape APEC.fr French executive (cadre) job postings by keyword, département/city or pasted APEC search URL: title, company, salary range, location, contract type, remote work and apply URL.",
+   "subcategory": "apec jobs",
+   "keyInput": [
+    "searchQuery",
+    "locations",
+    "startUrls",
+    "offerUrls",
+    "maxResults",
+    "sortBy",
+    "includeDetails",
+    "newJobsOnly"
+   ],
+   "exampleInput": {
+    "searchQuery": "data scientist",
+    "locations": [],
+    "startUrls": [],
+    "offerUrls": [],
+    "maxResults": 1,
+    "sortBy": "date_desc",
+    "includeDetails": false,
+    "newJobsOnly": false
+   },
+   "keyOutput": [
+    "jobId",
+    "offerNumber",
+    "title",
+    "company",
+    "isConfidential",
+    "location",
+    "department",
+    "latitude",
+    "longitude",
+    "salaryText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0018
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/apec-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/wellfound-jobs-scraper",
+   "title": "Wellfound Jobs Scraper - Startup Jobs, Pay & Company Data",
+   "what": "Scrape Wellfound startup jobs with salary, equity, remote status, skills, company data and apply URLs.",
+   "subcategory": "wellfound jobs",
+   "keyInput": [
+    "role",
+    "location",
+    "remoteOnly",
+    "startUrls",
+    "companyUrls",
+    "maxItems",
+    "newJobsOnly",
+    "minSalary"
+   ],
+   "exampleInput": {
+    "role": "software engineer",
+    "location": "new york",
+    "remoteOnly": true,
+    "startUrls": [],
+    "companyUrls": [],
+    "maxItems": 10,
+    "newJobsOnly": false,
+    "minSalary": 100000
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "jobUrl",
+    "applyUrl",
+    "companyId",
+    "companyName",
+    "companySlug",
+    "companyUrl",
+    "companyWebsite",
+    "companySize"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.00095
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/wellfound-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/career-site-job-scraper",
+   "title": "Career Site Jobs Scraper (12 hiring systems, new-only mode)",
+   "what": "Scrape live jobs from company career pages or company names.",
+   "subcategory": "career site job",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "maxResultsPerSite",
+    "enrichDescriptions",
+    "descriptionFormat"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://boards.greenhouse.io/stripe",
+     "https://jobs.ashbyhq.com/posthog"
+    ],
+    "maxResultsPerSite": 200,
+    "enrichDescriptions": true,
+    "descriptionFormat": "text"
+   },
+   "keyOutput": [
+    "jobTitle",
+    "company",
+    "department",
+    "team",
+    "location",
+    "additionalLocations",
+    "isRemote",
+    "employmentType",
+    "salaryText",
+    "description"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/career-site-job-scraper"
+  },
+  {
+   "actor": "khadinakbar/dice-com-jobs-scraper",
+   "title": "Dice.com Jobs Scraper — Tech Jobs, Pay & Skills",
+   "what": "Search public Dice.com tech jobs by role, city or remote.",
+   "subcategory": "dice com jobs",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "locations",
+    "radiusMiles",
+    "startUrls",
+    "maxResults",
+    "postedWithin",
+    "workplaceTypes"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "Remote",
+    "locations": [],
+    "radiusMiles": 30,
+    "startUrls": [],
+    "maxResults": 10,
+    "postedWithin": "any",
+    "workplaceTypes": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyUrl",
+    "companyProfileUrl",
+    "companyLogoUrl",
+    "location",
+    "city",
+    "state",
+    "country"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.001
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dice-com-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/glassdoor-scraper",
+   "title": "Glassdoor Salary & Interview Scraper",
+   "what": "Scrape public Glassdoor jobs, reviews, company profiles and salary pages for recruiting, employer research, salary benchmarking and HR analytics.",
+   "subcategory": "glassdoor",
+   "keyInput": [
+    "companyNames",
+    "startUrls",
+    "employerIds",
+    "includeInterviews",
+    "includeSalaries",
+    "includeSalaryEstimates",
+    "jobTitles",
+    "useEmployerInterviewTitles"
+   ],
+   "exampleInput": {
+    "companyNames": [
+     "Apify"
+    ],
+    "startUrls": [],
+    "employerIds": [],
+    "includeInterviews": true,
+    "includeSalaries": false,
+    "includeSalaryEstimates": false,
+    "jobTitles": [],
+    "useEmployerInterviewTitles": false
+   },
+   "keyOutput": [
+    "recordType",
+    "interviewId",
+    "employerId",
+    "companyName",
+    "companyRating",
+    "jobTitle",
+    "jobTitleId",
+    "searchedTitle",
+    "location",
+    "interviewDate"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "playbooks": [
+    "job-market-and-salary-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/glassdoor-scraper"
+  },
+  {
+   "actor": "khadinakbar/indeed-job-scraper",
+   "title": "Indeed Job Scraper — Salaries, Remote & Full Details",
+   "what": "Scrape Indeed.com job listings by keyword or URL.",
+   "subcategory": "indeed",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "startUrls",
+    "maxResults",
+    "includeFullDescription",
+    "country",
+    "datePosted",
+    "jobType"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "Austin, TX",
+    "maxResults": 50,
+    "includeFullDescription": false,
+    "country": "www",
+    "datePosted": "any",
+    "jobType": "all"
+   },
+   "keyOutput": [
+    "job_id",
+    "job_title",
+    "company_name",
+    "company_rating",
+    "location",
+    "is_remote",
+    "work_type",
+    "job_type",
+    "salary_min",
+    "salary_max"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-result",
+    "usd": 0.0008
+   },
+   "users30d": 1,
+   "playbooks": [
+    "hiring-signal-leads",
+    "job-search-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/indeed-job-scraper"
+  },
+  {
+   "actor": "khadinakbar/stepstone-jobs-scraper",
+   "title": "StepStone and IrishJobs Jobs Scraper",
+   "what": "Scrape StepStone.de job postings by keyword and German city or region, with title, company, location, remote option, employment type, posting date, full description and apply link.",
+   "subcategory": "stepstone jobs",
+   "keyInput": [
+    "keyword",
+    "location",
+    "country",
+    "startUrls",
+    "postedWithin",
+    "workFromHomeOnly",
+    "radiusKm",
+    "sortBy"
+   ],
+   "exampleInput": {
+    "keyword": "data engineer",
+    "location": "Berlin",
+    "country": "de",
+    "postedWithin": "any",
+    "workFromHomeOnly": false,
+    "radiusKm": 0,
+    "sortBy": "relevance"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "company",
+    "companyLogo",
+    "companyUrl",
+    "location",
+    "region",
+    "latitude",
+    "longitude",
+    "workFromHome"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.003
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/stepstone-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/apna-jobs-scraper",
+   "title": "Apna Jobs Scraper - India Job Listings & Salaries",
+   "what": "Scrape Apna.co jobs across India by role and city, every city, or pasted links.",
+   "subcategory": "apna jobs",
+   "keyInput": [
+    "keywords",
+    "cities",
+    "allCities",
+    "startUrls",
+    "maxResults",
+    "includeJobDetails",
+    "postedWithinDays",
+    "workMode"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "sales executive"
+    ],
+    "cities": [
+     "Delhi"
+    ],
+    "allCities": false,
+    "maxResults": 20,
+    "includeJobDetails": true
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "company",
+    "companyId",
+    "companyLogoUrl",
+    "salaryMin",
+    "salaryMax",
+    "salaryCurrency",
+    "salaryPeriod"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0007
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/apna-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/ashby-jobs-scraper",
+   "title": "Ashby Jobs Scraper",
+   "what": "Read public Ashby job boards: real company names, pay as numbers, city and country, remote and pay filters, plus company-name lookup.",
+   "subcategory": "ashby jobs",
+   "keyInput": [
+    "boardTokens",
+    "companies",
+    "maxResultsPerBoard",
+    "titleIncludes",
+    "locationIncludes",
+    "departmentIncludes",
+    "remoteOnly",
+    "workplaceType"
+   ],
+   "exampleInput": {
+    "boardTokens": [
+     "ramp",
+     "supabase"
+    ],
+    "companies": [
+     "Ramp",
+     "perplexity.ai"
+    ],
+    "maxResultsPerBoard": 100,
+    "titleIncludes": "engineer",
+    "locationIncludes": "remote",
+    "departmentIncludes": "engineering",
+    "remoteOnly": false,
+    "workplaceType": "Remote"
+   },
+   "keyOutput": [
+    "jobId",
+    "companyName",
+    "boardToken",
+    "title",
+    "location",
+    "secondaryLocations",
+    "department",
+    "team",
+    "employmentType",
+    "workplaceType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-returned",
+    "usd": 0.0012
+   },
+   "playbooks": [
+    "ats-board-job-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ashby-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/ats-jobs-scraper",
+   "title": "ATS Jobs Scraper with Salary Data",
+   "what": "Scrape jobs with structured pay (min, max, currency, period), workplace type and a per-company board report from Greenhouse, Lever (US and EU), Ashby, Workday, SmartRecruiters, Recruitee, Workable and Personio.",
+   "subcategory": "ats jobs",
+   "requiredInput": [
+    "companies"
+   ],
+   "keyInput": [
+    "companies",
+    "maxJobsPerCompany",
+    "maxTotalJobs",
+    "titleIncludes",
+    "locationIncludes",
+    "departmentIncludes",
+    "employmentTypeIncludes",
+    "remoteOnly"
+   ],
+   "exampleInput": {
+    "companies": [
+     "stripe"
+    ],
+    "maxJobsPerCompany": 3,
+    "maxTotalJobs": 25,
+    "titleIncludes": "engineer",
+    "locationIncludes": "remote",
+    "departmentIncludes": "engineering",
+    "employmentTypeIncludes": "full-time",
+    "remoteOnly": false
+   },
+   "keyOutput": [
+    "jobId",
+    "jobTitle",
+    "companyName",
+    "department",
+    "team",
+    "location",
+    "additionalLocations",
+    "isRemote",
+    "employmentType",
+    "salaryText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ats-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/bayt-jobs-scraper",
+   "title": "Bayt Jobs Data Scraper for MENA Listings",
+   "what": "Search Bayt job listings by keyword, market, category, or public URL.",
+   "subcategory": "bayt jobs",
+   "keyInput": [
+    "searchQuery",
+    "country",
+    "location",
+    "jobCategory",
+    "startUrls",
+    "maxResults",
+    "includeDetails",
+    "extractContacts"
+   ],
+   "exampleInput": {
+    "searchQuery": "accountant",
+    "country": "uae",
+    "location": "dubai",
+    "jobCategory": "accounting",
+    "startUrls": [],
+    "maxResults": 50,
+    "includeDetails": false,
+    "extractContacts": true
+   },
+   "keyOutput": [
+    "jobId",
+    "jobTitle",
+    "companyName",
+    "companyUrl",
+    "companyLogoUrl",
+    "location",
+    "city",
+    "country",
+    "isRemote",
+    "snippet"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/bayt-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/builtin-jobs-scraper",
+   "title": "Built In Jobs Scraper - Tech Jobs & Company Profiles",
+   "what": "Scrape Built In tech job ads across the US and its 8 city sites: title, company, salary range, level, workplace, skills, full job text and benefits.",
+   "subcategory": "builtin jobs",
+   "keyInput": [
+    "mode",
+    "keywords",
+    "locations",
+    "category",
+    "experienceLevel",
+    "workplace",
+    "postedWithinDays",
+    "startUrls"
+   ],
+   "exampleInput": {
+    "mode": "jobs",
+    "keywords": [
+     "software engineer"
+    ],
+    "locations": [
+     "remote"
+    ]
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "company",
+    "companyUrl",
+    "companyLogo",
+    "workplaceType",
+    "isRemote",
+    "location",
+    "locations"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.00095
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/builtin-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/bundesagentur-job-scraper",
+   "title": "Arbeitsagentur Jobs Scraper: Germany Jobs & Apprenticeships",
+   "what": "Scrape German jobs and apprenticeships from the official Arbeitsagentur Jobsuche: 15+ filters, contacts printed in ads, only-new alerts and pay.",
+   "subcategory": "bundesagentur job",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "radiusKm",
+    "searchQueries",
+    "locations",
+    "federalState",
+    "additionalSearches",
+    "searchUrls"
+   ],
+   "exampleInput": {
+    "searchQuery": "Softwareentwickler",
+    "location": "Berlin",
+    "radiusKm": 25,
+    "searchQueries": [],
+    "locations": [],
+    "federalState": "bavaria",
+    "additionalSearches": [],
+    "searchUrls": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "location",
+    "postalCode",
+    "region",
+    "employmentOfferType",
+    "contractDuration",
+    "workTime",
+    "remotePossible"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/bundesagentur-job-scraper"
+  },
+  {
+   "actor": "khadinakbar/computrabajo-jobs-scraper",
+   "title": "Computrabajo Jobs Scraper: Salaries & Companies",
+   "what": "Scrape Computrabajo job ads in 19 Latin American countries: title, company and rating, city, salary as numbers, contract, schedule, full job text, education, experience and keywords.",
+   "subcategory": "computrabajo jobs",
+   "keyInput": [
+    "country",
+    "keyword",
+    "location",
+    "searchUrls",
+    "maxItems",
+    "sortBy",
+    "postedWithinDays",
+    "includeJobDetails"
+   ],
+   "exampleInput": {
+    "country": "co",
+    "keyword": "desarrollador",
+    "maxItems": 20,
+    "sortBy": "newest",
+    "includeJobDetails": true
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "company",
+    "companyId",
+    "companyUrl",
+    "companyRating",
+    "companyReviewCount",
+    "companyVerified",
+    "confidentialCompany"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0009
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/computrabajo-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/efinancialcareers-jobs-scraper",
+   "title": "eFinancialCareers Jobs Scraper",
+   "what": "Scrape eFinancialCareers finance, banking and fintech jobs by keyword, location, sector, seniority, salary and date.",
+   "subcategory": "efinancialcareers jobs",
+   "keyInput": [
+    "keywords",
+    "location",
+    "countryCode",
+    "radiusKm",
+    "startUrls",
+    "maxResults",
+    "postedWithin",
+    "sectors"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "risk analyst"
+    ],
+    "location": "London",
+    "radiusKm": 50,
+    "maxResults": 100,
+    "postedWithin": "any"
+   },
+   "keyOutput": [
+    "id",
+    "jobId",
+    "url",
+    "title",
+    "normalizedTitle",
+    "companyName",
+    "companyFullName",
+    "locationText",
+    "city",
+    "state"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0009
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/efinancialcareers-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/fiverr-gigs-scraper",
+   "title": "Fiverr Scraper: Gigs, Prices, Sellers & Reviews",
+   "what": "Collect Fiverr gigs with prices, packages, delivery times, ratings and reviews, plus seller profiles.",
+   "subcategory": "reviews",
+   "keyInput": [
+    "searchQueries",
+    "startUrls",
+    "catalogType",
+    "maxItems",
+    "maxItemsPerSearch",
+    "sortBy",
+    "includeGigDetails",
+    "includeSellerProfiles"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "logo design"
+    ],
+    "catalogType": "none",
+    "maxItems": 20,
+    "maxItemsPerSearch": 240,
+    "sortBy": "best_selling",
+    "includeGigDetails": false,
+    "includeSellerProfiles": false
+   },
+   "keyOutput": [
+    "type",
+    "id",
+    "url",
+    "title",
+    "priceFrom",
+    "deliveryDays",
+    "rating",
+    "reviewsCount",
+    "sellerUsername",
+    "sellerName"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "gig-listed",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/fiverr-gigs-scraper"
+  },
+  {
+   "actor": "khadinakbar/francetravail-jobs-scraper",
+   "title": "France Travail Scraper: French Jobs & Salaries",
+   "what": "Scrape France Travail (Pôle emploi) job offers: full text, salary as numbers, contract, hours, skills, ROME job code, company and map point.",
+   "subcategory": "francetravail jobs",
+   "keyInput": [
+    "locations",
+    "radiusKm",
+    "keywords",
+    "keywordMatch",
+    "jobFields",
+    "romeCodes",
+    "contractTypes",
+    "minContractMonths"
+   ],
+   "exampleInput": {
+    "locations": [
+     "Rhône"
+    ],
+    "radiusKm": 10,
+    "keywordMatch": "title"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "jobUrl",
+    "companyName",
+    "offerSource",
+    "isPartnerOffer",
+    "location",
+    "city",
+    "postalCode",
+    "departmentCode"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/francetravail-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/freelancer-projects-scraper",
+   "title": "Freelancer.com Scraper: Projects & Freelancers",
+   "what": "Collect Freelancer.com projects and freelancers: budgets in US dollars, bids, skills, client country and rating, or freelancer rates, ratings, reviews.",
+   "subcategory": "freelancer projects",
+   "keyInput": [
+    "mode",
+    "searchQueries",
+    "skills",
+    "startUrls",
+    "projectStatus",
+    "projectType",
+    "minBudgetUsd",
+    "maxBudgetUsd"
+   ],
+   "exampleInput": {
+    "mode": "projects",
+    "searchQueries": [
+     "python"
+    ],
+    "projectStatus": "open",
+    "projectType": "all"
+   },
+   "keyOutput": [
+    "type",
+    "id",
+    "url",
+    "title",
+    "description",
+    "status",
+    "projectType",
+    "currency",
+    "budgetMin",
+    "budgetMax"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "project-scraped",
+    "usd": 9e-05
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/freelancer-projects-scraper"
+  },
+  {
+   "actor": "khadinakbar/glassdoor-jobs-scraper",
+   "title": "Glassdoor Jobs Scraper",
+   "what": "Scrape Glassdoor jobs fast over plain HTTP: salary and its source, employer rating, skills, easy-apply, remote and 10+ filters.",
+   "subcategory": "glassdoor jobs",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "country",
+    "maxResults",
+    "daysOld",
+    "includeNoSalaryJobs",
+    "deduplicate"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "New York, NY",
+    "country": "US",
+    "maxResults": 50,
+    "daysOld": 7,
+    "includeNoSalaryJobs": true,
+    "deduplicate": true
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyRating",
+    "location",
+    "remoteType",
+    "employmentType",
+    "easyApply",
+    "salaryText",
+    "salaryMin"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "playbooks": [
+    "job-market-and-salary-research"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/glassdoor-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/greenhouse-jobs-scraper",
+   "title": "Greenhouse Jobs Scraper",
+   "what": "Get public Greenhouse job postings with pay ranges, deadlines, remote flag and apply links.",
+   "subcategory": "greenhouse jobs",
+   "keyInput": [
+    "companies",
+    "boardTokens",
+    "maxResultsPerBoard",
+    "titleIncludes",
+    "locationIncludes",
+    "departmentIncludes",
+    "postedAfter",
+    "updatedAfter"
+   ],
+   "exampleInput": {
+    "companies": [
+     "Stripe",
+     "Airbnb"
+    ],
+    "boardTokens": [],
+    "maxResultsPerBoard": 10,
+    "titleIncludes": "engineer",
+    "locationIncludes": "remote",
+    "departmentIncludes": "engineering",
+    "postedAfter": "last 7 days",
+    "updatedAfter": "last 3 days"
+   },
+   "keyOutput": [
+    "jobId",
+    "internalJobId",
+    "companyName",
+    "boardToken",
+    "title",
+    "location",
+    "isRemote",
+    "departmentNames",
+    "officeNames",
+    "officeLocations"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-returned",
+    "usd": 0.0015
+   },
+   "playbooks": [
+    "ats-board-job-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/greenhouse-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/gulftalent-job-scraper",
+   "title": "GulfTalent Job Scraper — Hiring Signals",
+   "what": "Search public GulfTalent jobs across six Gulf markets or scrape direct search URLs.",
+   "subcategory": "gulftalent job",
+   "keyInput": [
+    "searchUrls",
+    "keyword",
+    "maxResults",
+    "maxPages",
+    "countries",
+    "city",
+    "category",
+    "employmentType"
+   ],
+   "exampleInput": {
+    "searchUrls": [],
+    "keyword": "software engineer",
+    "maxResults": 1,
+    "maxPages": 0,
+    "countries": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyUrl",
+    "location",
+    "country",
+    "salaryText",
+    "salaryCurrency",
+    "salaryMin",
+    "salaryMax"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0018
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/gulftalent-job-scraper"
+  },
+  {
+   "actor": "khadinakbar/gupy-jobs-scraper",
+   "title": "Gupy Jobs Scraper",
+   "what": "Scrape public Gupy Brazil job listings from company career pages (*.gupy.io) and the employability portal JSON API.",
+   "subcategory": "gupy jobs",
+   "keyInput": [
+    "searchKeywords",
+    "companyNames",
+    "careerPageUrls",
+    "maxResults",
+    "state",
+    "city",
+    "workplaceType",
+    "remoteOnly"
+   ],
+   "exampleInput": {
+    "searchKeywords": [
+     "desenvolvedor"
+    ],
+    "companyNames": [],
+    "careerPageUrls": [],
+    "maxResults": 25,
+    "state": "SP",
+    "city": "Campinas",
+    "workplaceType": "any",
+    "remoteOnly": false
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyId",
+    "careerPageId",
+    "careerPageSubdomain",
+    "location",
+    "city",
+    "state",
+    "country"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/gupy-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/handshake-jobs-scraper",
+   "title": "Handshake Jobs Scraper: Public Job Listings",
+   "what": "Extract anonymous public Handshake job listings from public search or direct job URLs.",
+   "subcategory": "handshake jobs",
+   "keyInput": [
+    "locations",
+    "roles",
+    "searchUrls",
+    "jobUrls",
+    "maxItems",
+    "includeDescriptions",
+    "onlyNew",
+    "titleIncludes"
+   ],
+   "exampleInput": {
+    "locations": [
+     "austin-tx"
+    ],
+    "roles": [
+     "software-engineering"
+    ],
+    "searchUrls": [],
+    "jobUrls": [],
+    "maxItems": 10,
+    "includeDescriptions": true,
+    "onlyNew": false
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "employerCareersDomain",
+    "location",
+    "isRemote",
+    "employmentType",
+    "roleGroups",
+    "salaryMin",
+    "salaryMax"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/handshake-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/hellowork-jobs-scraper",
+   "title": "HelloWork Jobs Scraper — France Hiring Data",
+   "what": "Search public HelloWork France job listings.",
+   "subcategory": "hellowork jobs",
+   "requiredInput": [
+    "searchQuery"
+   ],
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "maxResults",
+    "includeJobDetails",
+    "responseFormat",
+    "contractTypes",
+    "remoteWork",
+    "postedWithin"
+   ],
+   "exampleInput": {
+    "searchQuery": "developpeur",
+    "location": "Paris",
+    "maxResults": 20,
+    "includeJobDetails": true,
+    "responseFormat": "concise",
+    "contractTypes": [],
+    "remoteWork": "any",
+    "postedWithin": "any"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyProfileUrl",
+    "location",
+    "region",
+    "postalCode",
+    "country",
+    "employmentType",
+    "remoteWork"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/hellowork-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/hiringcafe-jobs-scraper",
+   "title": "HiringCafe Jobs Scraper",
+   "what": "Extract public HiringCafe job-search results with normalized job, compensation, skills, and company fields.",
+   "subcategory": "hiringcafe jobs",
+   "keyInput": [
+    "searchQuery",
+    "searchQueries",
+    "searchUrls",
+    "maxResults",
+    "workplaceTypes",
+    "commitmentTypes",
+    "seniorityLevels",
+    "roleTypes"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "searchQueries": [],
+    "searchUrls": [],
+    "maxResults": 25,
+    "workplaceTypes": [],
+    "commitmentTypes": [],
+    "seniorityLevels": [],
+    "roleTypes": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "jobUrl",
+    "applyUrl",
+    "companyName",
+    "companyWebsite",
+    "companyTagline",
+    "companyIndustry",
+    "companyActivities",
+    "location"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/hiringcafe-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/indeed-alternative",
+   "title": "Company Job Board Monitor: Greenhouse, Lever, Ashby",
+   "what": "Read the open jobs of chosen companies from their public Greenhouse, Lever (US and EU) and Ashby job boards.",
+   "subcategory": "indeed",
+   "requiredInput": [
+    "boards"
+   ],
+   "keyInput": [
+    "boards",
+    "maxResults",
+    "titleIncludes",
+    "locationIncludes",
+    "includeDescriptions"
+   ],
+   "exampleInput": {
+    "boards": [
+     {
+      "source": "greenhouse",
+      "slug": "stripe"
+     }
+    ],
+    "maxResults": 100,
+    "titleIncludes": "engineer",
+    "locationIncludes": "remote",
+    "includeDescriptions": true
+   },
+   "keyOutput": [
+    "source",
+    "boardSlug",
+    "jobId",
+    "companyName",
+    "title",
+    "location",
+    "department",
+    "team",
+    "employmentType",
+    "workplaceType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-returned",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/indeed-alternative"
+  },
+  {
+   "actor": "khadinakbar/infojobs-jobs-scraper",
+   "title": "InfoJobs Jobs Scraper",
+   "what": "Scrape InfoJobs.net (Spain) job listings — title, company, salary range, contract, location, full description.",
+   "subcategory": "infojobs jobs",
+   "keyInput": [
+    "keyword",
+    "province",
+    "category",
+    "sortBy",
+    "publishedSince",
+    "maxResults",
+    "onlyNewJobs",
+    "remoteMode"
+   ],
+   "exampleInput": {
+    "keyword": "desarrollador",
+    "province": "madrid",
+    "category": "informatica-telecomunicaciones",
+    "sortBy": "RELEVANCE",
+    "publishedSince": "ANY",
+    "maxResults": 100,
+    "onlyNewJobs": false,
+    "remoteMode": "ANY"
+   },
+   "keyOutput": [
+    "url",
+    "code",
+    "title",
+    "companyName",
+    "companyUrl",
+    "companyLogo",
+    "city",
+    "teleworking",
+    "contractType",
+    "workday"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0016
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/infojobs-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/instahyre-jobs-scraper",
+   "title": "Instahyre Jobs Scraper - India Tech Jobs, Alerts, Fit Score",
+   "what": "Instahyre jobs in India with skills, cities, company size and founding year, plus full description and recruiter at no extra job fee.",
+   "subcategory": "instahyre jobs",
+   "keyInput": [
+    "jobFunctionSlugs",
+    "techOnly",
+    "skills",
+    "locations",
+    "experienceYears",
+    "jobType",
+    "companySize",
+    "companyNames"
+   ],
+   "exampleInput": {
+    "techOnly": false,
+    "skills": [
+     "Python"
+    ],
+    "locations": [
+     "Bangalore"
+    ],
+    "jobType": "any",
+    "companySize": "any"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "candidateTitle",
+    "companyName",
+    "companyId",
+    "companyTagline",
+    "companyAbout",
+    "companyAboutShort",
+    "companyFounded",
+    "employeeCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.00016
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instahyre-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/jobs-sh-scraper",
+   "title": "Jobs SHZ Scraper — Schleswig-Holstein Vacancies",
+   "what": "Extract public Jobs SHZ vacancies in Schleswig-Holstein with employer, city, salary when published, job type, industry, coordinates and application links.",
+   "subcategory": "jobs sh",
+   "keyInput": [
+    "searchQuery",
+    "startUrls",
+    "maxResults",
+    "includeJobDetails",
+    "responseFormat",
+    "employmentTypes",
+    "industries",
+    "remoteOptions"
+   ],
+   "exampleInput": {
+    "searchQuery": "Pflegefachkraft",
+    "startUrls": [
+     {
+      "url": "https://jobs.shz.de/jobs"
+     }
+    ],
+    "maxResults": 10,
+    "includeJobDetails": true,
+    "responseFormat": "concise",
+    "employmentTypes": [],
+    "industries": [],
+    "remoteOptions": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "location",
+    "occupationalFields",
+    "employmentTypes",
+    "remoteOptions",
+    "description",
+    "postedAt",
+    "expiresAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/jobs-sh-scraper"
+  },
+  {
+   "actor": "khadinakbar/jobstreet-jobs-scraper",
+   "title": "JobStreet Jobs Scraper — APAC Hiring Data",
+   "what": "Search public JobStreet listings in Malaysia, Singapore, Indonesia, and the Philippines.",
+   "subcategory": "jobstreet jobs",
+   "keyInput": [
+    "keywords",
+    "additionalKeywords",
+    "country",
+    "location",
+    "postedWithinDays",
+    "sortBy",
+    "workType",
+    "workArrangement"
+   ],
+   "exampleInput": {
+    "keywords": "software engineer",
+    "additionalKeywords": [
+     "data analyst"
+    ],
+    "country": "MY",
+    "location": "Kuala Lumpur",
+    "postedWithinDays": "7",
+    "sortBy": "date",
+    "workType": "fulltime",
+    "workArrangement": "remote"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyId",
+    "companyUrl",
+    "companyLogoUrl",
+    "location",
+    "country",
+    "salaryText",
+    "salaryCurrency"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/jobstreet-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/lever-jobs-scraper",
+   "title": "Lever Jobs Scraper",
+   "what": "Get every open job from public Lever career boards, including European-hosted boards.",
+   "subcategory": "lever jobs",
+   "keyInput": [
+    "boardTokens",
+    "companyNames",
+    "maxResultsPerBoard",
+    "maxResultsTotal",
+    "titleIncludes",
+    "locationIncludes",
+    "teamIncludes",
+    "departmentIncludes"
+   ],
+   "exampleInput": {
+    "boardTokens": [
+     "leverdemo-8"
+    ],
+    "companyNames": [
+     "Palantir",
+     "Spotify"
+    ],
+    "maxResultsPerBoard": 100,
+    "maxResultsTotal": 10000,
+    "titleIncludes": "engineer",
+    "locationIncludes": "remote",
+    "teamIncludes": "platform",
+    "departmentIncludes": "engineering"
+   },
+   "keyOutput": [
+    "jobId",
+    "boardToken",
+    "title",
+    "location",
+    "allLocations",
+    "team",
+    "commitment",
+    "workplaceType",
+    "descriptionHtml",
+    "descriptionText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-returned",
+    "usd": 0.0015
+   },
+   "playbooks": [
+    "ats-board-job-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/lever-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-company-jobs-scraper",
+   "title": "LinkedIn Company Jobs Scraper",
+   "what": "Scrape a LinkedIn company's live job postings: title, location, postedAt, apply URL + optional description, applicants, seniority, plus company metadata.",
+   "subcategory": "linkedin",
+   "keyInput": [
+    "company",
+    "companies",
+    "keywords",
+    "location",
+    "datePosted",
+    "jobType",
+    "experienceLevel",
+    "remoteOnly"
+   ],
+   "exampleInput": {
+    "company": "https://www.linkedin.com/company/stripe",
+    "companies": [
+     "https://www.linkedin.com/company/hubspot",
+     "airbnb"
+    ],
+    "keywords": "software engineer",
+    "location": "United States",
+    "datePosted": "any",
+    "jobType": "any",
+    "experienceLevel": "any",
+    "remoteOnly": false
+   },
+   "keyOutput": [
+    "type",
+    "jobId",
+    "title",
+    "companyName",
+    "companyId",
+    "companyUniversalName",
+    "location",
+    "country",
+    "workplaceType",
+    "searchedPlace"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.004
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/linkedin-company-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/multiple-job-board-scraper",
+   "title": "Multiple Job Board Scraper: 9 Job Boards",
+   "what": "Search 9 public job boards in one run.",
+   "subcategory": "multiple job board",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "sources",
+    "maxResults",
+    "includeDescription",
+    "minSalaryUsd",
+    "seniority",
+    "employmentType"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "Remote",
+    "sources": [
+     "remoteok",
+     "remotive",
+     "arbeitnow"
+    ],
+    "maxResults": 50,
+    "includeDescription": true,
+    "seniority": [],
+    "employmentType": []
+   },
+   "keyOutput": [
+    "jobId",
+    "source",
+    "title",
+    "companyName",
+    "companyUrl",
+    "companyLogo",
+    "location",
+    "locationRestrictions",
+    "worldwide",
+    "workArrangement"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/multiple-job-board-scraper"
+  },
+  {
+   "actor": "khadinakbar/mycareersfuture-jobs-scraper",
+   "title": "MyCareersFuture Jobs Scraper",
+   "what": "Scrape public Singapore MyCareersFuture.gov.sg jobs by keyword, UEN, filters, or job UUID/URL.",
+   "subcategory": "mycareersfuture jobs",
+   "keyInput": [
+    "search",
+    "searchQueries",
+    "companyUens",
+    "jobIds",
+    "startUrls",
+    "categories",
+    "employmentTypes",
+    "positionLevels"
+   ],
+   "exampleInput": {
+    "search": "software engineer"
+   },
+   "keyOutput": [
+    "uuid",
+    "jobPostId",
+    "title",
+    "jobUrl",
+    "salaryMin",
+    "salaryMax",
+    "salaryType",
+    "postedCompanyName",
+    "postedCompanyUen",
+    "categories"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0014
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/mycareersfuture-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/naukrigulf-jobs-scraper",
+   "title": "NaukriGulf Jobs Scraper - Gulf Job Listings",
+   "what": "Scrape NaukriGulf job ads from the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, Egypt and more.",
+   "subcategory": "naukrigulf jobs",
+   "keyInput": [
+    "keywords",
+    "location",
+    "startUrls",
+    "maxResults",
+    "postedWithinDays",
+    "experienceYears",
+    "sortBy",
+    "onlyNewJobs"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "engineer"
+    ],
+    "location": "dubai",
+    "maxResults": 100,
+    "sortBy": "relevance",
+    "onlyNewJobs": false
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "company",
+    "companyId",
+    "companyUrl",
+    "isConfidentialCompany",
+    "isRecruitmentAgency",
+    "location",
+    "city"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0009
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/naukrigulf-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/pracuj-jobs-scraper",
+   "title": "Pracuj.pl Jobs Scraper - Polish Job Ads & Salaries",
+   "what": "Scrape Pracuj.pl, Poland's largest job site: title, company, salary split into min/max, seniority, contract, work mode, cities, dates and the site's own summary.",
+   "subcategory": "pracuj jobs",
+   "keyInput": [
+    "keywords",
+    "location",
+    "radiusKm",
+    "regions",
+    "categories",
+    "positionLevels",
+    "contractTypes",
+    "workSchedules"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "programista"
+    ],
+    "location": "Warszawa",
+    "radiusKm": "0"
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "offerIds",
+    "title",
+    "company",
+    "companyId",
+    "companyProfileUrl",
+    "companyLogo",
+    "salaryText",
+    "salaryMin"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.00095
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pracuj-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/remote-jobs-aggregator",
+   "title": "Remote Jobs Scraper & Aggregator: Remote OK, Jobicy, WWR",
+   "what": "Remote jobs from Remote OK, Jobicy, Arbeitnow and We Work Remotely in one deduplicated feed.",
+   "subcategory": "remote jobs aggregator",
+   "keyInput": [
+    "searchQuery",
+    "sources",
+    "maxItems",
+    "onlyNewJobs",
+    "workerRegions",
+    "minSalaryYearly",
+    "postedWithinDays",
+    "jobTypes"
+   ],
+   "exampleInput": {
+    "searchQuery": "python",
+    "sources": [
+     "remoteok",
+     "jobicy",
+     "arbeitnow"
+    ],
+    "maxItems": 10,
+    "onlyNewJobs": false,
+    "workerRegions": [],
+    "minSalaryYearly": 0,
+    "postedWithinDays": 0,
+    "jobTypes": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "location",
+    "regions",
+    "employmentType",
+    "seniority",
+    "salaryMin",
+    "salaryMax",
+    "salaryCurrency"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "remote-job",
+    "usd": 0.0017
+   },
+   "playbooks": [
+    "job-search-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/remote-jobs-aggregator"
+  },
+  {
+   "actor": "khadinakbar/seek-job-scraper",
+   "title": "SEEK Job Scraper — Australia & New Zealand",
+   "what": "Search public SEEK Australia and New Zealand jobs with pay, work type, remote and date filters.",
+   "subcategory": "seek job",
+   "keyInput": [
+    "keywords",
+    "additionalKeywords",
+    "location",
+    "country",
+    "searchUrls",
+    "sortBy",
+    "dateRange",
+    "workType"
+   ],
+   "exampleInput": {
+    "keywords": "software engineer",
+    "additionalKeywords": [
+     "data analyst"
+    ],
+    "location": "Melbourne VIC",
+    "country": "AU",
+    "searchUrls": [
+     "https://www.seek.com.au/jobs"
+    ],
+    "sortBy": "relevance",
+    "dateRange": "7",
+    "workType": "fulltime"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "company",
+    "companyId",
+    "companyLogoUrl",
+    "location",
+    "salaryText",
+    "salaryMin",
+    "salaryMax",
+    "salaryPeriod"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/seek-job-scraper"
+  },
+  {
+   "actor": "khadinakbar/subito-listings-scraper",
+   "title": "Subito.it Scraper: Listings, Property, Cars & Jobs",
+   "what": "Scrape Subito.it ads in any category: property for sale or rent, cars, jobs, phones, furniture.",
+   "subcategory": "subito listings",
+   "keyInput": [
+    "keyword",
+    "category",
+    "adType",
+    "region",
+    "province",
+    "minPrice",
+    "maxPrice",
+    "sellerType"
+   ],
+   "exampleInput": {
+    "keyword": "iphone",
+    "category": "phones",
+    "adType": "sale",
+    "region": "italia",
+    "sellerType": "any"
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "description",
+    "adType",
+    "adTypeLabel",
+    "price",
+    "priceText",
+    "priceLabel",
+    "currency"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "listing-scraped",
+    "usd": 0.0006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/subito-listings-scraper"
+  },
+  {
+   "actor": "khadinakbar/totaljobs-jobs-scraper",
+   "title": "TotalJobs UK Jobs Scraper",
+   "what": "Scrape Totaljobs.com UK job listings — title, company, salary, location, full description.",
+   "subcategory": "totaljobs jobs",
+   "keyInput": [
+    "keyword",
+    "location",
+    "radius",
+    "postedWithin",
+    "minSalary",
+    "workPolicy",
+    "workFromHomeOnly",
+    "contractType"
+   ],
+   "exampleInput": {
+    "keyword": "software engineer",
+    "location": "London",
+    "radius": "10",
+    "postedWithin": "any",
+    "minSalary": 0,
+    "workPolicy": "any",
+    "workFromHomeOnly": false,
+    "contractType": "any"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "company",
+    "companyLogo",
+    "companyUrl",
+    "location",
+    "region",
+    "latitude",
+    "longitude",
+    "workFromHome"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.00039
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/totaljobs-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/upwork-job-scraper",
+   "title": "Upwork Job Scraper",
+   "what": "Scrape Upwork job search results: title, budget, skills, experience level and posting time, from keywords or search URLs.",
+   "subcategory": "upwork job",
+   "keyInput": [
+    "searchQueries",
+    "startUrls",
+    "maxResults",
+    "maxPagesPerQuery",
+    "sortBy",
+    "jobType",
+    "experienceLevel",
+    "paymentVerified"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "javascript developer"
+    ],
+    "startUrls": [],
+    "maxResults": 5,
+    "maxPagesPerQuery": 1,
+    "sortBy": "recency",
+    "jobType": "all",
+    "experienceLevel": "all",
+    "paymentVerified": false
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "jobUrl",
+    "description",
+    "jobType",
+    "budget",
+    "hourlyRange",
+    "fixedPrice",
+    "experienceLevel",
+    "duration"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.0035
+   },
+   "leaveEmpty": [
+    "cookies"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/upwork-job-scraper"
+  },
+  {
+   "actor": "khadinakbar/welcome-to-the-jungle-jobs-scraper",
+   "title": "Welcome to the Jungle Jobs Scraper",
+   "what": "Extract structured public job postings from Welcome to the Jungle company and job pages for recruitment research and job-market analysis.",
+   "subcategory": "welcome to the",
+   "keyInput": [
+    "searchQuery",
+    "countries",
+    "contractTypes",
+    "remote",
+    "languages",
+    "salaryMin",
+    "postedWithinDays",
+    "companySlugs"
+   ],
+   "exampleInput": {
+    "searchQuery": "data engineer",
+    "countries": [],
+    "contractTypes": [],
+    "remote": [],
+    "languages": [],
+    "salaryMin": 60000,
+    "postedWithinDays": 7,
+    "companySlugs": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companySlug",
+    "companyUrl",
+    "companyProfileUrl",
+    "companyLogoUrl",
+    "companySize",
+    "companyFoundedYear",
+    "companySummary"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/welcome-to-the-jungle-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/workable-jobs-scraper",
+   "title": "Workable Jobs Scraper",
+   "what": "Scrape every open job from Workable company boards: titles, locations, teams, numeric salary, descriptions, workplace type and direct apply links as clean JSON.",
+   "subcategory": "workable jobs",
+   "requiredInput": [
+    "companies"
+   ],
+   "keyInput": [
+    "companies",
+    "maxJobsPerCompany",
+    "searchQuery",
+    "titleIncludes",
+    "locationIncludes",
+    "departmentIncludes",
+    "remoteOnly",
+    "postedAfter"
+   ],
+   "exampleInput": {
+    "companies": [
+     "recurly",
+     "https://apply.workable.com/platzi/"
+    ],
+    "maxJobsPerCompany": 100,
+    "searchQuery": "engineer",
+    "titleIncludes": "engineer",
+    "locationIncludes": "london",
+    "departmentIncludes": "sales",
+    "remoteOnly": false,
+    "postedAfter": "2026-12-01"
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companySlug",
+    "location",
+    "department",
+    "employmentType",
+    "workplaceType",
+    "salary",
+    "descriptionText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-returned",
+    "usd": 0.0012
+   },
+   "playbooks": [
+    "ats-board-job-shortlist"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/workable-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/workday-jobs-scraper",
+   "title": "Workday Jobs Scraper — Public Career Boards",
+   "what": "Extract public Workday jobs, descriptions, locations, and apply URLs from company career boards for recruiting and hiring research.",
+   "subcategory": "workday jobs",
+   "keyInput": [
+    "careerSiteUrls",
+    "companies",
+    "searchText",
+    "locations",
+    "jobCategories",
+    "timeTypes",
+    "workerTypes",
+    "titleIncludes"
+   ],
+   "exampleInput": {
+    "careerSiteUrls": [
+     "https://baincapital.wd1.myworkdayjobs.com/External_Public"
+    ],
+    "companies": [
+     "NVIDIA",
+     "Accenture"
+    ],
+    "searchText": "analyst",
+    "locations": [
+     "Austin",
+     "Germany"
+    ],
+    "jobCategories": [
+     "Engineering"
+    ],
+    "timeTypes": [
+     "Full time"
+    ],
+    "workerTypes": [
+     "Intern"
+    ],
+    "titleIncludes": [
+     "engineer"
+    ]
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "companyTenant",
+    "location",
+    "additionalLocations",
+    "timeType",
+    "workerType",
+    "remoteType",
+    "jobFamilyGroup"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/workday-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/xing-jobs-scraper",
+   "title": "XING Jobs Scraper",
+   "what": "Extract public XING job listings with title, employer, location, salary estimate, employment type, apply URL, and source timestamps.",
+   "subcategory": "xing jobs",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "searchQueries",
+    "locations",
+    "startUrls",
+    "maxResults",
+    "includeDetails",
+    "employmentTypes"
+   ],
+   "exampleInput": {
+    "searchQuery": "software engineer",
+    "location": "Berlin",
+    "searchQueries": [],
+    "locations": [],
+    "startUrls": [],
+    "maxResults": 20,
+    "includeDetails": false,
+    "employmentTypes": []
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "location",
+    "employmentType",
+    "salaryMin",
+    "salaryMax",
+    "salaryCurrency",
+    "salaryKind",
+    "salaryAmount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-found",
+    "usd": 0.0009
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/xing-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/zhaopin-jobs-scraper",
+   "title": "Zhaopin Jobs Scraper / 智联招聘 — China Jobs & Salary API",
+   "what": "Scrape public Zhaopin (智联招聘) China job listings with normalized monthly CNY salary ranges, company metadata, skills, education, and experience.",
+   "subcategory": "zhaopin jobs",
+   "keyInput": [
+    "query",
+    "queries",
+    "city",
+    "cities",
+    "startUrls",
+    "education",
+    "experience",
+    "employmentType"
+   ],
+   "exampleInput": {
+    "query": "Python",
+    "queries": [],
+    "city": "530",
+    "cities": [],
+    "startUrls": []
+   },
+   "keyOutput": [
+    "jobId",
+    "jobUrl",
+    "title",
+    "description",
+    "city",
+    "cityEn",
+    "cityId",
+    "district",
+    "address",
+    "salaryRaw"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.0018
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/zhaopin-jobs-scraper"
+  },
+  {
+   "actor": "khadinakbar/ziprecruiter-jobs-scraper",
+   "title": "Job Listings Scraper for ZipRecruiter",
+   "what": "Search public US ZipRecruiter listings by keyword, location, or a public search URL.",
+   "subcategory": "ziprecruiter jobs",
+   "keyInput": [
+    "keywords",
+    "location",
+    "startUrls",
+    "maxResults",
+    "includeJobDetails",
+    "extraKeywords",
+    "extraLocations",
+    "postedWithinDays"
+   ],
+   "exampleInput": {
+    "keywords": "software engineer",
+    "location": "Remote",
+    "startUrls": [],
+    "maxResults": 1,
+    "includeJobDetails": false,
+    "extraKeywords": [],
+    "extraLocations": [],
+    "postedWithinDays": 7
+   },
+   "keyOutput": [
+    "jobId",
+    "title",
+    "companyName",
+    "location",
+    "isRemote",
+    "employmentType",
+    "description",
+    "salaryText",
+    "salaryMin",
+    "salaryMax"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "job-scraped",
+    "usd": 0.005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ziprecruiter-jobs-scraper"
+  }
+ ]
+}

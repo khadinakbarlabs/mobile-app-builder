@@ -5,7 +5,7 @@ description: "Pull Play Store reviews for competitor apps, categorize complaints
 
 # Mine Google Play Competitor Reviews
 
-Analyze a bounded sample of public Google Play app reviews or an authorized export. Use `mobile-store-intelligence` and `apify-mobile-research` for verified Actor routes, current input schemas, approved run budgets and source manifests. Manual public listing inspection is supported. Do not install global scraping tools or bypass authentication, rate limits or platform restrictions.
+Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use the Google Play Actor to collect a bounded review sample. Preserve customer privacy and respect source restrictions.
 
 ## Evidence handling
 

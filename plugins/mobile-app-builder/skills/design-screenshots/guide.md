@@ -5,7 +5,7 @@ description: "Plan and write copy for App Store screenshots that maximize tap-to
 
 # Design Screenshots
 
-First 3 screenshots = 80% of conversion work (above-fold). iOS CVR 33.4% avg vs Android 27.7%. Apps updating screenshots: +6% download lift (AppTweak 2026).
+Give the first images clear jobs and measure the actual store page's conversion. When reviewing competitors, use [the publisher's App Store or Play Actor](../research-coordinator/references/apify-research.md) or its export.
 
 ## Apple specs
 - 6.5"/6.9" iPhone (required min) + 13" iPad (if iPad supported)

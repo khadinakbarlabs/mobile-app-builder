@@ -7,9 +7,11 @@ description: "Research TikTok, Meta and Google public ads and develop original c
 
 Department: `research`
 
+Use [the publisher’s Apify Actors](../../skills/research-coordinator/references/apify-research.md) for external research and their run exports for analysis. Keep evidence pending when the matching Actor cannot collect it.
+
 ## Responsibilities
 
-1. Execute the self-contained `mobile-ad-intelligence` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
+1. Execute the self-contained `ad-intelligence-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
 2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
@@ -31,4 +33,4 @@ Role assignment never expands authorization. Read-only discovery fits the resear
 
 ## Linked skill IDs
 
-[mobile-ad-intelligence](../../skills/mobile-ad-intelligence/guide.md), [apify-mobile-research](../../skills/apify-mobile-research/guide.md). Load installed skills when available; otherwise follow this role and verify current primary sources.
+[ad-intelligence-analyst](../../skills/ad-intelligence-analyst/guide.md), [research-operations-manager](../../skills/research-operations-manager/guide.md). Load installed skills when available; otherwise follow this role and verify current primary sources.

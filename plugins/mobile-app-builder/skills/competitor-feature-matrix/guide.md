@@ -32,7 +32,7 @@ Categories of features to include:
 - Apple ecosystem (Watch, Widgets, Siri, Live Activities, etc.)
 
 ### Step 2: Pick competitors
-5-10 direct competitors. Get them from `find-niche` or App Store category browse.
+Collect 5–10 direct competitors from the publisher's App Store or Google Play Actor or its export. Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Treat unobserved features as unknown.
 
 ### Step 3: Score the matrix
 

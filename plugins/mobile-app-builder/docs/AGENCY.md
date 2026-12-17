@@ -33,11 +33,16 @@ skills/
       handoffs.md                    Task contract, ownership, permissions, receipt
       stage-gates.md                 Practical acceptance and receiving owners
   engineering-workflow-guard/        Repo policy, source provenance, verification
-  apify-mobile-research/             Actor/CLI research workflow
-  mobile-store-intelligence/        Apple/Play competitors, reviews and ASO
-  mobile-influencer-intelligence/   Creator research and influencer pilots
-  mobile-ad-intelligence/           TikTok, Meta and Google creative research
-  mobile-seo-intelligence/          App website search and technical SEO
+  research-operations-manager/       Research desk: Apify CLI sign-in, Actor map, capped runs
+  app-store-analyst/                 Apple/Play competitors, charts, ASO keywords, reviews
+  user-insights-researcher/          Reddit, Trustpilot and G2 pain points
+  market-trends-analyst/             Trends, autocomplete, keyword volume, TikTok trends
+  seo-specialist/                    SERPs, audits, crawls, authority, backlinks, traffic
+  ai-search-specialist/              ChatGPT, Perplexity, Gemini, AI Overviews visibility
+  social-media-analyst/              Competitor TikTok, Instagram, YouTube, X, Threads
+  influencer-marketing-manager/      Creator discovery, vetting and pilots
+  ad-intelligence-analyst/           Meta, TikTok, Google, LinkedIn, Pinterest, Snapchat ads
+  lead-generation-specialist/        B2B leads, partners, journalists, email validation
   mobile-design-references/          UX principles, inspiration, platform references
   mobile-store-asset-production/     Metadata, screenshot production, export QA
   ...                                Existing specialized skill library
@@ -89,8 +94,8 @@ Session authorization persists across roles and handoffs. A director or release 
 
 A completion receipt gives the result, changed artifacts, checks, source/build/device identity, exact external state, and any remaining owner action. A local pass, a simulator install, an upload, store review, and public availability each need their own evidence.
 
-## Store, creator, ads and SEO intelligence
+## Research desk
 
-Four independently usable workflows and specialist roles now cover Apple/Google Play intelligence, TikTok/Instagram/YouTube creators and influencer marketing, TikTok/Meta/Google ads, and app website SEO. The [public Actor catalog](../skills/apify-mobile-research/references/actor-catalog.json) contains 15 real `khadinakbar/` routes whose public metadata and latest-build input schemas were checked through the Apify CLI on 2026-10-03. These checks establish routing and schema availability, not paid-run results or runtime reliability. Re-inspect exact schemas, pricing and source coverage before execution; no paid runs or execution authority ship in the package.
+Nine Apify-powered specialists and a Research Operations Manager form the team's research desk: App Store Analyst, User Insights Researcher, Market Trends Analyst, SEO Specialist, AI Search Specialist, Social Media Analyst, Influencer Marketing Manager, Ad Intelligence Analyst and Lead Generation Specialist. The [Actor map](../skills/research-operations-manager/references/actor-map.json) covers 56 public `khadinakbar/` Actors, built from public Store metadata and latest-build schemas by `tools/build_actor_map.py`. Each specialist's Actor reference (references/actors.md) lists inputs, outputs, every charge event and a capped CLI run. These snapshots establish routing and schemas, not run results. Users sign in with `apify login`; re-inspect the live schema and price before each run. The older 15-Actor [portfolio catalog](../skills/apify-mobile-research/references/actor-catalog.json) stays as provenance.
 
-TikTok commercial-library country coverage follows its checked European/UK enum, not a global promise. Cross-platform creator analysis accepts known targets; discovery uses platform-specific Actors. Provider keyword metrics are estimates and can require separate credentials/costs. Web SEO and store ASO remain distinct. See [the starting guide](START-HERE.md) for new-app, existing-app and focused-task entry points.
+See [the starting guide](START-HERE.md) for new-app, existing-app and focused-task entry points.

@@ -15,22 +15,9 @@ Your entire search surface lives in **160 indexed characters per locale**: 30 (N
 - **Description** not indexed since 2017 (but converts; first 3 lines do 80%)
 - **Screenshot caption text** indexed since mid-2025 (use real keywords)
 
-## Free keyword research stack
-- **Apple Search Ads keyword recommendations** — actual search volume from ASA dashboard (most underused free tool)
-- **App Store autocomplete** — type seed word into App Store search, harvest dropdown. KeywordTool.io and AppTweak free suggester automate
-- **RapidNative** — free, no signup, AI-suggested low-competition keywords
-- **Reddit** — `site:reddit.com [your category]` reveals user language
-- **X/Twitter search** — competitor complaints in user's exact phrases
+## Keyword research
 
-## Paid tiers
-| Tool | Entry price | Best for |
-|---|---|---|
-| AppFigures | $9.99/mo | Cheapest serious tool, real-time tracking |
-| MobileAction Lite | $15/mo | Strong ASA insights |
-| AppTweak | $69/mo | Best keyword volume accuracy + Atlas AI |
-| Sensor Tower | Sales-only | Enterprise — skip for indies |
-
-For solo founders: **AppFigures + free stack covers 90%**.
+Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use App Store search results for observed positions, the Reddit Actor for audience wording, and the Google keyword Actor for web demand estimates. Report a store term's volume only when store-specific evidence supports it. Keep authorized first-party campaign reports for evaluating the app's own ads.
 
 ## Distribution example
 Bad (repetition wastes slots):

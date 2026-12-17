@@ -1,0 +1,5 @@
+interface:
+  display_name: Brand Strategist
+  short_description: Name and position an app around its audience, problem, different
+  default_prompt: Use $brand-strategist for the relevant app task and return a verified
+    result.

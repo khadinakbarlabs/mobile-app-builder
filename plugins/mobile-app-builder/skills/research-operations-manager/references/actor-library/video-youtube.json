@@ -1,0 +1,2633 @@
+{
+ "category": "video-youtube",
+ "title": "Video and YouTube",
+ "snapshot": "2026-12-17",
+ "count": 56,
+ "actors": [
+  {
+   "actor": "khadinakbar/instagram-reels-scraper",
+   "title": "Instagram Reels Scraper — Profiles, Hashtags & Reel URLs",
+   "what": "Scrape public Instagram Reels from profiles, hashtags or Reel URLs.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "usernames",
+    "hashtags",
+    "directUrls",
+    "maxReelsPerSource",
+    "onlyReelsNewerThan",
+    "minPlays",
+    "minLikes",
+    "includeCollabReels"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "natgeo"
+    ],
+    "maxReelsPerSource": 12,
+    "includeCollabReels": true
+   },
+   "keyOutput": [
+    "collection_method",
+    "reel_id",
+    "reel_url",
+    "username",
+    "display_name",
+    "profile_url",
+    "follower_count",
+    "following_count",
+    "is_verified",
+    "biography"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-item",
+    "usd": 0.0015
+   },
+   "users30d": 181,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-reels-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-trending-videos-scraper",
+   "title": "TikTok Trending Videos Scraper",
+   "what": "Get the videos TikTok is pushing right now: 21 Explore categories, views per hour, engagement and age filters, only-new mode, any country.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "feed",
+    "categories",
+    "maxResults",
+    "region",
+    "regions",
+    "chartCountry"
+   ],
+   "exampleInput": {
+    "feed": "explore",
+    "categories": [
+     "All"
+    ],
+    "maxResults": 10,
+    "chartCountry": "US",
+    "chartSortBy": "views",
+    "organicOnly": false
+   },
+   "keyOutput": [
+    "rank",
+    "videoId",
+    "videoUrl",
+    "description",
+    "createTime",
+    "durationSec",
+    "authorHandle",
+    "authorName"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "trending-video",
+    "usd": 0.004
+   },
+   "users30d": 137,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-trending-videos-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-trending-reels-scraper",
+   "title": "Instagram Trending Reels Scraper — Viral Reels",
+   "what": "Get a fresh, deduplicated sample of trending and viral Instagram Reels.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "maxResults",
+    "searchQuery",
+    "maxRefreshes",
+    "minPlayCount",
+    "minLikeCount",
+    "minCommentCount",
+    "onlyReelsNewerThan",
+    "includeMediaUrls"
+   ],
+   "exampleInput": {
+    "maxResults": 5,
+    "searchQuery": "home workout",
+    "maxRefreshes": 6,
+    "minPlayCount": 0,
+    "minLikeCount": 0,
+    "minCommentCount": 0,
+    "onlyReelsNewerThan": "2026-07-01",
+    "includeMediaUrls": false
+   },
+   "keyOutput": [
+    "reelId",
+    "shortcode",
+    "reelUrl",
+    "caption",
+    "captionHashtags",
+    "postedAt",
+    "playCount",
+    "likeCount",
+    "commentCount",
+    "engagementCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "trending-reel-found",
+    "usd": 0.005
+   },
+   "users30d": 31,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-trending-reels-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-video-downloader",
+   "title": "YouTube Video Downloader - Videos, Audio and Metadata",
+   "what": "Download permitted YouTube videos or audio to Apify key-value storage from one or more URLs.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "videoUrls",
+    "authorizationConfirmed"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "authorizationConfirmed",
+    "downloadMode",
+    "videoQuality",
+    "preferredContainer",
+    "audioFormat",
+    "maxDurationMinutes",
+    "maxFileSizeMb"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+     }
+    ],
+    "authorizationConfirmed": true,
+    "downloadMode": "metadataOnly",
+    "videoQuality": "720p",
+    "preferredContainer": "mp4",
+    "audioFormat": "m4a",
+    "maxDurationMinutes": 60,
+    "maxFileSizeMb": 250
+   },
+   "keyOutput": [
+    "videoUrl",
+    "canonicalUrl",
+    "videoId",
+    "title",
+    "channel",
+    "channelUrl",
+    "durationSeconds",
+    "viewCount",
+    "uploadDate",
+    "thumbnail"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "media-file-saved",
+    "usd": 0.012
+   },
+   "users30d": 23,
+   "leaveEmpty": [
+    "cookiesTxt"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/vimeo-video-downloader",
+   "title": "Vimeo Video Downloader: Links, Captions & Metadata",
+   "what": "Download public and unlisted Vimeo videos by URL or ID: save full-resolution MP4 files, plus HLS/DASH stream links, direct MP4 links when offered and full metadata.",
+   "subcategory": "vimeo video downloader",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "maxVideos",
+    "saveVideosToStore"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://vimeo.com/76979871"
+    ],
+    "maxVideos": 50,
+    "saveVideosToStore": false
+   },
+   "keyOutput": [
+    "id",
+    "title",
+    "url",
+    "ownerName",
+    "duration",
+    "bestQuality",
+    "downloadUrl",
+    "thumbnailUrl",
+    "savedFileUrl",
+    "success"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-downloaded",
+    "usd": 0.0035
+   },
+   "users30d": 16,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/vimeo-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/tiktok-video-search-scraper",
+   "title": "TikTok Video Search Scraper — Keywords, Hashtags & Filters",
+   "what": "Search TikTok videos by keyword or hashtag and get 100-200 videos per keyword with views, likes, comments, shares, saves, engagement rate, duration and creator data.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "searchQueries",
+    "hashtags",
+    "maxResultsPerQuery",
+    "sortBy",
+    "datePosted",
+    "region",
+    "minPlays",
+    "minLikes"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "nike running"
+    ],
+    "hashtags": [
+     "fitness",
+     "running"
+    ],
+    "maxResultsPerQuery": 50,
+    "sortBy": "relevance",
+    "datePosted": "all-time",
+    "region": "US",
+    "minPlays": 0,
+    "minLikes": 0
+   },
+   "keyOutput": [
+    "searchType",
+    "query",
+    "hashtag",
+    "provider",
+    "resultPosition",
+    "page",
+    "isPhotoPost",
+    "videoId",
+    "videoUrl",
+    "caption"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-found",
+    "usd": 0.001
+   },
+   "users30d": 12,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-video-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-shorts-scraper",
+   "title": "YouTube Shorts Scraper — Search, Channel & Hashtag",
+   "what": "Scrape YouTube Shorts by keyword, channel, hashtag or Short URL: views, likes, comments, engagement rate, viral score, audio, optional transcripts and MP4 download.",
+   "subcategory": "youtube",
+   "keyInput": [
+    "searchQuery",
+    "searchQueries",
+    "channelUrls",
+    "hashtagUrls",
+    "startUrls",
+    "maxResults",
+    "includeTranscripts",
+    "transcriptLanguage"
+   ],
+   "exampleInput": {
+    "searchQuery": "morning routine tips",
+    "searchQueries": [],
+    "channelUrls": [],
+    "hashtagUrls": [],
+    "startUrls": [],
+    "maxResults": 3,
+    "includeTranscripts": false,
+    "transcriptLanguage": "en"
+   },
+   "keyOutput": [
+    "video_id",
+    "title",
+    "description",
+    "url",
+    "channel_name",
+    "channel_id",
+    "channel_url",
+    "channel_subscribers",
+    "view_count",
+    "like_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result-scraped",
+    "usd": 0.02
+   },
+   "users30d": 12,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-shorts-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-search-scraper",
+   "title": "YouTube Search Scraper: Videos, Channels, Shorts",
+   "what": "Scrape YouTube search results for videos, channels, playlists with title, channel, views, duration, publish date and thumbnails.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "maxResultsPerQuery",
+    "resultType",
+    "sortBy",
+    "uploadDate",
+    "duration"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "how to bake sourdough"
+    ],
+    "maxResultsPerQuery": 50,
+    "resultType": "all",
+    "sortBy": "relevance",
+    "uploadDate": "any",
+    "duration": "any",
+    "features": [],
+    "minViews": 0
+   },
+   "keyOutput": [
+    "type",
+    "query",
+    "source",
+    "position",
+    "videoId",
+    "playlistId",
+    "channelId",
+    "title"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.002
+   },
+   "users30d": 11,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/all-in-one-media-downloader",
+   "title": "Media Downloader - All-in-One Video, Audio and Metadata",
+   "what": "Download permitted public videos or audio from many supported media sites, save the files to Apify key-value storage and return clean metadata rows.",
+   "subcategory": "media downloader",
+   "requiredInput": [
+    "startUrls",
+    "authorizationConfirmed"
+   ],
+   "keyInput": [
+    "startUrls",
+    "authorizationConfirmed",
+    "downloadMode",
+    "preferredQuality",
+    "preferredContainer",
+    "audioFormat",
+    "includePlaylists",
+    "maxItems"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4"
+     }
+    ],
+    "authorizationConfirmed": true,
+    "downloadMode": "video",
+    "preferredQuality": "720p",
+    "preferredContainer": "mp4",
+    "audioFormat": "m4a",
+    "includePlaylists": false,
+    "maxItems": 1
+   },
+   "keyOutput": [
+    "sourceUrl",
+    "parentUrl",
+    "canonicalUrl",
+    "platform",
+    "extractor",
+    "mediaId",
+    "title",
+    "creator",
+    "creatorUrl",
+    "durationSeconds"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "media-downloaded",
+    "usd": 0.013
+   },
+   "users30d": 9,
+   "leaveEmpty": [
+    "cookiesTxt"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/all-in-one-media-downloader"
+  },
+  {
+   "actor": "khadinakbar/instagram-profile-reels-scraper",
+   "title": "Instagram Profile Reels Scraper & Creator Stats",
+   "what": "Scrape public Instagram Reels from a profile's Reels tab by username or profile URL.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "maxReelsPerProfile",
+    "maxTotalReels",
+    "onlyReelsNewerThan",
+    "skipPinnedPosts",
+    "includeRawData"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "natgeo"
+    ],
+    "maxReelsPerProfile": 12,
+    "maxTotalReels": 100,
+    "onlyReelsNewerThan": "7 days",
+    "skipPinnedPosts": false,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "reelId",
+    "shortcode",
+    "reelUrl",
+    "inputUsername",
+    "username",
+    "ownerId",
+    "ownerFullName",
+    "ownerVerified",
+    "caption",
+    "hashtags"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "reel-scraped",
+    "usd": 0.001
+   },
+   "users30d": 9,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-profile-reels-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-live-scraper",
+   "title": "TikTok Live Scraper — Status, Room Search & Top Gifters",
+   "what": "TikTok LIVE scraper: is-live check by username, live-room metadata with viewer count and stream URLs, live rooms found by keyword or category, top gifters, and an only-newly-live watchlist.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "usernames",
+    "liveRoomUrls",
+    "chatFeedUsername",
+    "chatCaptureSeconds",
+    "chatEventTypes",
+    "discoverCategory",
+    "discoverRegion",
+    "maxDiscoverResults"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "stoolpresidente"
+    ],
+    "liveRoomUrls": [
+     "https://www.tiktok.com/@stoolpresidente/live"
+    ],
+    "chatFeedUsername": "stoolpresidente",
+    "chatCaptureSeconds": 60,
+    "chatEventTypes": [
+     "chat",
+     "gift"
+    ],
+    "discoverRegion": "US",
+    "maxDiscoverResults": 50
+   },
+   "keyOutput": [
+    "recordType",
+    "username",
+    "userId",
+    "secUid",
+    "nickname",
+    "verified",
+    "avatarUrl",
+    "followerCount",
+    "isLive",
+    "roomId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "live-result",
+    "usd": 0.005
+   },
+   "users30d": 8,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-live-scraper"
+  },
+  {
+   "actor": "khadinakbar/dailymotion-video-downloader",
+   "title": "Dailymotion Scraper & Video Downloader",
+   "what": "Download Dailymotion videos to MP4 and extract metadata, stream URLs, subtitles, and thumbnails by video URL, channel, playlist, or search.",
+   "subcategory": "dailymotion video downloader",
+   "keyInput": [
+    "videoUrls",
+    "searchQuery",
+    "category",
+    "username",
+    "playlistUrl",
+    "maxResults",
+    "sortBy",
+    "uploadedWithin"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.dailymotion.com/video/x9l66l8"
+    ],
+    "searchQuery": "official trailer",
+    "username": "euronews",
+    "playlistUrl": "x5abcd",
+    "maxResults": 25,
+    "sortBy": "relevance",
+    "uploadedWithin": "any"
+   },
+   "keyOutput": [
+    "id",
+    "title",
+    "description",
+    "pageUrl",
+    "embedUrl",
+    "durationSeconds",
+    "durationFormatted",
+    "channel",
+    "ownerId",
+    "ownerUsername"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-result",
+    "usd": 0.004
+   },
+   "users30d": 7,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dailymotion-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/facebook-video-transcript-extractor",
+   "title": "Facebook Video Transcript Extractor",
+   "what": "Get the spoken words of Facebook videos and Reels as text, SRT and VTT.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "postUrls",
+    "pageUrls",
+    "reelsPerPage",
+    "searchQueries",
+    "videosPerQuery",
+    "startUrls",
+    "maxTranscripts",
+    "includeSegments"
+   ],
+   "exampleInput": {
+    "postUrls": [
+     "https://www.facebook.com/reel/1535656380759655"
+    ],
+    "pageUrls": [
+     "https://www.facebook.com/TED"
+    ],
+    "reelsPerPage": 10,
+    "searchQueries": [
+     "ted talk full interview"
+    ],
+    "videosPerQuery": 10,
+    "maxTranscripts": 100,
+    "includeSegments": true
+   },
+   "keyOutput": [
+    "postId",
+    "url",
+    "isReel",
+    "transcript",
+    "transcriptSrt",
+    "durationSeconds",
+    "viewCount",
+    "likeCount",
+    "commentCount",
+    "shareCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-extracted",
+    "usd": 0.01
+   },
+   "users30d": 6,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-video-transcript-extractor"
+  },
+  {
+   "actor": "khadinakbar/facebook-video-downloader",
+   "title": "Facebook Video Downloader - Reels HD & SD Links",
+   "what": "Get direct HD and SD download links for public Facebook videos and Reels, with link expiry, views, likes, shares, reactions, hashtags, author and a ready embed code.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "videoUrls",
+    "videoIds",
+    "maxVideos",
+    "preferredQuality",
+    "skipEarlierRuns",
+    "historyName",
+    "downloadMp4",
+    "maxFileSizeMB"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.facebook.com/reel/1535656380759655/"
+    ],
+    "videoIds": [
+     "1535656380759655"
+    ],
+    "maxVideos": 20,
+    "preferredQuality": "hd",
+    "skipEarlierRuns": false,
+    "historyName": "default",
+    "downloadMp4": false,
+    "maxFileSizeMB": 200
+   },
+   "keyOutput": [
+    "videoId",
+    "sourceUrl",
+    "mediaType",
+    "downloadUrl",
+    "hdDownloadUrl",
+    "hlsManifestUrl",
+    "storedMp4Url",
+    "title",
+    "caption",
+    "thumbnailUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-result",
+    "usd": 0.0065
+   },
+   "users30d": 5,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/instagram-transcript-scraper",
+   "title": "Instagram Transcript Scraper — Reels to Text",
+   "what": "Instagram reel transcripts from links, creator names or keywords: full text, timed phrases, 3-second hook, SRT/VTT.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "instagramUrls",
+    "startUrls",
+    "maxTranscripts",
+    "language"
+   ],
+   "exampleInput": {
+    "instagramUrls": [
+     "https://www.instagram.com/reel/DZpQwxqimz2/"
+    ],
+    "maxTranscripts": 100,
+    "language": "auto"
+   },
+   "keyOutput": [
+    "shortcode",
+    "url",
+    "transcript",
+    "transcriptItems",
+    "isCarousel",
+    "language",
+    "source",
+    "status",
+    "note",
+    "scrapedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-extracted",
+    "usd": 0.01
+   },
+   "users30d": 5,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-transcript-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-to-mp3-downloader",
+   "title": "YouTube to MP3 Downloader - Audio, Talks & Podcasts",
+   "what": "Convert authorized YouTube videos and playlists to MP3, M4A, Opus, WAV or FLAC with your chosen bitrate, ID3 tags and thumbnail cover art.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "authorizationConfirmed",
+    "audioFormat",
+    "audioBitrate",
+    "embedMetadata",
+    "includePlaylist",
+    "maxResults",
+    "maxDurationMinutes"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+     }
+    ],
+    "authorizationConfirmed": true,
+    "audioFormat": "mp3",
+    "audioBitrate": "192",
+    "embedMetadata": true,
+    "includePlaylist": false,
+    "maxResults": 20,
+    "maxDurationMinutes": 120
+   },
+   "keyOutput": [
+    "videoUrl",
+    "canonicalUrl",
+    "videoId",
+    "title",
+    "artist",
+    "channelUrl",
+    "durationSeconds",
+    "viewCount",
+    "uploadDate",
+    "thumbnail"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "audio-file-saved",
+    "usd": 0.006
+   },
+   "users30d": 5,
+   "leaveEmpty": [
+    "cookiesTxt"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-to-mp3-downloader"
+  },
+  {
+   "actor": "khadinakbar/instagram-reels-search-scraper",
+   "title": "Instagram Reels Search Scraper - Keyword & Hashtag",
+   "what": "Search public Instagram Reels by keyword or hashtag.",
+   "subcategory": "instagram",
+   "keyInput": [
+    "keywords",
+    "maxResultsPerKeyword",
+    "mustIncludeWords",
+    "anyOfWords",
+    "excludeWords",
+    "datePosted"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "home workout"
+    ],
+    "maxResultsPerKeyword": 20,
+    "datePosted": "any",
+    "sortBy": "relevance",
+    "minimumLikes": 0
+   },
+   "keyOutput": [
+    "keyword",
+    "reel_id",
+    "shortcode",
+    "reel_url",
+    "caption",
+    "caption_hashtags",
+    "mentions",
+    "like_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "apify-default-dataset-item",
+    "usd": 0.0015
+   },
+   "users30d": 4,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-reels-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-stories-downloader",
+   "title": "Instagram Stories Downloader",
+   "what": "Download active Instagram stories and highlights from public profiles.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "includeStories",
+    "includeHighlights",
+    "expandHighlightItems",
+    "maxHighlightsPerUser",
+    "maxItemsPerRun"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "bbcnews"
+    ],
+    "includeStories": true,
+    "includeHighlights": false,
+    "expandHighlightItems": false,
+    "maxHighlightsPerUser": 5,
+    "maxItemsPerRun": 200
+   },
+   "keyOutput": [
+    "itemId",
+    "itemType",
+    "username",
+    "highlightId",
+    "highlightTitle",
+    "mediaType",
+    "mediaUrl",
+    "imageUrl",
+    "width",
+    "height"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "profile-scraped",
+    "usd": 0.01
+   },
+   "users30d": 3,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-stories-downloader"
+  },
+  {
+   "actor": "khadinakbar/douyin-transcripts-scraper",
+   "title": "Douyin Transcripts Scraper",
+   "what": "Get Douyin video transcripts from links, share text or IDs, with timed cues, word timings, optional translation and SRT/VTT/TXT/JSON files.",
+   "subcategory": "douyin transcripts",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "maxVideos",
+    "targetLanguage",
+    "transcriptMode",
+    "exportSubtitles",
+    "includeWordTimestamps",
+    "responseFormat",
+    "maxDurationMinutes"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.douyin.com/video/7534679152504376595"
+    ],
+    "maxVideos": 10,
+    "targetLanguage": "original",
+    "transcriptMode": "auto",
+    "exportSubtitles": true,
+    "includeWordTimestamps": true,
+    "responseFormat": "detailed",
+    "maxDurationMinutes": 10
+   },
+   "keyOutput": [
+    "awemeId",
+    "videoUrl",
+    "caption",
+    "durationSeconds",
+    "createdAt",
+    "likeCount",
+    "commentCount",
+    "shareCount",
+    "collectCount",
+    "playCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-minute",
+    "usd": 0.014
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/douyin-transcripts-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-page-video-downloader",
+   "title": "Facebook Page Video Downloader",
+   "what": "Discover videos from public Facebook Page Videos and Reels tabs, paginate and deduplicate results, and save bounded MP4 files with source metadata and download status.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "pageUrls",
+    "mode",
+    "maxVideos",
+    "maxScans",
+    "downloadMp4",
+    "quality",
+    "maxFileSizeMB",
+    "maxTotalDownloadMB"
+   ],
+   "exampleInput": {
+    "pageUrls": [
+     "https://www.facebook.com/NASA/"
+    ],
+    "mode": "feed",
+    "maxVideos": 10,
+    "maxScans": 2,
+    "downloadMp4": true,
+    "quality": "sd",
+    "maxFileSizeMB": 25,
+    "maxTotalDownloadMB": 100
+   },
+   "keyOutput": [
+    "videoId",
+    "pageUrl",
+    "videoUrl",
+    "mediaType",
+    "downloadUrl",
+    "sdDownloadUrl",
+    "hdDownloadUrl",
+    "caption",
+    "authorName",
+    "thumbnailUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-result",
+    "usd": 0.0005
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-page-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/instagram-video-downloader",
+   "title": "Instagram Video Downloader",
+   "what": "Download public Instagram Reels, video posts and IGTV by URL, with direct MP4 link, thumbnail, caption, plays, likes, comments, audio track and owner.",
+   "subcategory": "instagram",
+   "requiredInput": [
+    "urls"
+   ],
+   "keyInput": [
+    "urls",
+    "maxVideos"
+   ],
+   "exampleInput": {
+    "urls": [
+     "https://www.instagram.com/reel/DLDXI0fylTC/"
+    ],
+    "maxVideos": 100
+   },
+   "keyOutput": [
+    "videoUrl",
+    "thumbnailUrl",
+    "displayUrl",
+    "caption",
+    "durationSeconds",
+    "width",
+    "height",
+    "hasAudio",
+    "viewCount",
+    "playCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-downloaded",
+    "usd": 0.007
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/instagram-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/loom-video-downloader",
+   "title": "Loom Video Downloader: MP4 Link and Details",
+   "what": "Turn public Loom share and embed links into temporary MP4 download links with title, owner, views, duration and thumbnails.",
+   "subcategory": "loom video downloader",
+   "requiredInput": [
+    "loomUrls"
+   ],
+   "keyInput": [
+    "loomUrls",
+    "maxVideos",
+    "saveMp4ToStorage",
+    "includeCaptionText",
+    "useBackupRouteOnly"
+   ],
+   "exampleInput": {
+    "loomUrls": [
+     "https://www.loom.com/share/002508e86fde4232bb8de474eb5c65c4"
+    ],
+    "maxVideos": 20,
+    "saveMp4ToStorage": false,
+    "includeCaptionText": false,
+    "useBackupRouteOnly": false
+   },
+   "keyOutput": [
+    "videoId",
+    "sourceUrl",
+    "status",
+    "downloadUrl",
+    "streamFormat",
+    "downloadable",
+    "title",
+    "description",
+    "ownerName",
+    "thumbnailUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-result",
+    "usd": 0.0025
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/loom-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/pinterest-video-downloader",
+   "title": "Pinterest Video Downloader — MP4 + HLS Links",
+   "what": "Download Pinterest videos with direct MP4 and HLS links, thumbnail, creator, duration and stats from pin URLs, pin.it links, IDs or a search keyword.",
+   "subcategory": "pinterest video downloader",
+   "keyInput": [
+    "pinUrls",
+    "boardOrProfileUrls",
+    "searchQuery",
+    "maxResults",
+    "saveVideo",
+    "includeHls",
+    "videoQuality"
+   ],
+   "exampleInput": {
+    "pinUrls": [
+     "https://www.pinterest.com/pin/351912467391055/"
+    ],
+    "searchQuery": "cooking recipe",
+    "maxResults": 50,
+    "saveVideo": false,
+    "includeHls": true,
+    "videoQuality": "best"
+   },
+   "keyOutput": [
+    "pinId",
+    "pinUrl",
+    "title",
+    "description",
+    "destinationUrl",
+    "createdAt",
+    "boardName",
+    "boardUrl",
+    "isVideo",
+    "videoUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-downloaded",
+    "usd": 0.004
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pinterest-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/rumble-video-scraper",
+   "title": "Rumble Scraper: Videos, Channels, Comments & Transcripts",
+   "what": "Scrape Rumble videos by search term, channel or link: title, views, date, duration and channel, plus optional likes and description, full transcripts with timestamps and all public comments.",
+   "subcategory": "rumble video",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "searchQueries",
+    "channels",
+    "videoUrls",
+    "maxVideos",
+    "includeDetails",
+    "includeTranscript",
+    "includeComments"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "searchQueries": [
+     "bitcoin"
+    ],
+    "channels": [
+     "Bongino"
+    ],
+    "videoUrls": [
+     "https://rumble.com/v7jhi1k-bitcoin-bottom-is-in-will-it-get-worse.html"
+    ],
+    "maxVideos": 50,
+    "includeDetails": false,
+    "includeTranscript": false,
+    "includeComments": false
+   },
+   "keyOutput": [
+    "recordType",
+    "rowId",
+    "sourceType",
+    "sourceInput",
+    "position",
+    "videoId",
+    "url",
+    "title",
+    "description",
+    "thumbnail"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video",
+    "usd": 0.0007
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/rumble-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/snapchat-video-downloader",
+   "title": "Snapchat Video Downloader",
+   "what": "Download public Snapchat Spotlight videos as MP4 files from video links, share links or the trending feed, with views, likes, duration, creator and date.",
+   "subcategory": "snapchat video downloader",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "saveVideoToStore",
+    "maxResults",
+    "useDirectFirst",
+    "maxVideoSizeMb",
+    "concurrency",
+    "feedSamples",
+    "country"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://www.snapchat.com/spotlight"
+    ],
+    "saveVideoToStore": true,
+    "maxResults": 3,
+    "useDirectFirst": true,
+    "maxVideoSizeMb": 25,
+    "concurrency": 5
+   },
+   "keyOutput": [
+    "url",
+    "canonicalUrl",
+    "videoId",
+    "downloadUrl",
+    "apifyVideoUrl",
+    "thumbnailUrl",
+    "title",
+    "description",
+    "caption",
+    "creatorUsername"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-downloaded",
+    "usd": 0.005
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/snapchat-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/tiktok-live-search-scraper",
+   "title": "TikTok Live Search Scraper",
+   "what": "Search public TikTok LIVE rooms by keyword.",
+   "subcategory": "tiktok",
+   "requiredInput": [
+    "keywords"
+   ],
+   "keyInput": [
+    "keywords",
+    "maxResultsPerKeyword",
+    "region",
+    "minViewers",
+    "dedupeAcrossKeywords",
+    "includeStreamUrls"
+   ],
+   "exampleInput": {
+    "keywords": [],
+    "maxResultsPerKeyword": 10,
+    "region": "US",
+    "minViewers": 0,
+    "dedupeAcrossKeywords": true,
+    "includeStreamUrls": false
+   },
+   "keyOutput": [
+    "keyword",
+    "rank",
+    "roomId",
+    "roomTitle",
+    "liveUrl",
+    "username",
+    "nickname",
+    "profileUrl",
+    "userId",
+    "followerCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "live-room-found",
+    "usd": 0.004
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-live-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-live-status-monitor",
+   "title": "TikTok Live Status Monitor",
+   "what": "Check TikTok LIVE status from usernames or profile URLs, with live flag, room title, viewer count and start time.",
+   "subcategory": "tiktok",
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "maxItems",
+    "includeOffline",
+    "includeStreamUrls"
+   ],
+   "exampleInput": {
+    "usernames": [
+     "tiktok"
+    ],
+    "maxItems": 20,
+    "includeOffline": true,
+    "includeStreamUrls": false
+   },
+   "keyOutput": [
+    "inputUsername",
+    "username",
+    "profileUrl",
+    "liveUrl",
+    "isLive",
+    "status",
+    "nickname",
+    "verified",
+    "avatarUrl",
+    "followerCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "live-status-checked",
+    "usd": 0.006
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-live-status-monitor"
+  },
+  {
+   "actor": "khadinakbar/tiktok-no-watermark-downloader",
+   "title": "TikTok Video Downloader - No Watermark MP4 + MP3",
+   "what": "Download TikTok videos as no-watermark MP4 files plus optional MP3 audio and cover image, saved as permanent Apify Key-Value store URLs.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "videoUrls",
+    "profiles",
+    "videoIds",
+    "maxVideos",
+    "maxVideosPerProfile",
+    "postedAfter",
+    "postedBefore",
+    "onlyNewVideos"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.tiktok.com/@mrbeast/video/7654638524729216287"
+    ],
+    "profiles": [
+     "@nasa",
+     "https://www.tiktok.com/@mrbeast"
+    ],
+    "videoIds": [
+     "7654638524729216287"
+    ],
+    "maxVideos": 50,
+    "maxVideosPerProfile": 20,
+    "postedAfter": "7 days",
+    "onlyNewVideos": false
+   },
+   "keyOutput": [
+    "videoId",
+    "videoUrl",
+    "authorUsername",
+    "authorNickname",
+    "caption",
+    "createdAt",
+    "durationMs",
+    "width",
+    "height",
+    "playCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-downloaded",
+    "usd": 0.01
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-no-watermark-downloader"
+  },
+  {
+   "actor": "khadinakbar/tiktok-transcript-scraper",
+   "title": "TikTok Transcript Scraper",
+   "what": "AI transcript extractor for TikTok videos.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "videoUrls",
+    "startUrls",
+    "useAiFallback",
+    "maxTranscripts",
+    "language"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.tiktok.com/@stoolpresidente/video/7499229683859426602"
+    ],
+    "useAiFallback": false,
+    "maxTranscripts": 100,
+    "language": "en"
+   },
+   "keyOutput": [
+    "videoId",
+    "url",
+    "transcript",
+    "segments",
+    "webvtt",
+    "isAiTranscript",
+    "language",
+    "source",
+    "status",
+    "note"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-native",
+    "usd": 0.0055
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-transcript-scraper"
+  },
+  {
+   "actor": "khadinakbar/video-intelligence-analyzer",
+   "title": "AI Video Analyzer - Transcript, Summary & Hooks",
+   "what": "Turn YouTube, TikTok and Instagram speech into transcripts, source-linked summaries, chapters, claims, actions and answers.",
+   "subcategory": "video intelligence analyzer",
+   "keyInput": [
+    "videoUrls",
+    "mode",
+    "includeVisual",
+    "questions",
+    "focus",
+    "outputLanguage",
+    "transcriptLanguage",
+    "maxVideos"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.youtube.com/watch?v=bjVIDXPP7Uk"
+    ],
+    "mode": "analyze",
+    "includeVisual": false,
+    "focus": "general",
+    "outputLanguage": "English",
+    "maxVideos": 10
+   },
+   "keyOutput": [
+    "recordId",
+    "sourceUrl",
+    "platform",
+    "videoId",
+    "title",
+    "status",
+    "agentSummary",
+    "transcript",
+    "analysis",
+    "visual"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "analyzed-video",
+    "usd": 0.045
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/video-intelligence-analyzer"
+  },
+  {
+   "actor": "khadinakbar/video-subtitle-extractor",
+   "title": "Video & Podcast Transcript Extractor",
+   "what": "Transcripts and subtitles from any video, podcast feed or audio file: YouTube, TikTok, Vimeo, X, Instagram and 1,000+ sites.",
+   "subcategory": "video subtitle",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "maxVideosPerPlaylist",
+    "preferredLanguages",
+    "outputFormat",
+    "useWhisperFallback",
+    "maxEpisodesPerFeed",
+    "onlyNewEpisodes",
+    "episodesSince"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+     }
+    ],
+    "maxVideosPerPlaylist": 20,
+    "preferredLanguages": [
+     "en"
+    ],
+    "outputFormat": "json",
+    "useWhisperFallback": true,
+    "maxEpisodesPerFeed": 10,
+    "onlyNewEpisodes": false
+   },
+   "keyOutput": [
+    "videoUrl",
+    "platform",
+    "title",
+    "channel",
+    "channelUrl",
+    "durationSeconds",
+    "viewCount",
+    "likeCount",
+    "uploadDate",
+    "thumbnail"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-extracted",
+    "usd": 0.005
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/video-subtitle-extractor"
+  },
+  {
+   "actor": "khadinakbar/youtube-channel-scraper",
+   "title": "YouTube Channel Scraper",
+   "what": "Scrape public YouTube channel profiles and recent videos by URL, channel ID or @handle, with subscribers, views, links, country, tags and video listings.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "channelUrls"
+   ],
+   "keyInput": [
+    "channelUrls",
+    "maxVideosPerChannel",
+    "includeShorts",
+    "maxShortsPerChannel",
+    "sortVideosBy",
+    "providerMode"
+   ],
+   "exampleInput": {
+    "channelUrls": [
+     "https://www.youtube.com/@Apify"
+    ],
+    "maxVideosPerChannel": 1,
+    "includeShorts": false,
+    "maxShortsPerChannel": 0,
+    "sortVideosBy": "latest",
+    "providerMode": "auto",
+    "country": "US",
+    "language": "en"
+   },
+   "keyOutput": [
+    "type",
+    "source",
+    "input",
+    "channelId",
+    "handle",
+    "channelName",
+    "channelUrl",
+    "handleUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "channel-profile",
+    "usd": 0.006
+   },
+   "users30d": 1,
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-channel-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-channel-statistics-scraper",
+   "title": "YouTube Channel Stats Checker: Subscribers, Views & Links",
+   "what": "Bulk enrich known YouTube channels with public statistics only — subscribers, views, video count, joined date, country.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "channelUrls"
+   ],
+   "keyInput": [
+    "channelUrls",
+    "maxChannels",
+    "includeDescription",
+    "providerMode",
+    "country",
+    "language",
+    "minSubscribers",
+    "maxSubscribers"
+   ],
+   "exampleInput": {
+    "channelUrls": [
+     "@Apify"
+    ],
+    "maxChannels": 2,
+    "includeDescription": true,
+    "providerMode": "auto",
+    "country": "US",
+    "language": "en"
+   },
+   "keyOutput": [
+    "input",
+    "channelId",
+    "channelUrl",
+    "handle",
+    "handleUrl",
+    "title",
+    "description",
+    "subscriberCount",
+    "subscriberCountText",
+    "viewCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "channel-stats",
+    "usd": 0.0035
+   },
+   "users30d": 1,
+   "playbooks": [
+    "youtube-creator-discovery",
+    "creator-vetting-report",
+    "social-presence-competitor-audit"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-channel-statistics-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-community-posts-scraper",
+   "title": "YouTube Community Posts Scraper",
+   "what": "Scrape public YouTube Community posts from channel handles, channel URLs, channel IDs or post URLs, with text, media, likes, timestamps, linked videos and channel metadata.",
+   "subcategory": "youtube",
+   "keyInput": [
+    "channelUrls",
+    "postUrls",
+    "maxPosts",
+    "maxPagesPerChannel",
+    "exactPublishedDate",
+    "newPostsOnly",
+    "sourceMode",
+    "connectionMode"
+   ],
+   "exampleInput": {
+    "channelUrls": [
+     "https://www.youtube.com/@MrBeast"
+    ],
+    "postUrls": [],
+    "maxPosts": 20,
+    "maxPagesPerChannel": 5,
+    "exactPublishedDate": false,
+    "newPostsOnly": false,
+    "sourceMode": "auto",
+    "connectionMode": "auto"
+   },
+   "keyOutput": [
+    "recordType",
+    "postId",
+    "postUrl",
+    "postType",
+    "content",
+    "imageUrl",
+    "imageUrls",
+    "poll",
+    "likeCount",
+    "likeCountText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "community-post",
+    "usd": 0.0027
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-community-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/bilibili-scraper",
+   "title": "Bilibili Scraper - Creator & Video Growth Tracker",
+   "what": "Track Bilibili (哔哩哔哩) creators, keywords and videos.",
+   "subcategory": "bilibili",
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-tracked",
+    "usd": 0.0025
+   },
+   "schema": "store-only",
+   "url": "https://apify.com/khadinakbar/bilibili-scraper"
+  },
+  {
+   "actor": "khadinakbar/douyin-video-scraper",
+   "title": "Douyin Video Scraper - Metadata from URLs & Aweme IDs",
+   "what": "Scrape public Douyin (抖音) videos from URLs, share links or aweme IDs, one row per video for China-market research.",
+   "subcategory": "douyin video",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "maxVideos"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.douyin.com/video/7577614489533680959"
+    ],
+    "maxVideos": 10
+   },
+   "keyOutput": [
+    "awemeId",
+    "videoUrl",
+    "sourceUrl",
+    "input",
+    "caption",
+    "createTime",
+    "durationSec",
+    "likeCount",
+    "commentCount",
+    "shareCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-scraped",
+    "usd": 0.0072
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/douyin-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-media-downloader",
+   "title": "Facebook Media Downloader - Photos, Reels, Videos",
+   "what": "Get direct links for public Facebook photos, photo posts, Reels and videos by link, ID or earlier dataset.",
+   "subcategory": "facebook",
+   "keyInput": [
+    "mediaUrls",
+    "photoIds",
+    "videoIds",
+    "maxMedia",
+    "mediaTypes",
+    "preferredQuality",
+    "skipEarlierRuns",
+    "historyName"
+   ],
+   "exampleInput": {
+    "mediaUrls": [
+     "https://www.facebook.com/photo.php"
+    ],
+    "photoIds": [
+     "1635563591272344"
+    ],
+    "videoIds": [
+     "1535656380759655"
+    ],
+    "maxMedia": 20,
+    "mediaTypes": [],
+    "preferredQuality": "hd",
+    "skipEarlierRuns": false,
+    "historyName": "default"
+   },
+   "keyOutput": [
+    "mediaId",
+    "sourceUrl",
+    "mediaType",
+    "mimeType",
+    "downloadUrl",
+    "hdDownloadUrl",
+    "hlsManifestUrl",
+    "storedFileUrl",
+    "title",
+    "caption"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "media-resolved",
+    "usd": 0.008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/facebook-media-downloader"
+  },
+  {
+   "actor": "khadinakbar/kwai-video-scraper",
+   "title": "Kwai Scraper: Videos, Creators, Hashtags & Search",
+   "what": "Scrape Kwai short videos by keyword, hashtag, creator, playlist or link.",
+   "subcategory": "kwai video",
+   "keyInput": [
+    "searchTerms",
+    "hashtags",
+    "creators",
+    "startUrls",
+    "maxItems",
+    "maxItemsPerSource",
+    "creatorOutput",
+    "searchIncludesHashtag"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "futebol"
+    ],
+    "hashtags": [],
+    "creators": [],
+    "startUrls": [],
+    "maxItems": 100,
+    "maxItemsPerSource": 100,
+    "creatorOutput": "videos",
+    "searchIncludesHashtag": false
+   },
+   "keyOutput": [
+    "type",
+    "videoId",
+    "url",
+    "caption",
+    "hashtags",
+    "postedAt",
+    "viewCount",
+    "likeCount",
+    "commentCount",
+    "shareCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/kwai-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/loom-transcript-scraper",
+   "title": "Loom Transcript Scraper - Text, SRT & VTT",
+   "what": "Turn public Loom videos, folders or page links into transcripts with speakers, chapters, jump links, SRT and VTT.",
+   "subcategory": "loom transcript",
+   "keyInput": [
+    "loomUrls",
+    "startUrls",
+    "pageUrls",
+    "outputFormats",
+    "includeMetadata",
+    "includeCaptionFiles",
+    "speakerNames",
+    "removeFillerWords"
+   ],
+   "exampleInput": {
+    "loomUrls": [
+     "https://www.loom.com/share/002508e86fde4232bb8de474eb5c65c4"
+    ],
+    "pageUrls": [
+     "https://www.example.com/help/getting-started"
+    ],
+    "includeMetadata": true,
+    "includeCaptionFiles": true,
+    "speakerNames": {
+     "0": "Alex",
+     "1": "Sam"
+    },
+    "removeFillerWords": false
+   },
+   "keyOutput": [
+    "videoId",
+    "sourceUrl",
+    "status",
+    "error",
+    "title",
+    "description",
+    "ownerName",
+    "createdAt",
+    "privacy",
+    "durationSeconds"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-extracted",
+    "usd": 0.0006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/loom-transcript-scraper"
+  },
+  {
+   "actor": "khadinakbar/terabox-video-downloader",
+   "title": "Terabox Share Link Scraper (Files, Folders, MD5)",
+   "what": "List the files inside public TeraBox share links: file names, sizes, types, MD5 hashes, folder paths and thumbnails.",
+   "subcategory": "terabox video downloader",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "authMode",
+    "teraboxNdus",
+    "maxFiles",
+    "recursive"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://1024terabox.com/s/1LNr3tyl5pI5KUM8BecGtyQ"
+    ],
+    "authMode": "auto",
+    "maxFiles": 200,
+    "recursive": true
+   },
+   "keyOutput": [
+    "sourceUrl",
+    "shareUrl",
+    "resolvedDomain",
+    "shareId",
+    "uk",
+    "status",
+    "failureKind",
+    "fileName",
+    "fsId",
+    "sizeBytes"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "file-extracted",
+    "usd": 0.004
+   },
+   "leaveEmpty": [
+    "teraboxApiKey",
+    "teraboxApiSecret"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/terabox-video-downloader"
+  },
+  {
+   "actor": "khadinakbar/tiktok-profile-videos-scraper",
+   "title": "TikTok Profile Videos Scraper - All Posts & Stats",
+   "what": "Get every public video from TikTok profiles by username, URL or user id: views, likes, saves, captions, hashtags, subtitle and download links.",
+   "subcategory": "tiktok",
+   "requiredInput": [
+    "profileHandles"
+   ],
+   "keyInput": [
+    "profileHandles",
+    "usernames",
+    "startUrls",
+    "userIds",
+    "sections",
+    "maxVideosPerProfile"
+   ],
+   "exampleInput": {
+    "profileHandles": [
+     "stoolpresidente"
+    ],
+    "maxVideosPerProfile": 10,
+    "maxPagesPerProfile": 1,
+    "maxTotalVideos": 50,
+    "sortBy": "latest",
+    "region": "US",
+    "trim": true,
+    "includeRawData": false
+   },
+   "keyOutput": [
+    "recordType",
+    "sourceType",
+    "provider",
+    "input",
+    "profileHandle",
+    "sortBy",
+    "resultPosition",
+    "page"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-scraped",
+    "usd": 0.00072
+   },
+   "role": true,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-profile-videos-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-slideshow-downloader",
+   "title": "TikTok Slideshow Downloader",
+   "what": "Save public TikTok slideshow photos with custom filenames, labels, SHA-256 checksums and an archive manifest.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "slideshowUrls",
+    "maxSlideshows",
+    "maxPhotos",
+    "saveFiles",
+    "maxItems",
+    "fileNamePattern",
+    "postRequests",
+    "connectionMode"
+   ],
+   "exampleInput": {
+    "slideshowUrls": [
+     "https://www.tiktok.com/@tiktok/photo/7498924643227536645"
+    ],
+    "maxSlideshows": 10,
+    "maxPhotos": 35,
+    "saveFiles": true,
+    "maxItems": 3,
+    "fileNamePattern": "{postId}-photo-{photoIndex}.{extension}"
+   },
+   "keyOutput": [
+    "slideshowUrl",
+    "sourceUrl",
+    "postId",
+    "photoIndex",
+    "photoCount",
+    "sourceImageUrl",
+    "downloadUrl",
+    "width",
+    "height",
+    "bytes"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "photo-downloaded",
+    "usd": 0.0001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-slideshow-downloader"
+  },
+  {
+   "actor": "khadinakbar/tiktok-video-scraper",
+   "title": "TikTok Video Scraper - Video Details & Profile Feeds",
+   "what": "Scrape TikTok video details and creator profile videos, with captions, metrics, direct video URLs, transcripts and hashtags.",
+   "subcategory": "tiktok",
+   "keyInput": [
+    "videoUrls",
+    "profileHandles",
+    "maxVideosPerProfile",
+    "maxPagesPerProfile",
+    "maxTotalVideos",
+    "sortBy",
+    "region",
+    "getTranscript"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.tiktok.com/@stoolpresidente/video/7324105620095765765"
+    ],
+    "profileHandles": [
+     "stoolpresidente"
+    ],
+    "maxVideosPerProfile": 5,
+    "maxPagesPerProfile": 1,
+    "maxTotalVideos": 100,
+    "sortBy": "latest",
+    "region": "US",
+    "getTranscript": false
+   },
+   "keyOutput": [
+    "recordType",
+    "sourceType",
+    "provider",
+    "input",
+    "profileHandle",
+    "sortBy",
+    "resultPosition",
+    "page",
+    "videoId",
+    "videoUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-scraped",
+    "usd": 0.0045
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/tiktok-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/toutiao-scraper",
+   "title": "Toutiao Scraper: Articles, Comments & Hot List",
+   "what": "Scrape Toutiao (今日头条): the hot list, full article and video details, comments and a user's articles.",
+   "subcategory": "toutiao",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "posts",
+    "users",
+    "maxItems",
+    "includeVideoLinks"
+   ],
+   "exampleInput": {
+    "mode": "hotList",
+    "posts": [
+     "https://www.toutiao.com/article/7716867398976078336/"
+    ],
+    "users": [
+     "https://www.toutiao.com/c/user/3348826768/"
+    ],
+    "maxItems": 20,
+    "includeVideoLinks": false
+   },
+   "keyOutput": [
+    "rowId",
+    "recordType",
+    "mode",
+    "sourceInput",
+    "position",
+    "lookupStatus",
+    "id",
+    "url",
+    "title",
+    "text"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "article",
+    "usd": 0.0018
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/toutiao-scraper"
+  },
+  {
+   "actor": "khadinakbar/wechat-channels-video-scraper",
+   "title": "WeChat Channels Scraper: Creator Videos, Comments & Details",
+   "what": "Scrape WeChat Channels (视频号): a creator's videos with likes, saves, shares and comment counts, video comments with likes and region, full video details from ids or share links, and creator profiles.",
+   "subcategory": "wechat channels video",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "creators",
+    "videos",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "mode": "creatorVideos",
+    "creators": [
+     "v2_060000231003b20faec8c6e4811dc1d4c602ee30b0771bbcf220c67926bb76ab7702ac335a53@finder"
+    ],
+    "maxResults": 15
+   },
+   "keyOutput": [
+    "recordType",
+    "rowId",
+    "sourceType",
+    "sourceInput",
+    "position",
+    "detailsStatus",
+    "videoId",
+    "objectNonceId",
+    "shareUrl",
+    "title"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page",
+    "usd": 0.075
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/wechat-channels-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/whatnot-scraper",
+   "title": "Whatnot Scraper: Sellers, Live Shows & Listings",
+   "what": "Scrape Whatnot sellers, live shows, listings, reviews and top-seller boards: prices, viewers, followers, items sold, ratings.",
+   "subcategory": "whatnot",
+   "keyInput": [
+    "searchQueries",
+    "searchFor",
+    "sellers",
+    "sellerData",
+    "maxItemsPerSeller",
+    "categories",
+    "categoryData",
+    "showLinks"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "pokemon"
+    ],
+    "searchFor": [
+     "listings"
+    ],
+    "sellerData": [
+     "profile"
+    ],
+    "maxItemsPerSeller": 100,
+    "categoryData": [
+     "liveShows"
+    ]
+   },
+   "keyOutput": [
+    "type",
+    "id",
+    "url",
+    "title",
+    "description",
+    "condition",
+    "itemFacts",
+    "price",
+    "currency",
+    "saleType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "row-saved",
+    "usd": 0.0008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/whatnot-scraper"
+  },
+  {
+   "actor": "khadinakbar/whop-content-rewards-scraper",
+   "title": "Whop Content Rewards Scraper: Clipping Campaigns",
+   "what": "Get every live Whop Content Rewards clipping and UGC campaign: pay per 1,000 views on TikTok, Instagram, YouTube and X, max pay per post, budget left, views, creators, days of budget left.",
+   "subcategory": "whop content rewards",
+   "keyInput": [
+    "maxItems",
+    "sortBy",
+    "platforms",
+    "minPayPer1kViews",
+    "minBudgetLeftUsd",
+    "categories",
+    "keyword",
+    "campaignType"
+   ],
+   "exampleInput": {
+    "maxItems": 20,
+    "sortBy": "highest_pay",
+    "campaignType": "any"
+   },
+   "keyOutput": [
+    "id",
+    "url",
+    "title",
+    "brand",
+    "brandHandle",
+    "brandVerified",
+    "brandLogoUrl",
+    "campaignType",
+    "status",
+    "category"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "campaign-scraped",
+    "usd": 0.0004
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/whop-content-rewards-scraper"
+  },
+  {
+   "actor": "khadinakbar/xigua-video-scraper",
+   "title": "Xigua Video Scraper: Videos, Creators, Comments & Search",
+   "what": "Scrape Xigua Video (西瓜视频): keyword search, a creator's videos, video details, comments and creator profiles.",
+   "subcategory": "xigua video",
+   "requiredInput": [
+    "mode"
+   ],
+   "keyInput": [
+    "mode",
+    "creators",
+    "searchQueries",
+    "videos",
+    "maxItems",
+    "sortBy",
+    "minDurationSec",
+    "maxDurationSec"
+   ],
+   "exampleInput": {
+    "mode": "creatorVideos",
+    "creators": [
+     "https://www.ixigua.com/home/3348826768"
+    ],
+    "searchQueries": [
+     "北京故宫"
+    ],
+    "videos": [
+     "https://www.ixigua.com/7258604127574295092"
+    ],
+    "maxItems": 20,
+    "sortBy": "default"
+   },
+   "keyOutput": [
+    "rowId",
+    "recordType",
+    "mode",
+    "sourceInput",
+    "position",
+    "lookupStatus",
+    "id",
+    "url",
+    "title",
+    "description"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video",
+    "usd": 0.0024
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/xigua-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/yahoo-search-scraper",
+   "title": "Yahoo Search Scraper: Web, Images & Videos",
+   "what": "Scrape Yahoo search results for any keyword: web results with ads, AI answer, 'people also ask' and related searches, plus Yahoo Images and Yahoo Videos.",
+   "subcategory": "yahoo search",
+   "requiredInput": [
+    "keywords"
+   ],
+   "keyInput": [
+    "keywords",
+    "mode",
+    "maxResultsPerKeyword",
+    "country",
+    "language"
+   ],
+   "exampleInput": {
+    "keywords": [
+     "best running shoes"
+    ],
+    "mode": "web",
+    "maxResultsPerKeyword": 20
+   },
+   "keyOutput": [
+    "id",
+    "mode",
+    "keyword",
+    "position",
+    "page",
+    "title",
+    "url",
+    "displayedUrl",
+    "snippet",
+    "date"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.0006
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/yahoo-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/youku-video-scraper",
+   "title": "Youku Scraper: Videos, Shows, Episodes & Hot Lists",
+   "what": "Scrape Youku (优酷) video and episode details by link or ID, every episode of a show, and channel hot lists.",
+   "subcategory": "youku video",
+   "keyInput": [
+    "videos",
+    "creators",
+    "channels",
+    "searchQueries",
+    "maxItems"
+   ],
+   "exampleInput": {
+    "videos": [
+     "https://v.youku.com/v_show/id_XNjU4OTM2OTMzNg==.html",
+     "https://v.youku.com/video"
+    ],
+    "maxItems": 20
+   },
+   "keyOutput": [
+    "rowId",
+    "recordType",
+    "sourceType",
+    "sourceInput",
+    "position",
+    "lookupStatus",
+    "url",
+    "title",
+    "description",
+    "videoId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youku-video-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-ai-transcript-extractor",
+   "title": "YouTube AI Transcript Extractor",
+   "what": "Extract YouTube transcripts with an AI-generated summary, topics, chapters, action items, sentiment and quotable highlights.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "videoUrls"
+   ],
+   "keyInput": [
+    "videoUrls",
+    "includeSummary",
+    "summaryLength",
+    "includeTopics",
+    "includeChapters",
+    "includeActionItems",
+    "includeSentiment",
+    "includeQuotes"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ],
+    "includeSummary": true,
+    "summaryLength": "medium",
+    "includeTopics": true,
+    "includeChapters": true,
+    "includeActionItems": false,
+    "includeSentiment": false,
+    "includeQuotes": false
+   },
+   "keyOutput": [
+    "videoId",
+    "videoUrl",
+    "title",
+    "channelName",
+    "channelUrl",
+    "publishedAt",
+    "durationSeconds",
+    "viewCount",
+    "thumbnail",
+    "transcriptText"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-extracted",
+    "usd": 0.005
+   },
+   "leaveEmpty": [
+    "anthropicApiKey"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-ai-transcript-extractor"
+  },
+  {
+   "actor": "khadinakbar/youtube-channel-search-scraper",
+   "title": "YouTube Channel Search Scraper",
+   "what": "Search public YouTube channels by keyword.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "searchUrls",
+    "maxResultsPerQuery",
+    "maxResultsTotal",
+    "minSubscribers",
+    "maxSubscribers",
+    "verifiedOnly",
+    "country"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "personal finance"
+    ],
+    "searchUrls": [],
+    "maxResultsPerQuery": 10,
+    "maxResultsTotal": 50,
+    "minSubscribers": 0,
+    "maxSubscribers": 0,
+    "verifiedOnly": false,
+    "country": "US"
+   },
+   "keyOutput": [
+    "type",
+    "query",
+    "position",
+    "source",
+    "channelId",
+    "handle",
+    "channelName",
+    "channelUrl",
+    "handleUrl",
+    "descriptionSnippet"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "channel-found",
+    "usd": 0.00125
+   },
+   "playbooks": [
+    "youtube-creator-discovery"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-channel-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-channel-videos-scraper",
+   "title": "YouTube Channel Videos Scraper — Metadata & Metrics",
+   "what": "Scrape public YouTube channel videos and Shorts with titles, descriptions, dates, views, likes, comments, duration, thumbnails, and channel metadata.",
+   "subcategory": "youtube",
+   "requiredInput": [
+    "channelUrls"
+   ],
+   "keyInput": [
+    "channelUrls",
+    "contentType",
+    "maxVideosPerChannel",
+    "maxPagesPerContentType",
+    "maxTotalVideos",
+    "sortBy",
+    "publishedAfter",
+    "publishedBefore"
+   ],
+   "exampleInput": {
+    "channelUrls": [
+     "https://www.youtube.com/@MrBeast"
+    ],
+    "contentType": "videos",
+    "maxVideosPerChannel": 10,
+    "maxPagesPerContentType": 1,
+    "maxTotalVideos": 10,
+    "sortBy": "latest",
+    "publishedAfter": "2025-01-01",
+    "publishedBefore": "2025-12-31"
+   },
+   "keyOutput": [
+    "recordType",
+    "contentType",
+    "provider",
+    "input",
+    "channelId",
+    "channelHandle",
+    "channelName",
+    "channelUrl",
+    "channelSubscriberCount",
+    "videoId"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-scraped",
+    "usd": 0.0025
+   },
+   "playbooks": [
+    "youtube-creator-discovery"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-channel-videos-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-comments-scraper",
+   "title": "YouTube Comments Scraper (with Replies)",
+   "what": "Scrape YouTube comments and replies from videos and Shorts by URL or ID.",
+   "subcategory": "youtube",
+   "keyInput": [
+    "startUrls",
+    "videoIds",
+    "maxComments",
+    "includeReplies",
+    "sortBy",
+    "publishedAfter"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+     }
+    ],
+    "videoIds": [],
+    "maxComments": 1,
+    "includeReplies": false,
+    "sortBy": "top"
+   },
+   "keyOutput": [
+    "video_id",
+    "video_title",
+    "video_url",
+    "comment_id",
+    "comment_text",
+    "author_name",
+    "author_channel_url",
+    "author_channel_id"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "scraped-comment",
+    "usd": 0.0006
+   },
+   "role": true,
+   "playbooks": [
+    "social-listening",
+    "youtube-transcripts-and-comments"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-playlist-scraper",
+   "title": "YouTube Playlist Scraper — Public Video Metadata",
+   "what": "Extract public YouTube playlist videos in order and optionally download each one as an MP4 (360p to 4K).",
+   "subcategory": "youtube",
+   "keyInput": [
+    "playlists",
+    "maxResults",
+    "includeTranscripts",
+    "transcriptLanguage",
+    "channels",
+    "maxPlaylistsPerChannel",
+    "onlyNewVideos",
+    "monitorName"
+   ],
+   "exampleInput": {
+    "playlists": [
+     "https://www.youtube.com/playlist"
+    ],
+    "maxResults": 25,
+    "includeTranscripts": false,
+    "transcriptLanguage": "en",
+    "channels": [],
+    "maxPlaylistsPerChannel": 50,
+    "onlyNewVideos": false,
+    "monitorName": "youtube-playlist-monitor"
+   },
+   "keyOutput": [
+    "playlistId",
+    "playlistUrl",
+    "playlistTitle",
+    "playlistOwnerName",
+    "playlistTotalVideos",
+    "playlistViewCount",
+    "playlistLastUpdated",
+    "position",
+    "videoId",
+    "videoUrl"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "video-scraped",
+    "usd": 0.001
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-playlist-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-transcript-extractor",
+   "title": "YouTube Transcript and Subtitle Data Scraper",
+   "what": "Extract YouTube transcripts from video URLs, playlists, channels or search queries.",
+   "subcategory": "youtube",
+   "keyInput": [
+    "videoUrls",
+    "channelUrl",
+    "playlistUrl",
+    "searchQuery",
+    "maxResults",
+    "language",
+    "includeMetadata",
+    "outputFormat"
+   ],
+   "exampleInput": {
+    "videoUrls": [
+     "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    ],
+    "channelUrl": "https://www.youtube.com/@mkbhd",
+    "searchQuery": "how to use ChatGPT for business",
+    "maxResults": 10,
+    "language": "en",
+    "includeMetadata": true,
+    "outputFormat": "all"
+   },
+   "keyOutput": [
+    "videoId",
+    "videoUrl",
+    "title",
+    "channelName",
+    "channelId",
+    "channelUrl",
+    "description",
+    "publishedAt",
+    "durationSeconds",
+    "viewCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "transcript-extracted",
+    "usd": 0.005
+   },
+   "playbooks": [
+    "youtube-transcripts-and-comments"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/youtube-transcript-extractor"
+  }
+ ]
+}

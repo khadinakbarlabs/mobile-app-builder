@@ -5,13 +5,13 @@ description: "Deep teardown of a competitor iOS app: install, screen-record onbo
 
 # Dissect Competitor App
 
-Don't just look at the App Store page. Install the app, screen-record, document every screen, and extract the playbook.
+Use [the publisher's App Store Actor](../research-coordinator/references/apify-research.md) or its export for listings, screenshots and reviews. For in-app observations beyond the Actor's output, use the user's dated, permissioned captures.
 
 ## The teardown protocol (run for each competitor)
 
 ### Phase 1: Install + first impression (10 min)
-1. Search App Store, install
-2. Screen record from first tap
+1. Identify the listing from the Actor's output and match it to the supplied capture
+2. Review the supplied recording from first tap
 3. Note: how long until first value? (target: <30 sec)
 4. Note: what they ask for upfront (email? phone? quiz? notif permission?)
 
@@ -25,7 +25,7 @@ Document every screen:
 Look for the "aha moment" — the first screen where the user gets actual value, not setup.
 
 ### Phase 3: Core flow (1 hour)
-Use the app for an hour as a real user. Track:
+Review the supplied core-flow captures. Track:
 - Top 3 actions taken
 - Where you got stuck
 - Where it surprised you (positively / negatively)
@@ -52,7 +52,7 @@ Structured markdown doc per competitor:
 # Competitor: [Name]
 - App Store URL:
 - Category:
-- Estimated MRR (Sensor Tower / Appfigures):
+- Public store fields observed in the Apify run:
 - Main hook (App Store screenshot 1):
 
 ## Onboarding teardown

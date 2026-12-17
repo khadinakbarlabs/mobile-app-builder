@@ -68,5 +68,5 @@ export const useApp = create<AppStore>()((...a) => ({
 
 ## ABSOLUTE NO
 - Don't put server data in Zustand. Use TanStack Query.
-- Don't use AsyncStorage for sensitive tokens. Use expo-secure-store.
+- Keep private values out of AsyncStorage; use expo-secure-store for them.
 - Don't subscribe to whole store; select specific slices.

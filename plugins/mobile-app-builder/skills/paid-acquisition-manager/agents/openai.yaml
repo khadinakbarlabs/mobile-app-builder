@@ -1,0 +1,4 @@
+interface:
+  display_name: Paid Acquisition Manager
+  short_description: Research creative and prepare a measurable app ad test
+  default_prompt: Use $paid-acquisition-manager to propose one ad test with a budget, creative ideas, and a success metric.

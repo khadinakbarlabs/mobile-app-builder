@@ -4,17 +4,20 @@ Every workflow has one department and subcategory. Platform tags describe the pr
 
 Generated from `agency/taxonomy.json`. Installed browsing reads the prepared catalog. Maintainers use the [publisher guide](https://github.com/khadinakbarlabs/expo-mobile-app-builder/blob/main/docs/PUBLISHER-GUIDE.md) in the canonical source checkout.
 
-## Research & intelligence
+## Research desk
 
-Evidence for demand, competitors, user pain, ads and inspiration.
+Evidence for demand, competitors, users, search, social, creators, ads and leads, collected with Apify and turned into decisions.
 
 Specialists: `market-researcher`, `store-intelligence-analyst`, `creator-researcher`, `ads-intelligence-analyst`.
 
 | Subcategory | Workflow | Platform |
 | --- | --- | --- |
-| actor-research | [apify-mobile-research](../skills/apify-mobile-research/guide.md) | shared |
-| actor-research | [command-research](../skills/command-research/guide.md) | shared |
-| actor-research | [command-research-android](../skills/command-research-android/guide.md) | android |
+| ad-intelligence | [ad-intelligence-analyst](../skills/ad-intelligence-analyst/guide.md) | shared |
+| search-visibility | [ai-search-specialist](../skills/ai-search-specialist/guide.md) | shared |
+| research-operations | [apify-mobile-research](../skills/apify-mobile-research/guide.md) | shared |
+| app-store-intelligence | [app-store-analyst](../skills/app-store-analyst/guide.md) | shared |
+| research-operations | [command-research](../skills/command-research/guide.md) | shared |
+| research-operations | [command-research-android](../skills/command-research-android/guide.md) | android |
 | competitor-intelligence | [competitor-aso-teardown](../skills/competitor-aso-teardown/guide.md) | ios |
 | competitor-intelligence | [competitor-feature-matrix](../skills/competitor-feature-matrix/guide.md) | shared |
 | competitor-intelligence | [competitor-onboarding-teardown](../skills/competitor-onboarding-teardown/guide.md) | shared |
@@ -24,8 +27,11 @@ Specialists: `market-researcher`, `store-intelligence-analyst`, `creator-researc
 | competitor-intelligence | [dissect-competitor-app](../skills/dissect-competitor-app/guide.md) | ios |
 | market-discovery | [find-niche](../skills/find-niche/guide.md) | ios |
 | market-discovery | [find-niche-android](../skills/find-niche-android/guide.md) | android |
+| influencer-marketing | [influencer-marketing-manager](../skills/influencer-marketing-manager/guide.md) | shared |
 | user-research | [interview-users](../skills/interview-users/guide.md) | shared |
 | user-research | [jtbd-interview](../skills/jtbd-interview/guide.md) | shared |
+| lead-generation | [lead-generation-specialist](../skills/lead-generation-specialist/guide.md) | shared |
+| market-discovery | [market-trends-analyst](../skills/market-trends-analyst/guide.md) | shared |
 | market-discovery | [market-validation](../skills/market-validation/guide.md) | shared |
 | market-discovery | [market-validation-android](../skills/market-validation-android/guide.md) | android |
 | competitor-intelligence | [mine-competitor-reviews](../skills/mine-competitor-reviews/guide.md) | ios |
@@ -33,9 +39,14 @@ Specialists: `market-researcher`, `store-intelligence-analyst`, `creator-researc
 | market-discovery | [mine-reddit-android-pain-points](../skills/mine-reddit-android-pain-points/guide.md) | android |
 | market-discovery | [mine-reddit-pain-points](../skills/mine-reddit-pain-points/guide.md) | shared |
 | ad-intelligence | [mobile-ad-intelligence](../skills/mobile-ad-intelligence/guide.md) | shared |
-| influencer-intelligence | [mobile-influencer-intelligence](../skills/mobile-influencer-intelligence/guide.md) | shared |
-| store-intelligence | [mobile-store-intelligence](../skills/mobile-store-intelligence/guide.md) | shared |
+| influencer-marketing | [mobile-influencer-intelligence](../skills/mobile-influencer-intelligence/guide.md) | shared |
+| search-visibility | [mobile-seo-intelligence](../skills/mobile-seo-intelligence/guide.md) | shared |
+| app-store-intelligence | [mobile-store-intelligence](../skills/mobile-store-intelligence/guide.md) | shared |
 | user-research | [mom-test](../skills/mom-test/guide.md) | shared |
+| research-operations | [research-operations-manager](../skills/research-operations-manager/guide.md) | shared |
+| search-visibility | [seo-specialist](../skills/seo-specialist/guide.md) | shared |
+| social-intelligence | [social-media-analyst](../skills/social-media-analyst/guide.md) | shared |
+| user-research | [user-insights-researcher](../skills/user-insights-researcher/guide.md) | shared |
 
 ## Product & business strategy
 
@@ -130,6 +141,7 @@ Specialists: `mobile-architect`, `expo-engineer`.
 | state-storage | [add-zustand](../skills/add-zustand/guide.md) | shared |
 | notifications-billing | [app-store-server-notifications](../skills/app-store-server-notifications/guide.md) | ios |
 | notifications-billing | [app-store-server-notifications-android](../skills/app-store-server-notifications-android/guide.md) | android |
+| architecture-tooling | [build-web-app](../skills/build-web-app/guide.md) | web |
 | architecture-tooling | [choose-backend](../skills/choose-backend/guide.md) | shared |
 | architecture-tooling | [choose-storage](../skills/choose-storage/guide.md) | shared |
 | architecture-tooling | [command-scaffold-app](../skills/command-scaffold-app/guide.md) | shared |
@@ -244,11 +256,11 @@ Specialists: `growth-strategist`, `seo-strategist`.
 | organic-creators | [design-viral-loop](../skills/design-viral-loop/guide.md) | shared |
 | analytics-experiments | [instrument-growth-funnel](../skills/instrument-growth-funnel/guide.md) | shared |
 | organic-creators | [launch-on-hacker-news](../skills/launch-on-hacker-news/guide.md) | shared |
-| seo-intelligence | [mobile-seo-intelligence](../skills/mobile-seo-intelligence/guide.md) | shared |
+| content-marketing | [produce-app-content](../skills/produce-app-content/guide.md) | shared |
 | paid-acquisition | [run-paid-acquisition](../skills/run-paid-acquisition/guide.md) | shared |
 | analytics-experiments | [set-up-ab-testing](../skills/set-up-ab-testing/guide.md) | shared |
 
-## Agency direction & operations
+## Project direction & operations
 
 Clear ownership, coordination, continuity and release evidence.
 

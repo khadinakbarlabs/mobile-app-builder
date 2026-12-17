@@ -1,0 +1,2026 @@
+{
+ "schemaVersion": 2,
+ "publisher": "khadinakbar",
+ "verifiedAt": "2026-12-17T07:23:49+00:00",
+ "verification": "Public Store metadata and latest-build schemas. Not a run receipt.",
+ "howToUse": "Pick the role, then the Actor whose pickWhen matches the question. Open its detail section for inputs, outputs and every charge. Confirm live schema and price with the Apify CLI before any run.",
+ "roles": {
+  "app-store-analyst": "skills/app-store-analyst/guide.md",
+  "user-insights-researcher": "skills/user-insights-researcher/guide.md",
+  "market-trends-analyst": "skills/market-trends-analyst/guide.md",
+  "seo-specialist": "skills/seo-specialist/guide.md",
+  "ai-search-specialist": "skills/ai-search-specialist/guide.md",
+  "social-media-analyst": "skills/social-media-analyst/guide.md",
+  "influencer-marketing-manager": "skills/influencer-marketing-manager/guide.md",
+  "ad-intelligence-analyst": "skills/ad-intelligence-analyst/guide.md",
+  "lead-generation-specialist": "skills/lead-generation-specialist/guide.md"
+ },
+ "actors": [
+  {
+   "actor": "khadinakbar/apple-app-store-all-in-one-scraper",
+   "role": "app-store-analyst",
+   "title": "Apple App Store Scraper — Apps, Reviews & Charts",
+   "pickWhen": "Default for anything on the Apple App Store.",
+   "useCases": [
+    "Competitor App Store listings and metadata",
+    "Top charts by country and category",
+    "Keyword search results on the App Store",
+    "Developer portfolios",
+    "Review samples"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "queries",
+    "mode",
+    "country",
+    "countries",
+    "includeReviews",
+    "maxReviewsPerApp"
+   ],
+   "keyOutput": [
+    "recordType",
+    "query",
+    "country",
+    "scrapedAt",
+    "appId",
+    "bundleId",
+    "appName",
+    "appUrl"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "app-result",
+    "usd": 0.002,
+    "usdPer1000": 2.0
+   },
+   "detail": "skills/app-store-analyst/references/actors.md#apple-app-store-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-play-all-in-one-scraper",
+   "role": "app-store-analyst",
+   "title": "Google Play Store Scraper — Apps, Reviews, Charts",
+   "pickWhen": "Default for anything on Google Play.",
+   "useCases": [
+    "Competitor Google Play listings, installs and ratings",
+    "Play Store keyword search and charts",
+    "Similar apps and developer portfolios",
+    "Play Store review samples",
+    "Data safety records"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "mode",
+    "appIds",
+    "startUrls",
+    "searchQuery",
+    "country",
+    "language"
+   ],
+   "keyOutput": [
+    "recordType",
+    "appId",
+    "title",
+    "url",
+    "developer",
+    "developerId",
+    "summary",
+    "score"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "result-scraped",
+    "usd": 0.0006,
+    "usdPer1000": 0.6
+   },
+   "detail": "skills/app-store-analyst/references/actors.md#google-play-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/appstore-reviews-scraper",
+   "role": "app-store-analyst",
+   "title": "App Store Reviews Scraper - iOS & macOS Reviews",
+   "pickWhen": "Use when review volume matters more than listing metadata.",
+   "useCases": [
+    "Large App Store review samples for complaint mining",
+    "Rating trends over time for one app"
+   ],
+   "requiredInput": [
+    "appIds"
+   ],
+   "keyInput": [
+    "appIds",
+    "countries",
+    "sortBy",
+    "maxReviewsPerApp",
+    "maxReviews",
+    "ratingFilter"
+   ],
+   "keyOutput": [
+    "reviewId",
+    "appId",
+    "appName",
+    "developerName",
+    "appStoreRating",
+    "appStoreRatingCount",
+    "country",
+    "rating"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "review-returned",
+    "usd": 0.00015,
+    "usdPer1000": 0.15
+   },
+   "detail": "skills/app-store-analyst/references/actors.md#appstore-reviews-scraper"
+  },
+  {
+   "actor": "khadinakbar/app-store-aso-keyword-scraper",
+   "role": "app-store-analyst",
+   "title": "App Store & Google Play ASO Keyword Rank Scraper",
+   "pickWhen": "Use for ASO keyword research on iOS.",
+   "useCases": [
+    "App Store keyword ideas and ranking apps for a term",
+    "ASO keyword shortlists"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "keywords",
+    "store",
+    "country",
+    "trackApps",
+    "topN",
+    "includeScores"
+   ],
+   "keyOutput": [
+    "type",
+    "id",
+    "keyword",
+    "store",
+    "country",
+    "language",
+    "checkedAt",
+    "rank"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ranking-row",
+    "usd": 0.001,
+    "usdPer1000": 1.0
+   },
+   "detail": "skills/app-store-analyst/references/actors.md#app-store-aso-keyword-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-search-scraper",
+   "role": "user-insights-researcher",
+   "title": "Reddit Search Scraper",
+   "pickWhen": "Default for Reddit pain-point discovery.",
+   "useCases": [
+    "Find threads where people describe a problem your app solves",
+    "Competitor complaints and switching stories"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchQuery",
+    "queries",
+    "withinSubreddit",
+    "withinSubreddits",
+    "maxResults",
+    "sortBy"
+   ],
+   "keyOutput": [
+    "type",
+    "redditId",
+    "title",
+    "body",
+    "author",
+    "subreddit",
+    "score",
+    "commentCount"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "search-result-found",
+    "usd": 0.00099,
+    "usdPer1000": 0.99
+   },
+   "detail": "skills/user-insights-researcher/references/actors.md#reddit-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-comments-search-scraper",
+   "role": "user-insights-researcher",
+   "title": "Reddit Comments Search Scraper",
+   "pickWhen": "Use when the useful evidence is in comments, not posts.",
+   "useCases": [
+    "Pull comment-level quotes about a competitor or feature",
+    "Language users use for a problem"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "queries",
+    "subreddits",
+    "subreddit",
+    "author",
+    "maxComments",
+    "sort"
+   ],
+   "keyOutput": [
+    "recordType",
+    "commentId",
+    "commentUrl",
+    "body",
+    "author",
+    "authorUrl",
+    "subreddit",
+    "subredditUrl"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "comment-found",
+    "usd": 0.0024,
+    "usdPer1000": 2.4
+   },
+   "detail": "skills/user-insights-researcher/references/actors.md#reddit-comments-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/reddit-trends-scraper",
+   "role": "user-insights-researcher",
+   "title": "Reddit Trends Scraper",
+   "pickWhen": "Use to size community interest before deep mining.",
+   "useCases": [
+    "Which subreddits and topics are rising for a niche"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "subreddits",
+    "sort",
+    "extraFeeds",
+    "timeRange",
+    "maxResults",
+    "maxPagesPerSource"
+   ],
+   "keyOutput": [
+    "postId",
+    "rank",
+    "title",
+    "subreddit",
+    "author",
+    "postUrl",
+    "permalink",
+    "domain"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "reddit-post",
+    "usd": 0.0015,
+    "usdPer1000": 1.5
+   },
+   "detail": "skills/user-insights-researcher/references/actors.md#reddit-trends-scraper"
+  },
+  {
+   "actor": "khadinakbar/trustpilot-reviews-scraper",
+   "role": "user-insights-researcher",
+   "title": "Trustpilot Reviews Scraper — Ratings, Replies & Sentiment",
+   "pickWhen": "Use when competitors are reviewed outside app stores.",
+   "useCases": [
+    "Reviews of web-first competitors and subscription brands"
+   ],
+   "requiredInput": [
+    "companyIdentifiers"
+   ],
+   "keyInput": [
+    "companyIdentifiers",
+    "maxReviewsPerCompany",
+    "filterStars",
+    "languages",
+    "filterDateRange",
+    "publishedAfter"
+   ],
+   "keyOutput": [
+    "reviewId",
+    "reviewUrl",
+    "title",
+    "text",
+    "rating",
+    "publishedAt",
+    "updatedAt",
+    "experienceDate"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "review-scraped",
+    "usd": 0.0005,
+    "usdPer1000": 0.5
+   },
+   "detail": "skills/user-insights-researcher/references/actors.md#trustpilot-reviews-scraper"
+  },
+  {
+   "actor": "khadinakbar/g2-product-reviews-scraper",
+   "role": "user-insights-researcher",
+   "title": "G2 Reviews Scraper — Ratings, Pros & Cons",
+   "pickWhen": "Use for business, SaaS or productivity apps.",
+   "useCases": [
+    "B2B and productivity app reviews, pros and cons"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "startUrls",
+    "searchQuery",
+    "maxReviewsPerProduct",
+    "maxProductsPerSearch",
+    "includeReviews",
+    "sortReviewsBy"
+   ],
+   "keyOutput": [
+    "platform",
+    "recordType",
+    "productName",
+    "productSlug",
+    "productUrl",
+    "productRating",
+    "productReviewCount",
+    "vendor"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "review-scraped",
+    "usd": 0.007,
+    "usdPer1000": 7.0
+   },
+   "detail": "skills/user-insights-researcher/references/actors.md#g2-product-reviews-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-trends-scraper",
+   "role": "market-trends-analyst",
+   "title": "Google Trends Scraper — Interest, Regions & Queries",
+   "pickWhen": "Default demand-over-time check.",
+   "useCases": [
+    "Is interest in this idea rising, flat or seasonal?",
+    "Compare demand across countries"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "keywords",
+    "outputFormat",
+    "dataTypes",
+    "geo",
+    "timeframe",
+    "maxResults"
+   ],
+   "keyOutput": [
+    "type",
+    "keyword",
+    "geo",
+    "timeframe",
+    "date",
+    "period",
+    "value",
+    "is_partial"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "result-item",
+    "usd": 0.003,
+    "usdPer1000": 3.0
+   },
+   "detail": "skills/market-trends-analyst/references/actors.md#google-trends-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-autocomplete-api",
+   "role": "market-trends-analyst",
+   "title": "Google Autocomplete Suggestions API",
+   "pickWhen": "Cheap first pass for search intent.",
+   "useCases": [
+    "What people type when searching a problem",
+    "Question and modifier ideas"
+   ],
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "language",
+    "country",
+    "languages",
+    "countries",
+    "expansionMode"
+   ],
+   "keyOutput": [
+    "runId",
+    "seedQuery",
+    "query",
+    "expansion",
+    "language",
+    "country",
+    "suggestions",
+    "suggestionCount"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "autocomplete-lookup",
+    "usd": 0.0009,
+    "usdPer1000": 0.9
+   },
+   "detail": "skills/market-trends-analyst/references/actors.md#google-autocomplete-api"
+  },
+  {
+   "actor": "khadinakbar/keyword-search-volume-api",
+   "role": "market-trends-analyst",
+   "title": "Keyword Search Volume API — Bulk Google Volume + CPC",
+   "pickWhen": "Use to size demand with numbers.",
+   "useCases": [
+    "Monthly search volume, CPC and competition for keywords"
+   ],
+   "requiredInput": [
+    "keywords"
+   ],
+   "keyInput": [
+    "keywords",
+    "mode",
+    "countryName",
+    "countries",
+    "languageName",
+    "includeCompetition"
+   ],
+   "keyOutput": [
+    "keyword",
+    "normalizedKeyword",
+    "countryName",
+    "languageName",
+    "searchVolume",
+    "cpcUsd",
+    "competition",
+    "competitionLevel"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "keyword-metric",
+    "usd": 0.0013,
+    "usdPer1000": 1.3
+   },
+   "detail": "skills/market-trends-analyst/references/actors.md#keyword-search-volume-api"
+  },
+  {
+   "actor": "khadinakbar/keyword-fanout-longtail",
+   "role": "market-trends-analyst",
+   "title": "Keyword Fanout: Long-Tail Keyword Generator",
+   "pickWhen": "Use to build a keyword list from a seed.",
+   "useCases": [
+    "Expand one seed into long-tail keywords and questions"
+   ],
+   "requiredInput": [
+    "seedKeywords"
+   ],
+   "keyInput": [
+    "seedKeywords",
+    "maxResults",
+    "maxRequests",
+    "maxDepth",
+    "branchFactor",
+    "expansions"
+   ],
+   "keyOutput": [
+    "id",
+    "keyword",
+    "seedKeywords",
+    "depth",
+    "wordCount",
+    "isLongTail",
+    "intent",
+    "intentMethod"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "keyword-discovered",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/market-trends-analyst/references/actors.md#keyword-fanout-longtail"
+  },
+  {
+   "actor": "khadinakbar/tiktok-trending-videos-scraper",
+   "role": "market-trends-analyst",
+   "title": "TikTok Trending Videos Scraper",
+   "pickWhen": "Use for cultural and content demand signals.",
+   "useCases": [
+    "What content is trending now in a niche or country"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "feed",
+    "categories",
+    "maxResults",
+    "region",
+    "regions",
+    "chartCountry"
+   ],
+   "keyOutput": [
+    "rank",
+    "videoId",
+    "videoUrl",
+    "description",
+    "createTime",
+    "durationSec",
+    "authorHandle",
+    "authorName"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "trending-video",
+    "usd": 0.002,
+    "usdPer1000": 2.0
+   },
+   "detail": "skills/market-trends-analyst/references/actors.md#tiktok-trending-videos-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-serp-all-in-one-scraper",
+   "role": "seo-specialist",
+   "title": "Google SERP Scraper — Full Page + AI Overviews",
+   "pickWhen": "Default SERP snapshot.",
+   "useCases": [
+    "Who ranks for a keyword, plus ads, AI Overviews and People Also Ask"
+   ],
+   "requiredInput": [
+    "queries",
+    "countryCode"
+   ],
+   "keyInput": [
+    "queries",
+    "countryCode",
+    "languageCode",
+    "device",
+    "extractFeatures",
+    "maxOrganicResults"
+   ],
+   "keyOutput": [
+    "query",
+    "countryCode",
+    "languageCode",
+    "device",
+    "source",
+    "serpUrl",
+    "totalResultsEstimate",
+    "searchTimeSeconds"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "serp-page-managed",
+    "usd": 0.006,
+    "usdPer1000": 6.0
+   },
+   "detail": "skills/seo-specialist/references/actors.md#google-serp-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/keyword-rank-tracker",
+   "role": "seo-specialist",
+   "title": "Keyword Rank Tracker — Google SERP Positions",
+   "pickWhen": "Use after a page goes live.",
+   "useCases": [
+    "Track where a site ranks for a keyword list over time"
+   ],
+   "requiredInput": [
+    "targetDomain",
+    "keywords"
+   ],
+   "keyInput": [
+    "targetDomain",
+    "keywords",
+    "country",
+    "locationName",
+    "locationCode",
+    "languageCode"
+   ],
+   "keyOutput": [
+    "runId",
+    "keyword",
+    "targetDomain",
+    "found",
+    "targetRank",
+    "targetRankAbsolute",
+    "rankingUrl",
+    "rankingTitle"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "keyword-rank",
+    "usd": 0.012,
+    "usdPer1000": 12.0
+   },
+   "detail": "skills/seo-specialist/references/actors.md#keyword-rank-tracker"
+  },
+  {
+   "actor": "khadinakbar/complete-seo-audit",
+   "role": "seo-specialist",
+   "title": "Complete SEO Audit Tool - Technical Website Audit",
+   "pickWhen": "Default for a whole-site health check.",
+   "useCases": [
+    "Prioritized technical and on-page audit of an app landing site"
+   ],
+   "requiredInput": [
+    "siteUrl"
+   ],
+   "keyInput": [
+    "siteUrl",
+    "maxPages",
+    "checkLinks",
+    "maxLinksPerPage",
+    "maxInternalLinksPerPage",
+    "includeExternalLinks"
+   ],
+   "keyOutput": [
+    "siteUrl",
+    "auditedAt",
+    "pagesRequested",
+    "pagesAudited",
+    "crawlStatus",
+    "overallScore",
+    "categoryScores",
+    "robotsStatus"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "seo-audit-completed",
+    "usd": 0.09,
+    "usdPer1000": 90.0
+   },
+   "detail": "skills/seo-specialist/references/actors.md#complete-seo-audit"
+  },
+  {
+   "actor": "khadinakbar/website-seo-spider",
+   "role": "seo-specialist",
+   "title": "Website SEO Crawler — Screaming Frog Alternative",
+   "pickWhen": "Use for migrations or page-by-page fixes.",
+   "useCases": [
+    "Page-level crawl export: titles, headings, canonicals, links"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "startUrls",
+    "maxPages",
+    "crawlScope",
+    "maxDepth",
+    "includeUrlPatterns",
+    "excludeUrlPatterns"
+   ],
+   "keyOutput": [
+    "rowType",
+    "url",
+    "requestedUrl",
+    "statusCode",
+    "contentType",
+    "indexability",
+    "indexabilityStatus",
+    "pageScore"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "page-crawled",
+    "usd": 0.0009,
+    "usdPer1000": 0.9
+   },
+   "detail": "skills/seo-specialist/references/actors.md#website-seo-spider"
+  },
+  {
+   "actor": "khadinakbar/semrush-domain-authority-scraper",
+   "role": "seo-specialist",
+   "title": "SEMrush Authority Score Scraper",
+   "pickWhen": "Use to judge how hard a keyword fight is.",
+   "useCases": [
+    "Compare domain authority with competitor sites"
+   ],
+   "requiredInput": [
+    "domains"
+   ],
+   "keyInput": [
+    "domains",
+    "minAuthorityScore",
+    "minReferringDomains",
+    "minVisits",
+    "includeScreenedOut",
+    "sortBy"
+   ],
+   "keyOutput": [
+    "domain",
+    "status",
+    "authorityScore",
+    "authorityTier",
+    "rankInBatch",
+    "missedBars",
+    "backlinks",
+    "referringDomains"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "domain-authority-record",
+    "usd": 0.00012,
+    "usdPer1000": 0.12
+   },
+   "detail": "skills/seo-specialist/references/actors.md#semrush-domain-authority-scraper"
+  },
+  {
+   "actor": "khadinakbar/backlink-opportunity-finder",
+   "role": "seo-specialist",
+   "title": "Backlink Opportunity Finder",
+   "pickWhen": "Use for link building plans.",
+   "useCases": [
+    "Find sites that link to competitors but not you"
+   ],
+   "requiredInput": [
+    "keywords"
+   ],
+   "keyInput": [
+    "keywords",
+    "targetDomain",
+    "opportunityTypes",
+    "excludeDomains",
+    "countryCode",
+    "languageCode"
+   ],
+   "keyOutput": [
+    "keyword",
+    "opportunityType",
+    "title",
+    "url",
+    "prospectDomain",
+    "snippet",
+    "sourceQuery",
+    "resultPosition"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "apify-default-dataset-item",
+    "usd": 0.006,
+    "usdPer1000": 6.0
+   },
+   "detail": "skills/seo-specialist/references/actors.md#backlink-opportunity-finder"
+  },
+  {
+   "actor": "khadinakbar/similarweb-traffic-rank-scraper",
+   "role": "seo-specialist",
+   "title": "Domain Traffic Estimator (Google Search Data)",
+   "pickWhen": "Use for competitor website size checks.",
+   "useCases": [
+    "Estimate competitor web traffic and rank"
+   ],
+   "requiredInput": [
+    "domains"
+   ],
+   "keyInput": [
+    "domains",
+    "maxItems",
+    "countryName",
+    "languageCode",
+    "onPartialFailure"
+   ],
+   "keyOutput": [
+    "domain",
+    "inputValue",
+    "countryName",
+    "languageCode",
+    "organicEtv",
+    "organicKeywordCount",
+    "paidEtv",
+    "paidKeywordCount"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "domain-overview",
+    "usd": 0.025,
+    "usdPer1000": 25.0
+   },
+   "detail": "skills/seo-specialist/references/actors.md#similarweb-traffic-rank-scraper"
+  },
+  {
+   "actor": "khadinakbar/llm-visibility-tracker",
+   "role": "ai-search-specialist",
+   "title": "AI Brand Visibility Tracker: ChatGPT, Perplexity, Gemini, Grok",
+   "pickWhen": "Default AI recommendation check.",
+   "useCases": [
+    "Does ChatGPT, Perplexity or Gemini recommend your app for a question?"
+   ],
+   "requiredInput": [
+    "brand"
+   ],
+   "keyInput": [
+    "brand",
+    "domain",
+    "aliases",
+    "competitors",
+    "category",
+    "llms"
+   ],
+   "keyOutput": [
+    "run_id",
+    "llm",
+    "prompt",
+    "prompt_intent",
+    "brand",
+    "is_mentioned",
+    "mention_count",
+    "rank_in_response"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "keyword-visibility-check",
+    "usd": 0.09,
+    "usdPer1000": 90.0
+   },
+   "detail": "skills/ai-search-specialist/references/actors.md#llm-visibility-tracker"
+  },
+  {
+   "actor": "khadinakbar/ai-citations-tracker",
+   "role": "ai-search-specialist",
+   "title": "AI Citations Tracker — Perplexity Source Evidence",
+   "pickWhen": "Use to find pages worth getting featured on.",
+   "useCases": [
+    "Which sources AI answers cite for your category"
+   ],
+   "requiredInput": [
+    "prompts"
+   ],
+   "keyInput": [
+    "prompts",
+    "trackedDomains",
+    "competitorDomains",
+    "maxPrompts",
+    "answerDetail",
+    "demoMode"
+   ],
+   "keyOutput": [
+    "runId",
+    "prompt",
+    "provider",
+    "modelUsed",
+    "citationCount",
+    "providerCitationCount",
+    "trackedDomainCited",
+    "trackedCitationUrls"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "citation-scan",
+    "usd": 0.06,
+    "usdPer1000": 60.0
+   },
+   "detail": "skills/ai-search-specialist/references/actors.md#ai-citations-tracker"
+  },
+  {
+   "actor": "khadinakbar/google-ai-overviews-scraper",
+   "role": "ai-search-specialist",
+   "title": "Google AI Overviews Scraper",
+   "pickWhen": "Use for Google AI search specifically.",
+   "useCases": [
+    "Capture Google AI Overviews and their cited links for a query"
+   ],
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "targetDomain",
+    "countryCode",
+    "languageCode",
+    "device"
+   ],
+   "keyOutput": [
+    "query",
+    "countryCode",
+    "languageCode",
+    "device",
+    "serpUrl",
+    "aioPresent",
+    "aioText",
+    "aioTextBlocks"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ai-overview-query",
+    "usd": 0.004,
+    "usdPer1000": 4.0
+   },
+   "detail": "skills/ai-search-specialist/references/actors.md#google-ai-overviews-scraper"
+  },
+  {
+   "actor": "khadinakbar/ai-search-brand-monitor",
+   "role": "ai-search-specialist",
+   "title": "AI Brand Monitor: ChatGPT, Gemini, AI Mode & Perplexity",
+   "pickWhen": "Use for before/after comparisons.",
+   "useCases": [
+    "Brand mention share across AI engines over time"
+   ],
+   "requiredInput": [
+    "brandName"
+   ],
+   "keyInput": [
+    "brandName",
+    "brandDomain",
+    "brandAliases",
+    "competitors",
+    "platforms",
+    "queryTemplates"
+   ],
+   "keyOutput": [
+    "run_id",
+    "platform",
+    "query",
+    "query_category",
+    "brand_name",
+    "brand_mentioned",
+    "brand_mention_count",
+    "brand_share_of_voice"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "brand-query-checked",
+    "usd": 0.08,
+    "usdPer1000": 80.0
+   },
+   "detail": "skills/ai-search-specialist/references/actors.md#ai-search-brand-monitor"
+  },
+  {
+   "actor": "khadinakbar/tiktok-profile-videos-scraper",
+   "role": "social-media-analyst",
+   "title": "TikTok Profile Videos Scraper - All Posts & Stats",
+   "pickWhen": "Default for a known competitor TikTok account.",
+   "useCases": [
+    "Competitor TikTok posting cadence and top videos"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "profileHandles",
+    "usernames",
+    "startUrls",
+    "userIds",
+    "sections",
+    "maxVideosPerProfile"
+   ],
+   "keyOutput": [
+    "recordType",
+    "sourceType",
+    "provider",
+    "input",
+    "profileHandle",
+    "sortBy",
+    "resultPosition",
+    "page"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "video-scraped",
+    "usd": 0.00072,
+    "usdPer1000": 0.72
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#tiktok-profile-videos-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-search-scraper",
+   "role": "social-media-analyst",
+   "title": "TikTok Search Scraper - [Videos, Hashtags & Users]",
+   "pickWhen": "Use for topic research on TikTok.",
+   "useCases": [
+    "Videos about a topic or competitor on TikTok"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchQueries",
+    "searchType",
+    "keywordQueries",
+    "topQueries",
+    "hashtags",
+    "userQueries"
+   ],
+   "keyOutput": [
+    "recordType",
+    "searchType",
+    "query",
+    "hashtag",
+    "resultPosition",
+    "page",
+    "cursor",
+    "contentType"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "search-result-scraped",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#tiktok-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-hashtag-scraper",
+   "role": "social-media-analyst",
+   "title": "TikTok Hashtag Scraper - Video Analytics",
+   "pickWhen": "Use for niche hashtag analysis.",
+   "useCases": [
+    "Content and volume under a hashtag"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "hashtags",
+    "hashtagUrls",
+    "maxVideosPerHashtag",
+    "region",
+    "minViews",
+    "minLikes"
+   ],
+   "keyOutput": [
+    "hashtag",
+    "provider",
+    "resultPosition",
+    "page",
+    "isPhotoPost",
+    "videoId",
+    "videoUrl",
+    "caption"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "hashtag-video-found",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#tiktok-hashtag-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-comments-scraper",
+   "role": "social-media-analyst",
+   "title": "TikTok Comments Scraper - Replies & Authors",
+   "pickWhen": "Use for audience reaction and objections.",
+   "useCases": [
+    "What viewers say under competitor videos"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "postURLs",
+    "maxCommentsPerPost",
+    "maxTotalComments",
+    "includeReplies",
+    "maxRepliesPerComment",
+    "maxPagesPerPost"
+   ],
+   "keyOutput": [
+    "comment_id",
+    "video_id",
+    "video_url",
+    "text",
+    "author_username",
+    "author_profile_url",
+    "author_nickname",
+    "author_id"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "comment",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#tiktok-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-posts-scraper",
+   "role": "social-media-analyst",
+   "title": "Instagram Posts Scraper – Profiles, Hashtags & URLs",
+   "pickWhen": "Default for a known Instagram account.",
+   "useCases": [
+    "Competitor Instagram posts and engagement"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "instagramUsernames",
+    "hashtags",
+    "directPostUrls",
+    "maxPostsPerTarget",
+    "onlyPostsNewerThan",
+    "postTypes"
+   ],
+   "keyOutput": [
+    "id",
+    "shortcode",
+    "url",
+    "post_type",
+    "caption",
+    "hashtags",
+    "mentions",
+    "accessibility_caption"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "scraped-post",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#instagram-posts-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-hashtag-scraper",
+   "role": "social-media-analyst",
+   "title": "Instagram Hashtag Posts Scraper",
+   "pickWhen": "Use for niche hashtag analysis on Instagram.",
+   "useCases": [
+    "Posts and engagement under an Instagram hashtag"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "hashtags",
+    "keywords",
+    "hashtagsPerKeyword",
+    "startUrls",
+    "feed",
+    "maxPostsPerHashtag"
+   ],
+   "keyOutput": [
+    "hashtag",
+    "post_id",
+    "shortcode",
+    "post_url",
+    "caption",
+    "caption_hashtags",
+    "mentions",
+    "tagged_users"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "apify-default-dataset-item",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#instagram-hashtag-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-reels-search-scraper",
+   "role": "social-media-analyst",
+   "title": "Instagram Reels Search Scraper - Keyword & Hashtag",
+   "pickWhen": "Use for short-form format research.",
+   "useCases": [
+    "Reels about a topic, ranked by performance"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "keywords",
+    "maxResultsPerKeyword",
+    "mustIncludeWords",
+    "anyOfWords",
+    "excludeWords",
+    "datePosted"
+   ],
+   "keyOutput": [
+    "keyword",
+    "reel_id",
+    "shortcode",
+    "reel_url",
+    "caption",
+    "caption_hashtags",
+    "mentions",
+    "like_count"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "apify-default-dataset-item",
+    "usd": 0.0015,
+    "usdPer1000": 1.5
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#instagram-reels-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-channel-scraper",
+   "role": "social-media-analyst",
+   "title": "YouTube Channel Scraper",
+   "pickWhen": "Default for a known YouTube channel.",
+   "useCases": [
+    "Competitor YouTube channel videos and views"
+   ],
+   "requiredInput": [
+    "channelUrls"
+   ],
+   "keyInput": [
+    "channelUrls",
+    "maxVideosPerChannel",
+    "includeShorts",
+    "maxShortsPerChannel",
+    "sortVideosBy",
+    "providerMode"
+   ],
+   "keyOutput": [
+    "type",
+    "source",
+    "input",
+    "channelId",
+    "handle",
+    "channelName",
+    "channelUrl",
+    "handleUrl"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "channel-profile",
+    "usd": 0.006,
+    "usdPer1000": 6.0
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#youtube-channel-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-comments-scraper",
+   "role": "social-media-analyst",
+   "title": "YouTube Comments Scraper (with Replies)",
+   "pickWhen": "Use for objections and feature requests.",
+   "useCases": [
+    "Viewer comments on reviews and tutorials"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "startUrls",
+    "videoIds",
+    "maxComments",
+    "includeReplies",
+    "sortBy",
+    "publishedAfter"
+   ],
+   "keyOutput": [
+    "video_id",
+    "video_title",
+    "video_url",
+    "comment_id",
+    "comment_text",
+    "author_name",
+    "author_channel_url",
+    "author_channel_id"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "scraped-comment",
+    "usd": 0.0006,
+    "usdPer1000": 0.6
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#youtube-comments-scraper"
+  },
+  {
+   "actor": "khadinakbar/x-twitter-search-scraper",
+   "role": "social-media-analyst",
+   "title": "X Twitter Search Scraper - Tweets, People & Media",
+   "pickWhen": "Use for launch reactions and founder chatter.",
+   "useCases": [
+    "Posts about a competitor, launch or topic on X"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "queries",
+    "searchType",
+    "sinceDate",
+    "untilDate",
+    "language",
+    "minLikes"
+   ],
+   "keyOutput": [
+    "recordType",
+    "searchQuery",
+    "searchType",
+    "position",
+    "tweetId",
+    "tweetUrl",
+    "text",
+    "createdAt"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "x-search-result",
+    "usd": 0.002,
+    "usdPer1000": 2.0
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#x-twitter-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/threads-search-scraper",
+   "role": "social-media-analyst",
+   "title": "Threads Search Scraper",
+   "pickWhen": "Use when the audience is on Threads.",
+   "useCases": [
+    "Posts about a topic on Threads"
+   ],
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "searchType",
+    "maxResults",
+    "maxResultsPerQuery",
+    "startDate",
+    "endDate"
+   ],
+   "keyOutput": [],
+   "outputNote": "No published dataset schema. Read the README and one sample row.",
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "post-scraped",
+    "usd": 0.0022,
+    "usdPer1000": 2.2
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#threads-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/social-media-sentiment-analyzer",
+   "role": "social-media-analyst",
+   "title": "Social Media Sentiment Analyzer",
+   "pickWhen": "Use for a quick sentiment summary.",
+   "useCases": [
+    "Positive, negative and neutral share for a brand across platforms"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "query",
+    "postUrls",
+    "texts",
+    "platforms",
+    "maxItems",
+    "timeRange"
+   ],
+   "keyOutput": [
+    "recordType",
+    "_summary",
+    "query",
+    "brandHealthScore",
+    "headline",
+    "summary",
+    "sentimentBreakdown",
+    "emotionDistribution"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "sentiment-analyzed",
+    "usd": 0.003,
+    "usdPer1000": 3.0
+   },
+   "detail": "skills/social-media-analyst/references/actors.md#social-media-sentiment-analyzer"
+  },
+  {
+   "actor": "khadinakbar/instagram-niche-influencer-finder",
+   "role": "influencer-marketing-manager",
+   "title": "Instagram Influencer Finder — Niche Search, Engagement & Emails",
+   "pickWhen": "Default discovery on Instagram.",
+   "useCases": [
+    "Ranked Instagram creator shortlist for a niche with engagement and contact routes"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "topics",
+    "hashtags",
+    "usernames",
+    "similarToUsernames",
+    "excludeUsernames",
+    "bioKeywords"
+   ],
+   "keyOutput": [
+    "username",
+    "fullName",
+    "profileUrl",
+    "profilePicUrl",
+    "biography",
+    "categoryName",
+    "isVerified",
+    "isBusinessAccount"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "influencer-analyzed",
+    "usd": 0.013,
+    "usdPer1000": 13.0
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#instagram-niche-influencer-finder"
+  },
+  {
+   "actor": "khadinakbar/tiktok-user-search-scraper",
+   "role": "influencer-marketing-manager",
+   "title": "TikTok User Search Scraper - Creator Profiles",
+   "pickWhen": "Default discovery on TikTok.",
+   "useCases": [
+    "Find TikTok creators by keyword"
+   ],
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "maxProfilesPerQuery",
+    "maxPagesPerQuery",
+    "maxTotalProfiles",
+    "minFollowerCount",
+    "maxFollowerCount"
+   ],
+   "keyOutput": [
+    "recordType",
+    "searchType",
+    "query",
+    "resultPosition",
+    "page",
+    "cursor",
+    "userId",
+    "userSecUid"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "profile-scraped",
+    "usd": 0.002,
+    "usdPer1000": 2.0
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#tiktok-user-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-search-scraper",
+   "role": "influencer-marketing-manager",
+   "title": "YouTube Search Scraper: Videos, Channels, Shorts",
+   "pickWhen": "Default discovery on YouTube.",
+   "useCases": [
+    "Find YouTube channels and videos for a topic"
+   ],
+   "requiredInput": [
+    "searchQueries"
+   ],
+   "keyInput": [
+    "searchQueries",
+    "maxResultsPerQuery",
+    "resultType",
+    "sortBy",
+    "uploadDate",
+    "duration"
+   ],
+   "keyOutput": [
+    "type",
+    "query",
+    "source",
+    "position",
+    "videoId",
+    "playlistId",
+    "channelId",
+    "title"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "result",
+    "usd": 0.002,
+    "usdPer1000": 2.0
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#youtube-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/influencer-marketing-intelligence-scraper",
+   "role": "influencer-marketing-manager",
+   "title": "Influencer Analytics Report: Instagram, TikTok, YouTube",
+   "pickWhen": "Use after discovery to vet a shortlist.",
+   "useCases": [
+    "Vet known creators: recent content, engagement, sponsorship cues"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "creators",
+    "defaultPlatform",
+    "maxRecentPosts",
+    "includePublicContacts",
+    "maxRunSeconds",
+    "creatorTargets"
+   ],
+   "keyOutput": [
+    "recordType",
+    "platform",
+    "profileId",
+    "handle",
+    "displayName",
+    "bio",
+    "profileUrl",
+    "avatarUrl"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "creator-intelligence-report",
+    "usd": 0.04,
+    "usdPer1000": 40.0
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#influencer-marketing-intelligence-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-profile-scraper",
+   "role": "influencer-marketing-manager",
+   "title": "TikTok Profile Scraper — Followers, Bio & Influencer Score",
+   "pickWhen": "Use to rank a TikTok shortlist.",
+   "useCases": [
+    "Score known TikTok creators with an influencer score"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "profiles",
+    "usernames",
+    "startUrls",
+    "maxResults",
+    "searchKeywords",
+    "maxProfilesPerKeyword"
+   ],
+   "keyOutput": [
+    "username",
+    "display_name",
+    "bio",
+    "bio_link",
+    "follower_count",
+    "following_count",
+    "heart_count",
+    "video_count"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "scraped-profile",
+    "usd": 0.003,
+    "usdPer1000": 3.0
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#tiktok-profile-scraper"
+  },
+  {
+   "actor": "khadinakbar/instagram-profile-stats-scraper",
+   "role": "influencer-marketing-manager",
+   "title": "Instagram Profile Stats Scraper",
+   "pickWhen": "Cheap bulk size check.",
+   "useCases": [
+    "Follower, following and post counts for many handles"
+   ],
+   "requiredInput": [
+    "usernames"
+   ],
+   "keyInput": [
+    "usernames",
+    "deduplicate",
+    "maxItems",
+    "maxRequestRetries",
+    "requestTimeoutSecs"
+   ],
+   "keyOutput": [
+    "input",
+    "username",
+    "profileUrl",
+    "followersCount",
+    "followingCount",
+    "postsCount",
+    "isPrivate",
+    "isVerified"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "profile-stats-scraped",
+    "usd": 0.0035,
+    "usdPer1000": 3.5
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#instagram-profile-stats-scraper"
+  },
+  {
+   "actor": "khadinakbar/youtube-channel-email-extractor",
+   "role": "influencer-marketing-manager",
+   "title": "YouTube Channel Email Scraper — Emails, Phones & Socials",
+   "pickWhen": "Use only for creators already qualified.",
+   "useCases": [
+    "Public business contact routes for YouTube channels"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "channelUrls",
+    "searchQueries",
+    "nichePreset",
+    "similarToChannels",
+    "searchCountry",
+    "expandSearch"
+   ],
+   "keyOutput": [
+    "channel_name",
+    "channel_handle",
+    "channel_url",
+    "channel_id",
+    "subscriber_count",
+    "subscriber_count_number",
+    "video_count",
+    "total_views"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "result-found",
+    "usd": 0.02,
+    "usdPer1000": 20.0
+   },
+   "detail": "skills/influencer-marketing-manager/references/actors.md#youtube-channel-email-extractor"
+  },
+  {
+   "actor": "khadinakbar/meta-ad-library-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "Meta Ad Library Scraper — Ad Creatives, Spend & Targeting",
+   "pickWhen": "Default for Meta ads.",
+   "useCases": [
+    "Competitor Facebook and Instagram ads, copy and run dates"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchQueries",
+    "advertiserNames",
+    "advertiserPageIds",
+    "startUrls",
+    "adId",
+    "countries"
+   ],
+   "keyOutput": [
+    "ad_id",
+    "page_id",
+    "page_name",
+    "page_url",
+    "page_like_count",
+    "page_categories",
+    "ad_creative_body",
+    "ad_creative_link_title"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ad-result",
+    "usd": 0.001,
+    "usdPer1000": 1.0
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#meta-ad-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/facebook-ads-library-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "Facebook Ads Library Scraper - Meta Ad Spy",
+   "pickWhen": "Use when you have exact page or ad IDs.",
+   "useCases": [
+    "Meta ads by page ID, company or ad ID with landing pages"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "mode",
+    "searchTerms",
+    "companyPageIds",
+    "companyNames",
+    "adIds",
+    "adUrls"
+   ],
+   "keyOutput": [
+    "adId",
+    "adUrl",
+    "pageId",
+    "pageName",
+    "pageUrl",
+    "pageProfilePictureUrl",
+    "pageLikeCount",
+    "pageCategories"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ad-scraped",
+    "usd": 0.001,
+    "usdPer1000": 1.0
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#facebook-ads-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/tiktok-ads-library-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "TikTok Ads Library Scraper",
+   "pickWhen": "Default for TikTok ads.",
+   "useCases": [
+    "Competitor TikTok ads in the EU/EEA ads library"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "libraryUrl",
+    "country",
+    "searchQuery",
+    "searchType",
+    "advertiserBusinessId",
+    "dateFrom"
+   ],
+   "keyOutput": [
+    "adId",
+    "adDetailUrl",
+    "libraryUrl",
+    "country",
+    "searchQuery",
+    "advertiserName",
+    "advertiserBusinessId",
+    "advertiserRegistryLocation"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ad-scraped",
+    "usd": 0.0009,
+    "usdPer1000": 0.9
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#tiktok-ads-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-ads-transparency-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "Google Ads Transparency Scraper: Ads, Copy & Reach",
+   "pickWhen": "Default for Google ads.",
+   "useCases": [
+    "Competitor Google ads by domain or advertiser"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchQuery",
+    "searchType",
+    "domains",
+    "advertiserIds",
+    "advertiserNames",
+    "creativeIds"
+   ],
+   "keyOutput": [
+    "advertiser_name",
+    "advertiser_id",
+    "advertiser_domain",
+    "ad_id",
+    "ad_headline",
+    "ad_text",
+    "ad_format",
+    "ad_image_url"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "scraped-ad",
+    "usd": 0.0009,
+    "usdPer1000": 0.9
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#google-ads-transparency-scraper"
+  },
+  {
+   "actor": "khadinakbar/linkedin-ads-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "LinkedIn Ads Scraper (Ad Library)",
+   "pickWhen": "Use for B2B apps.",
+   "useCases": [
+    "B2B competitor ads on LinkedIn"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchTerms",
+    "startUrls",
+    "query",
+    "keyword",
+    "searchMode",
+    "countries"
+   ],
+   "keyOutput": [
+    "adId",
+    "adUrl",
+    "creativeType",
+    "adFormat",
+    "advertiserName",
+    "payerName",
+    "adRunStart",
+    "adRunEnd"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ad-found",
+    "usd": 0.0012,
+    "usdPer1000": 1.2
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#linkedin-ads-scraper"
+  },
+  {
+   "actor": "khadinakbar/pinterest-ads-library-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "Pinterest Ads Library Scraper - EU Ad Repository",
+   "pickWhen": "Use for lifestyle, food, home or fashion apps.",
+   "useCases": [
+    "Competitor Pinterest ads"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "countries",
+    "startDate",
+    "endDate",
+    "advertiserNames",
+    "adIds",
+    "category"
+   ],
+   "keyOutput": [
+    "adId",
+    "repositoryUrl",
+    "country",
+    "matchedCountries",
+    "advertiserName",
+    "advertiserNames",
+    "title",
+    "creativeText"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ad-scraped",
+    "usd": 0.00012,
+    "usdPer1000": 0.12
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#pinterest-ads-library-scraper"
+  },
+  {
+   "actor": "khadinakbar/snapchat-ads-scraper",
+   "role": "ad-intelligence-analyst",
+   "title": "Snapchat Ads Scraper",
+   "pickWhen": "Use for Gen Z audiences.",
+   "useCases": [
+    "Competitor Snapchat ads"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "mode",
+    "advertiserName",
+    "advertiserNames",
+    "countries",
+    "status",
+    "startDate"
+   ],
+   "keyOutput": [
+    "source",
+    "id",
+    "name",
+    "advertiserName",
+    "payingAdvertiserName",
+    "adAccountName",
+    "profileName",
+    "creatorName"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "ad-scraped",
+    "usd": 0.002,
+    "usdPer1000": 2.0
+   },
+   "detail": "skills/ad-intelligence-analyst/references/actors.md#snapchat-ads-scraper"
+  },
+  {
+   "actor": "khadinakbar/universal-lead-finder",
+   "role": "lead-generation-specialist",
+   "title": "B2B Lead Finder — Emails, Phones & Contacts",
+   "pickWhen": "Default lead discovery.",
+   "useCases": [
+    "Find businesses for a B2B app, partnership or reseller list"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "countryCode",
+    "startUrls",
+    "maxResults",
+    "crawlWebsites"
+   ],
+   "keyOutput": [
+    "business_name",
+    "category",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "phone",
+    "website"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "lead-found",
+    "usd": 0.003,
+    "usdPer1000": 3.0
+   },
+   "detail": "skills/lead-generation-specialist/references/actors.md#universal-lead-finder"
+  },
+  {
+   "actor": "khadinakbar/b2b-lead-finder-enrichment",
+   "role": "lead-generation-specialist",
+   "title": "CRM-Ready B2B Lead File from Google Maps",
+   "pickWhen": "Use after you have target companies.",
+   "useCases": [
+    "Enrich a company list with firmographics and contacts"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "searchQueries",
+    "searchQuery",
+    "location",
+    "maxResults",
+    "enableEnrichment",
+    "language"
+   ],
+   "keyOutput": [
+    "business_name",
+    "email",
+    "emails",
+    "email_type",
+    "phone",
+    "website",
+    "address",
+    "category"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "lead-basic",
+    "usd": 0.004,
+    "usdPer1000": 4.0
+   },
+   "detail": "skills/lead-generation-specialist/references/actors.md#b2b-lead-finder-enrichment"
+  },
+  {
+   "actor": "khadinakbar/contact-details-scraper",
+   "role": "lead-generation-specialist",
+   "title": "Contact Details Scraper: Emails, Phones & Socials",
+   "pickWhen": "Use to find contact routes for known sites.",
+   "useCases": [
+    "Public emails, phones and social links from company websites"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "startUrls",
+    "domains",
+    "inputDatasetId",
+    "inputDatasetField",
+    "searchQueries",
+    "maxPagesPerDomain"
+   ],
+   "keyOutput": [
+    "domain",
+    "company_name",
+    "emails",
+    "email_details",
+    "phones",
+    "phones_e164",
+    "whatsapp",
+    "social_links"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "domain-result",
+    "usd": 0.0025,
+    "usdPer1000": 2.5
+   },
+   "detail": "skills/lead-generation-specialist/references/actors.md#contact-details-scraper"
+  },
+  {
+   "actor": "khadinakbar/email-address-validator",
+   "role": "lead-generation-specialist",
+   "title": "Email Address Validator — Bulk MX, Disposable, Role, Score",
+   "pickWhen": "Always run before sending outreach.",
+   "useCases": [
+    "Check emails before outreach: syntax, MX, mailbox"
+   ],
+   "requiredInput": [
+    "emails"
+   ],
+   "keyInput": [
+    "emails",
+    "checkSmtp",
+    "checkCatchAll",
+    "concurrency",
+    "timeoutMs"
+   ],
+   "keyOutput": [
+    "email",
+    "normalizedEmail",
+    "status",
+    "score",
+    "primaryReason",
+    "reasons",
+    "isValidSyntax",
+    "hasMxRecord"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "email-validated",
+    "usd": 0.0009,
+    "usdPer1000": 0.9
+   },
+   "detail": "skills/lead-generation-specialist/references/actors.md#email-address-validator"
+  },
+  {
+   "actor": "khadinakbar/journalist-request-finder",
+   "role": "lead-generation-specialist",
+   "title": "Journalist Request Finder: #JournoRequest & HARO",
+   "pickWhen": "Use for press and launch coverage.",
+   "useCases": [
+    "Journalist and media requests looking for sources"
+   ],
+   "requiredInput": [],
+   "keyInput": [
+    "topics",
+    "postedWithinHours",
+    "maxItems",
+    "sources",
+    "sourceBottleEditions",
+    "excludeWords"
+   ],
+   "keyOutput": [
+    "id",
+    "type",
+    "source",
+    "url",
+    "title",
+    "text",
+    "outlet",
+    "requesterName"
+   ],
+   "pricingModel": "PAY_PER_EVENT",
+   "mainCharge": {
+    "event": "journalist-request",
+    "usd": 0.0016,
+    "usdPer1000": 1.6
+   },
+   "detail": "skills/lead-generation-specialist/references/actors.md#journalist-request-finder"
+  }
+ ]
+}

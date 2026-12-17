@@ -5,7 +5,7 @@ description: "Mine Reddit for Android users complaining about competitor apps or
 
 # Mine Reddit for Android Pain Points
 
-Same playbook as iOS `mine-reddit-pain-points`, with Android-relevant subreddits.
+Use [the Apify Reddit workflow](../mine-reddit-pain-points/guide.md) for public Android discussions. Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md).
 
 ## High-signal Android subreddits
 

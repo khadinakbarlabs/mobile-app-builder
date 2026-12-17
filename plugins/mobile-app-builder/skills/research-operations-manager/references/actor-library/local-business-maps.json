@@ -1,0 +1,1000 @@
+{
+ "category": "local-business-maps",
+ "title": "Local businesses and maps",
+ "snapshot": "2026-12-17",
+ "count": 21,
+ "actors": [
+  {
+   "actor": "khadinakbar/google-maps-leads-scraper",
+   "title": "Google Maps Scraper & Email Extractor: B2B Leads",
+   "what": "Scrape Google Maps for local business leads: name, phone, website, rating, hours and a lead score, plus public emails you pay for only when one is found.",
+   "subcategory": "google maps",
+   "keyInput": [
+    "searchQuery",
+    "location",
+    "locations",
+    "searchQueries",
+    "startUrls",
+    "placeIds",
+    "maxResults",
+    "enrichEmails"
+   ],
+   "exampleInput": {
+    "searchQuery": "roofing contractors",
+    "location": "Austin, TX",
+    "locations": [],
+    "searchQueries": [],
+    "startUrls": [],
+    "placeIds": [],
+    "maxResults": 10,
+    "enrichEmails": true
+   },
+   "keyOutput": [
+    "business_name",
+    "category",
+    "full_address",
+    "phone",
+    "website",
+    "email",
+    "email_status",
+    "email_is_role_address",
+    "rating",
+    "review_count"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "place-scraped",
+    "usd": 0.0006
+   },
+   "users30d": 20,
+   "playbooks": [
+    "local-business-leads",
+    "no-website-businesses",
+    "slow-website-businesses",
+    "website-redesign-pitch-list",
+    "weak-seo-local-leads",
+    "dead-social-local-leads",
+    "low-rating-rescue-leads",
+    "new-business-openings",
+    "outdated-website-tech-leads",
+    "weak-email-setup-leads",
+    "real-estate-agent-leads",
+    "local-discovery-yelp-tripadvisor",
+    "ai-search-gap-for-local-businesses"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-maps-leads-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-local-pack-api",
+   "title": "Google Local Pack Results API",
+   "what": "See which businesses Google shows in the Local Pack for each search and location: rank, rating, reviews, address, phone, real website, Place ID and map link.",
+   "subcategory": "google local pack",
+   "requiredInput": [
+    "queries",
+    "locations"
+   ],
+   "keyInput": [
+    "queries",
+    "locations",
+    "languageCode",
+    "device",
+    "seDomain",
+    "maxLocalPackResults"
+   ],
+   "exampleInput": {
+    "queries": [
+     "dentist near me"
+    ],
+    "locations": [
+     {
+      "label": "Downtown New York",
+      "locationCoordinate": "40.7128,-74.0060,500"
+     }
+    ],
+    "languageCode": "en",
+    "device": "desktop",
+    "seDomain": "google.com",
+    "maxLocalPackResults": 3
+   },
+   "keyOutput": [
+    "runId",
+    "snapshotAt",
+    "query",
+    "locationLabel",
+    "locationCode",
+    "locationName",
+    "locationCoordinate",
+    "languageCode",
+    "device",
+    "seDomain"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "local-pack-snapshot",
+    "usd": 0.025
+   },
+   "users30d": 3,
+   "playbooks": [
+    "local-seo-map-ranking"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-local-pack-api"
+  },
+  {
+   "actor": "khadinakbar/checkatrade-scraper",
+   "title": "Checkatrade Scraper",
+   "what": "Search and extract public Checkatrade tradesperson profiles with contact, service, rating, and review data.",
+   "subcategory": "checkatrade",
+   "keyInput": [
+    "trade",
+    "location",
+    "locations",
+    "searchUrls",
+    "directUrls",
+    "maxResults",
+    "requirePhone",
+    "minRating"
+   ],
+   "exampleInput": {
+    "trade": "Plumber",
+    "location": "London",
+    "locations": [],
+    "searchUrls": [],
+    "directUrls": [],
+    "maxResults": 20,
+    "requirePhone": false,
+    "minRating": 0
+   },
+   "keyOutput": [
+    "businessName",
+    "profileUrl",
+    "phone",
+    "website",
+    "email",
+    "rating",
+    "reviewCount",
+    "description",
+    "services",
+    "address"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tradesperson",
+    "usd": 0.004
+   },
+   "users30d": 2,
+   "playbooks": [
+    "regional-directory-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/checkatrade-scraper"
+  },
+  {
+   "actor": "khadinakbar/uber-eats-scraper",
+   "title": "Uber Eats Scraper — Restaurants, Menus & Prices",
+   "what": "Scrape Uber Eats restaurants and full menus by city or store URL: ratings, fees, hours, promos, item prices and photos.",
+   "subcategory": "uber eats",
+   "keyInput": [
+    "location",
+    "locationLatLng",
+    "startUrls",
+    "searchQuery",
+    "enrichMenus",
+    "maxRestaurants",
+    "maxMenusToScrape",
+    "diningMode"
+   ],
+   "exampleInput": {
+    "location": "New York, NY",
+    "locationLatLng": "40.758,-73.9855",
+    "startUrls": [
+     "https://www.ubereats.com/store/duane-reade-158-w-45th-st/3aRdtSxMQI-rBbPFn6miNQ"
+    ],
+    "searchQuery": "pizza",
+    "enrichMenus": false,
+    "maxRestaurants": 50,
+    "maxMenusToScrape": 20,
+    "diningMode": "DELIVERY"
+   },
+   "keyOutput": [
+    "storeUuid",
+    "name",
+    "rating",
+    "reviewCount",
+    "priceBucket",
+    "cuisines",
+    "phone",
+    "address",
+    "city",
+    "region"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "restaurant-scraped",
+    "usd": 0.003
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/uber-eats-scraper"
+  },
+  {
+   "actor": "khadinakbar/naver-map-scraper",
+   "title": "Naver Map Scraper — Korean Places, Phone & Menus",
+   "what": "Scrape Korean local businesses from Naver Map by keyword, area plus category, or place URL.",
+   "subcategory": "naver map",
+   "keyInput": [
+    "searchQueries",
+    "areas",
+    "placeType",
+    "location",
+    "category",
+    "startUrls",
+    "enrichDetails",
+    "maxPlaces"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "강남 맛집"
+    ],
+    "areas": [],
+    "placeType": "restaurant",
+    "location": "강남구",
+    "category": "카페",
+    "startUrls": [
+     "https://m.place.naver.com/restaurant/1188590985/home",
+     "1188590985"
+    ],
+    "enrichDetails": true,
+    "maxPlaces": 100
+   },
+   "keyOutput": [
+    "placeId",
+    "name",
+    "businessType",
+    "category",
+    "description",
+    "phone",
+    "virtualPhone",
+    "roadAddress",
+    "address",
+    "commonAddress"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "place-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/naver-map-scraper"
+  },
+  {
+   "actor": "khadinakbar/practo-doctor-scraper",
+   "title": "Practo Doctor Scraper - India Doctors, Fees & Clinics",
+   "what": "Scrape the Practo.com India doctor directory by specialty and city or URL: name, qualifications, experience, fee, recommendation rate, review count, clinic address, services and coordinates.",
+   "subcategory": "practo doctor",
+   "keyInput": [
+    "mode",
+    "specialty",
+    "city",
+    "specialties",
+    "cities",
+    "allSpecialties",
+    "startUrls",
+    "maxItems"
+   ],
+   "exampleInput": {
+    "mode": "doctors",
+    "specialty": "Dermatologist",
+    "city": "Bangalore",
+    "allSpecialties": false,
+    "startUrls": [],
+    "maxItems": 50
+   },
+   "keyOutput": [
+    "doctorName",
+    "doctorId",
+    "practiceId",
+    "specialization",
+    "specialties",
+    "experienceYears",
+    "qualifications",
+    "consultationFee",
+    "feeCurrency",
+    "recommendationPercent"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "doctor-scraped",
+    "usd": 0.002
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/practo-doctor-scraper"
+  },
+  {
+   "actor": "khadinakbar/yellow-pages-uae-scraper",
+   "title": "Yellow Pages UAE Scraper",
+   "what": "UAE business leads from yellowpages-uae.com and yello.ae: phones, WhatsApp, licence and VAT included.",
+   "subcategory": "yellow pages uae",
+   "keyInput": [
+    "categories",
+    "city",
+    "startUrls",
+    "maxResults",
+    "enrichDetails"
+   ],
+   "exampleInput": {
+    "categories": [
+     "restaurants"
+    ],
+    "city": "dubai",
+    "startUrls": [],
+    "maxResults": 1,
+    "enrichDetails": true
+   },
+   "keyOutput": [
+    "businessName",
+    "companyId",
+    "profileUrl",
+    "phone",
+    "email",
+    "website",
+    "streetAddress",
+    "city",
+    "emirate",
+    "country"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "business-scraped",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "playbooks": [
+    "regional-directory-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/yellow-pages-uae-scraper"
+  },
+  {
+   "actor": "khadinakbar/angi-home-services-scraper",
+   "title": "Angi Home Services Scraper",
+   "what": "Scrape Angi home-service pros by trade and US city or ZIP: phone, website, rating, star breakdown, reviews, licences, bonded and insured, years in business, services, hours and job cost summary.",
+   "subcategory": "angi home services",
+   "keyInput": [
+    "category",
+    "city",
+    "state",
+    "categories",
+    "locations",
+    "zipCodes",
+    "startUrls",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "category": "plumbing",
+    "city": "Austin",
+    "state": "TX",
+    "maxResults": 20
+   },
+   "keyOutput": [
+    "businessName",
+    "angiUrl",
+    "providerUuid",
+    "legacyId",
+    "rowType",
+    "detailStatus",
+    "phone",
+    "website",
+    "email",
+    "emailStatus"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "provider-enriched",
+    "usd": 0.0025
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/angi-home-services-scraper"
+  },
+  {
+   "actor": "khadinakbar/apple-maps-business-scraper",
+   "title": "Apple Maps Business Scraper: Ratings, Hours, Phones",
+   "what": "Scrape public Apple Maps businesses by keyword and city, many cities per run, or by place URL.",
+   "subcategory": "apple maps business",
+   "keyInput": [
+    "searchQuery",
+    "searchQueries",
+    "location",
+    "latitude",
+    "longitude",
+    "placeUrls",
+    "searchUrls",
+    "maxResults"
+   ],
+   "exampleInput": {
+    "searchQuery": "coffee shops",
+    "searchQueries": [
+     "cafes",
+     "bakeries"
+    ],
+    "location": "San Francisco, CA",
+    "latitude": 37.7749,
+    "longitude": -122.4194,
+    "placeUrls": [
+     "https://maps.apple.com/place"
+    ],
+    "searchUrls": [
+     "https://maps.apple.com/search"
+    ],
+    "maxResults": 5
+   },
+   "keyOutput": [
+    "placeId",
+    "muid",
+    "name",
+    "category",
+    "phone",
+    "website",
+    "email",
+    "emailSourceUrl",
+    "address",
+    "street"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "place-scraped",
+    "usd": 0.0016
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/apple-maps-business-scraper"
+  },
+  {
+   "actor": "khadinakbar/clinical-trials-search-scraper",
+   "title": "Clinical Trials Scraper: Sponsors, CROs & Trial Sites",
+   "what": "Scrape the EU Clinical Trials Register (CTIS): search trials by condition, drug, sponsor, phase, status, country and start date.",
+   "subcategory": "clinical trials search",
+   "keyInput": [
+    "mode",
+    "condition",
+    "product",
+    "sponsor",
+    "query",
+    "statuses",
+    "phases",
+    "countries"
+   ],
+   "exampleInput": {
+    "mode": "search",
+    "condition": "lung cancer"
+   },
+   "keyOutput": [
+    "id",
+    "rowType",
+    "ctNumber",
+    "url",
+    "registry",
+    "title",
+    "shortTitle",
+    "status",
+    "statusCode",
+    "isRecruiting"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "trial",
+    "usd": 0.0012
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/clinical-trials-search-scraper"
+  },
+  {
+   "actor": "khadinakbar/doordash-restaurants-scraper",
+   "title": "DoorDash Restaurants, Menus & Ratings Scraper",
+   "what": "Get DoorDash restaurants for any US city, cuisine or address, or from store links: full menu with prices, ratings, cuisine, address, phone, hours and recent reviews.",
+   "subcategory": "doordash restaurants",
+   "keyInput": [
+    "cities",
+    "cuisines",
+    "nearAddress",
+    "storeUrls",
+    "includeMenu",
+    "maxStores"
+   ],
+   "exampleInput": {
+    "cities": [
+     "Houston, TX"
+    ],
+    "includeMenu": true,
+    "maxStores": 10
+   },
+   "keyOutput": [
+    "recordType",
+    "id",
+    "url",
+    "storePageUrl",
+    "detailLevel",
+    "name",
+    "description",
+    "cuisine",
+    "cuisines",
+    "priceRange"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "store-details",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/doordash-restaurants-scraper"
+  },
+  {
+   "actor": "khadinakbar/dribbble-shots-scraper",
+   "title": "Dribbble Scraper: Shots, Designers & Stats",
+   "what": "Collect Dribbble shots and designers: titles, images, likes, views, saves, tags, post dates, designer ratings, prices, location, followers and skills.",
+   "subcategory": "dribbble shots",
+   "keyInput": [
+    "searchQueries",
+    "startUrls",
+    "searchDesigners",
+    "designerKeyword",
+    "designerLocation",
+    "designerCategories",
+    "minimumRating",
+    "minimumStartingPriceUsd"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "logo"
+    ],
+    "searchDesigners": false
+   },
+   "keyOutput": [
+    "type",
+    "detailLevel",
+    "id",
+    "url",
+    "title",
+    "publishedAt",
+    "imageUrl",
+    "videoPreviewUrl",
+    "likes",
+    "views"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "item-listed",
+    "usd": 0.00149
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dribbble-shots-scraper"
+  },
+  {
+   "actor": "khadinakbar/gelbe-seiten-scraper",
+   "title": "Gelbe Seiten Business Scraper",
+   "what": "Gelbe Seiten business scraper with email, phone, website, GPS coordinates, ratings and opening hours.",
+   "subcategory": "gelbe seiten",
+   "keyInput": [
+    "searches",
+    "startUrls",
+    "maxResults",
+    "sortBy",
+    "enrichDetails"
+   ],
+   "exampleInput": {
+    "searches": [
+     {
+      "query": "Zahnarzt",
+      "location": "Berlin"
+     }
+    ],
+    "startUrls": [],
+    "maxResults": 50,
+    "sortBy": "relevance",
+    "enrichDetails": true
+   },
+   "keyOutput": [
+    "id",
+    "businessName",
+    "primaryCategory",
+    "address",
+    "streetAddress",
+    "postalCode",
+    "city",
+    "district",
+    "phone",
+    "email"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "business-found",
+    "usd": 0.0035
+   },
+   "playbooks": [
+    "regional-directory-leads"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/gelbe-seiten-scraper"
+  },
+  {
+   "actor": "khadinakbar/google-maps-directions-api",
+   "title": "Google Maps Directions & Route Report API",
+   "what": "Get structured Google Maps route reports, with distance, duration, alternatives, optional steps and provenance.",
+   "subcategory": "google maps",
+   "requiredInput": [
+    "origin",
+    "destination"
+   ],
+   "keyInput": [
+    "origin",
+    "destination",
+    "routeProvider",
+    "intermediates",
+    "travelMode",
+    "routingPreference",
+    "computeAlternativeRoutes",
+    "maxRouteOptions"
+   ],
+   "exampleInput": {
+    "origin": "Times Square, New York, NY",
+    "destination": "Central Park, New York, NY",
+    "routeProvider": "SERPAPI_GOOGLE_MAPS",
+    "intermediates": [],
+    "travelMode": "DRIVE",
+    "routingPreference": "TRAFFIC_UNAWARE",
+    "computeAlternativeRoutes": true,
+    "maxRouteOptions": 1
+   },
+   "keyOutput": [
+    "runId",
+    "checkedAt",
+    "routeIndex",
+    "routeLabels",
+    "origin",
+    "destination",
+    "travelMode",
+    "routingPreference",
+    "distanceMeters",
+    "durationSeconds"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "route-report",
+    "usd": 0.0045
+   },
+   "leaveEmpty": [
+    "googleMapsApiKey"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-maps-directions-api"
+  },
+  {
+   "actor": "khadinakbar/houzz-scraper",
+   "title": "Houzz Pros Scraper",
+   "what": "Scrape Houzz professionals and products, including contractors, interior designers and architects, with contact, rating and price data.",
+   "subcategory": "houzz",
+   "keyInput": [
+    "category",
+    "location",
+    "site",
+    "startUrls",
+    "maxResults",
+    "enrichDetails",
+    "minRating",
+    "minReviews"
+   ],
+   "exampleInput": {
+    "category": "general contractor",
+    "location": "Austin, TX",
+    "site": "houzz.com",
+    "startUrls": [
+     "https://www.houzz.com/professionals/general-contractor/c/Austin--TX"
+    ],
+    "maxResults": 50,
+    "enrichDetails": false
+   },
+   "keyOutput": [
+    "type",
+    "name",
+    "contactFirstName",
+    "contactLastName",
+    "category",
+    "topics",
+    "profileUrl",
+    "phone",
+    "website",
+    "socialLinks"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "pro-result",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/houzz-scraper"
+  },
+  {
+   "actor": "khadinakbar/ifood-restaurants-scraper",
+   "title": "iFood Restaurants & Reviews Scraper",
+   "what": "Read iFood Brazil restaurants, grocery, pharmacy and pet shops from store links: rating, minimum order, address, CNPJ, legal name, hours, customer ratings and public company data.",
+   "subcategory": "reviews",
+   "keyInput": [
+    "storeUrls",
+    "locations",
+    "searchTerms",
+    "storeType",
+    "maxStores",
+    "includeReviews",
+    "maxReviewsPerStore",
+    "includeCompanyRegistry"
+   ],
+   "exampleInput": {
+    "storeUrls": [
+     "https://www.ifood.com.br/delivery/sao-paulo-sp/pizza-hut---paraiso-jardim-paulista/f1b60ced-d490-499f-976b-6d3d717d927e",
+     "https://www.ifood.com.br/delivery/sao-paulo-sp/mercado-tudo-tem-vila-mariana-vila-clementino/30cf5386-606e-4177-9319-1ab1fd9442d9"
+    ],
+    "storeType": "restaurant",
+    "maxStores": 10,
+    "includeReviews": false,
+    "maxReviewsPerStore": 30,
+    "includeCompanyRegistry": false
+   },
+   "keyOutput": [
+    "recordType",
+    "id",
+    "url",
+    "shortId",
+    "name",
+    "legalName",
+    "cnpj",
+    "storeType",
+    "mainCategory",
+    "categories"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "restaurant",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ifood-restaurants-scraper"
+  },
+  {
+   "actor": "khadinakbar/just-eat-restaurant-scraper",
+   "title": "Just Eat UK Restaurant Scraper",
+   "what": "Scrape public Just Eat UK restaurant listings by postcode or area URL: name, cuisines, rating, delivery fee, minimum order, ETA, address and coordinates.",
+   "subcategory": "just eat restaurant",
+   "keyInput": [
+    "postalCodes",
+    "startUrls",
+    "maxResults",
+    "requestDelaySecs",
+    "responseFormat",
+    "respectSiteTerms"
+   ],
+   "exampleInput": {
+    "postalCodes": [
+     "SW1A 1AA"
+    ],
+    "startUrls": [],
+    "maxResults": 10,
+    "requestDelaySecs": 1,
+    "responseFormat": "detailed",
+    "respectSiteTerms": true
+   },
+   "keyOutput": [
+    "id",
+    "name",
+    "restaurantUrl",
+    "sourceUrl",
+    "cuisines",
+    "rating",
+    "reviewCount",
+    "address",
+    "postalCode",
+    "latitude"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "restaurant-returned",
+    "usd": 0.0045
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/just-eat-restaurant-scraper"
+  },
+  {
+   "actor": "khadinakbar/opentable-scraper",
+   "title": "OpenTable Restaurant Scraper: Ratings, Cuisine, Phone",
+   "what": "Scrape OpenTable restaurants by city, cuisine or name.",
+   "subcategory": "opentable",
+   "keyInput": [
+    "searchTerms",
+    "startUrls",
+    "maxRestaurants",
+    "partySize",
+    "reservationDate",
+    "reservationTime",
+    "cuisines",
+    "neighborhoods"
+   ],
+   "exampleInput": {
+    "searchTerms": [
+     "New York"
+    ],
+    "startUrls": [
+     {
+      "url": "https://www.opentable.com/s/"
+     }
+    ],
+    "maxRestaurants": 50,
+    "partySize": 2,
+    "reservationDate": "2026-07-15",
+    "reservationTime": "19:00",
+    "cuisines": [
+     "Italian",
+     "Steakhouse"
+    ],
+    "neighborhoods": [
+     "SoHo",
+     "Downtown"
+    ]
+   },
+   "keyOutput": [
+    "restaurantId",
+    "name",
+    "profileUrl",
+    "primaryCuisine",
+    "diningStyle",
+    "priceBand",
+    "priceRange",
+    "currency",
+    "overallRating",
+    "reviewCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "restaurant-scraped",
+    "usd": 0.0024
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/opentable-scraper"
+  },
+  {
+   "actor": "khadinakbar/yandex-maps-scraper",
+   "title": "Yandex Maps Scraper",
+   "what": "Scrape Yandex Maps businesses with names, contacts, ratings, opening hours and reviews.",
+   "subcategory": "yandex maps",
+   "keyInput": [
+    "searchQuery",
+    "category",
+    "city",
+    "startUrls",
+    "maxPlaces",
+    "language",
+    "splitCityIntoAreas",
+    "latitude"
+   ],
+   "exampleInput": {
+    "searchQuery": "coffee Moscow",
+    "category": "restaurant",
+    "city": "Saint Petersburg",
+    "startUrls": [
+     {
+      "url": "https://yandex.com/maps/"
+     }
+    ],
+    "maxPlaces": 50,
+    "language": "ru_RU",
+    "splitCityIntoAreas": false
+   },
+   "keyOutput": [
+    "yandexId",
+    "name",
+    "category",
+    "categories",
+    "description",
+    "address",
+    "coordinates",
+    "phone",
+    "phones",
+    "website"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "place-scraped",
+    "usd": 0.0015
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/yandex-maps-scraper"
+  },
+  {
+   "actor": "khadinakbar/yellow-pages-us-scraper",
+   "title": "Yellow Pages Scraper — US Business Leads, Phone & Email",
+   "what": "Search YellowPages.com by trade and city.",
+   "subcategory": "email",
+   "keyInput": [
+    "searchTerms",
+    "location",
+    "startUrls",
+    "maxResults",
+    "maxPagesPerSearch",
+    "enrichDetails"
+   ],
+   "exampleInput": {
+    "searchTerms": "plumber",
+    "location": "Los Angeles, CA",
+    "maxResults": 100,
+    "maxPagesPerSearch": 5,
+    "enrichDetails": false
+   },
+   "keyOutput": [
+    "name",
+    "phone",
+    "fullAddress",
+    "street",
+    "city",
+    "state",
+    "zip",
+    "website",
+    "email",
+    "categories"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "business-scraped",
+    "usd": 0.0008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/yellow-pages-us-scraper"
+  },
+  {
+   "actor": "khadinakbar/yext-alternative",
+   "title": "Local Business Listing Auditor — Yext Alternative",
+   "what": "Audit public listing visibility for known businesses across selected directories.",
+   "subcategory": "yext alternative",
+   "requiredInput": [
+    "businesses"
+   ],
+   "keyInput": [
+    "businesses",
+    "country",
+    "maxBusinesses"
+   ],
+   "exampleInput": {
+    "businesses": [
+     {
+      "businessName": "Example Bakery",
+      "phone": "+1 212 555 0100",
+      "address": "123 Example Street",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://example.com"
+     }
+    ],
+    "country": "US",
+    "maxBusinesses": 10
+   },
+   "keyOutput": [
+    "externalId",
+    "businessName",
+    "phone",
+    "address",
+    "city",
+    "state",
+    "website",
+    "country",
+    "directoriesChecked",
+    "directoriesFound"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "citation-audited",
+    "usd": 0.21
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/yext-alternative"
+  }
+ ]
+}

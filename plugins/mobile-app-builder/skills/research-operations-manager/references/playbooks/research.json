@@ -1,0 +1,819 @@
+{
+ "area": "research",
+ "snapshot": "2026-12-17",
+ "playbooks": [
+  {
+   "id": "company-firmographics-by-domain",
+   "area": "research",
+   "status": "partial",
+   "goal": "Get company facts (size, industry, location, tech, founded year) for a list of domains.",
+   "askFirst": [
+    "List of domains?",
+    "Which facts matter: headcount, industry, technology, funding?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/linkedin-company-finder-from-website",
+     "why": "LinkedIn company data from website.",
+     "input": {
+      "websites": "<from user>",
+      "enrichCompany": true
+     },
+     "keepFields": [
+      "companyName",
+      "linkedinUrl",
+      "industry",
+      "companySize",
+      "employeeCount",
+      "foundedYear",
+      "headquarters"
+     ],
+     "inputVerified": true,
+     "priceEvents": "company-found $0.01; company-enriched $0.02"
+    },
+    {
+     "actor": "khadinakbar/zoominfo-alternative",
+     "why": "Public company profile and technology signals.",
+     "input": {
+      "companies": "<domains>",
+      "includeTechnologySignals": true
+     },
+     "keepFields": [
+      "companyName",
+      "description",
+      "foundedYear",
+      "address",
+      "industrySignals"
+     ],
+     "inputVerified": true,
+     "priceEvents": "company-enriched $0.05"
+    },
+    {
+     "actor": "khadinakbar/crunchbase-company-api",
+     "why": "Funding and profile data for known Crunchbase URLs.",
+     "input": {
+      "companyUrls": [
+       "<crunchbase organization url>"
+      ],
+      "maxCompanies": 25
+     },
+     "keepFields": [
+      "company",
+      "funding",
+      "headquarters",
+      "employeeRange"
+     ],
+     "inputVerified": true,
+     "priceEvents": "company-profile $0.012",
+     "note": "Output field names are indicative; read the first row before promising fields."
+    },
+    {
+     "actor": "khadinakbar/website-tech-stack-sales-signals",
+     "why": "Technologies per site.",
+     "input": {
+      "urls": "<domains>"
+     },
+     "keepFields": [
+      "domain",
+      "technologies",
+      "hosting",
+      "emailProvider"
+     ],
+     "inputVerified": true,
+     "priceEvents": "site-analyzed $0.0025; site-rendered $0.006; blocked-site-unlocked $0.003"
+    }
+   ],
+   "mergeKey": "root domain",
+   "deliverable": "CSV with firmographics and an explicit \"missing\" column per row.",
+   "costHint": "$0.01-$0.05 per company depending on source.",
+   "risks": [
+    "Report which fields are missing; do not fill gaps by guessing."
+   ]
+  },
+  {
+   "id": "linkedin-profile-by-url",
+   "area": "research",
+   "status": "gap on the VibeLeads surface; own Actors exist",
+   "goal": "Read a public professional profile (role, company, location) for a given URL, business use only.",
+   "askFirst": [
+    "Profile URLs?",
+    "Which fields (title, current company, skills)?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/linkedin-profile-details-scraper",
+     "why": "Profile details for given URLs.",
+     "input": {
+      "profileUrls": [
+       "<from user>"
+      ],
+      "maxProfiles": 10
+     },
+     "keepFields": [
+      "fullName",
+      "headline",
+      "location",
+      "currentCompany",
+      "experience"
+     ],
+     "inputVerified": true,
+     "priceEvents": "profile-scraped $0.01",
+     "note": "Output field names are indicative."
+    }
+   ],
+   "mergeKey": "profile url",
+   "deliverable": "Per-profile row with source URL and date.",
+   "costHint": "About $0.01 per profile.",
+   "risks": [
+    "LinkedIn-derived data: LinkedIn's terms restrict scraping and copying; the owner's review flags this as needing written rights evidence before it is offered to the public. Work-role data only. Never automate invitations, profile visits or messages; prepare a manual note or CRM task instead.",
+    "People data: business role only, never private individuals, home addresses or personal phones. Refuse skip-tracing and 'rich people' lists."
+   ]
+  },
+  {
+   "id": "keyword-demand-research",
+   "area": "research",
+   "status": "live in Citebase skill keyword-research; VibeLeads market-demand guide",
+   "goal": "Expand a seed idea into keyword ideas, volume, difficulty, trend/seasonality and real customer questions, then a page plan.",
+   "askFirst": [
+    "What topic, product or website?",
+    "Which country and language?",
+    "Do you already have Search Console data to start from?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/google-autocomplete-api",
+     "why": "Free-ish seeds: what people type.",
+     "input": {
+      "queries": [
+       "<seed>"
+      ],
+      "language": "en",
+      "country": "us",
+      "expansionMode": "alphabet"
+     },
+     "keepFields": [
+      "query",
+      "suggestion"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/keyword-fanout-longtail",
+     "why": "Long-tail and question phrases (3+ words).",
+     "input": {
+      "seedKeywords": [
+       "<seed>"
+      ],
+      "maxResults": 200,
+      "maxDepth": 2,
+      "onlyQuestions": false
+     },
+     "keepFields": [
+      "keyword",
+      "depth"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/dataforseo-keyword-research",
+     "why": "Volume, CPC, competition.",
+     "input": {
+      "mode": "search_volume",
+      "seedKeywords": [
+       "<keywords>"
+      ],
+      "locationCode": 2840,
+      "languageCode": "en",
+      "maxResults": 200
+     },
+     "keepFields": [
+      "keyword",
+      "searchVolume",
+      "cpc",
+      "competition"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/google-trends-scraper",
+     "why": "Rising, steady, seasonal.",
+     "input": {
+      "keywords": [
+       "<top 5>"
+      ],
+      "geo": "US",
+      "timeframe": "today 12-m",
+      "dataTypes": [
+       "interest_over_time",
+       "related_queries"
+      ]
+     },
+     "keepFields": [
+      "keyword",
+      "interest",
+      "relatedQueries"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/ahrefs-keyword-difficulty-checker",
+     "why": "Difficulty (context only, never a filter).",
+     "input": {
+      "keywords": [
+       "<top 50>"
+      ],
+      "country": "us"
+     },
+     "keepFields": [
+      "keyword",
+      "difficulty"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/reddit-search-scraper",
+     "why": "Real customer wording and worries.",
+     "input": {
+      "queries": [
+       "<seed>"
+      ],
+      "timeFilter": "year",
+      "maxResults": 50
+     },
+     "keepFields": [
+      "title",
+      "body",
+      "subreddit",
+      "url",
+      "score"
+     ],
+     "inputVerified": true,
+     "priceEvents": "search-result-found $0.00099"
+    }
+   ],
+   "mergeKey": "normalised keyword",
+   "deliverable": "Max five keyword groups (ready to buy, comparing one rival, comparing many, learning, local), each with the page to build, the question it must answer first, 3 real questions and related fan-out questions. Not a 500-row dump.",
+   "costHint": "Citebase \"keywords\" pack: a handful of small runs; request start fees dominate small jobs, so batch seeds in one run. Use the user's Apify quote_cost before running.",
+   "risks": [
+    "Tool volume numbers are context, not truth; small buyer phrases are often under-counted (Citebase rule).",
+    "Mark fan-out questions as likely related searches, not a record of what an assistant ran."
+   ]
+  },
+  {
+   "id": "review-mining",
+   "area": "research",
+   "status": "partial (aggregate review rows)",
+   "goal": "Mine reviews of a product, business or employer for themes, complaints and praise, on Trustpilot, Google, Tripadvisor, Yelp, G2, Capterra or app stores.",
+   "askFirst": [
+    "Which product, business or app (links or names)?",
+    "Which platforms and dates?",
+    "What decision is this for (positioning, product fixes, competitor weakness)?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/trustpilot-reviews-scraper",
+     "why": "Company reviews.",
+     "input": {
+      "companyIdentifiers": [
+       "<domain>"
+      ],
+      "maxReviewsPerCompany": 200,
+      "lookbackDays": 180
+     },
+     "keepFields": [
+      "title",
+      "text",
+      "rating",
+      "publishedAt",
+      "reviewerCountry"
+     ],
+     "inputVerified": true,
+     "priceEvents": "review-scraped $0.0005"
+    },
+    {
+     "actor": "khadinakbar/tripadvisor-reviews-scraper",
+     "why": "Places and hotels.",
+     "input": {
+      "startUrls": [
+       "<tripadvisor url>"
+      ],
+      "maxReviewsPerUrl": 200
+     },
+     "keepFields": [
+      "listingName",
+      "rating",
+      "title",
+      "text",
+      "tripType",
+      "publishedDate",
+      "ownerResponse"
+     ],
+     "inputVerified": true,
+     "priceEvents": "review-scraped $0.003"
+    },
+    {
+     "actor": "khadinakbar/yelp-reviews-scraper",
+     "why": "Yelp businesses.",
+     "input": {
+      "startUrls": [
+       "<yelp url>"
+      ],
+      "maxReviewsPerBusiness": 100,
+      "includeBusinessSummary": true
+     },
+     "keepFields": [
+      "businessName",
+      "rating",
+      "reviewId",
+      "businessAvgRating"
+     ],
+     "inputVerified": true,
+     "priceEvents": "business-resolved $0.012; review-scraped $0.0008"
+    },
+    {
+     "actor": "khadinakbar/google-maps-reviews-scraper",
+     "why": "Google Maps reviews.",
+     "input": {
+      "placeIds": [
+       "<id>"
+      ],
+      "maxReviews": 200,
+      "reviewsSort": "newest"
+     },
+     "keepFields": [
+      "placeName",
+      "rating",
+      "text",
+      "publishedAt"
+     ],
+     "inputVerified": true,
+     "priceEvents": "review-scraped $0.0003"
+    },
+    {
+     "actor": "khadinakbar/appstore-reviews-scraper",
+     "why": "App store reviews.",
+     "input": {},
+     "keepFields": [
+      "rating",
+      "text"
+     ],
+     "inputVerified": true,
+     "note": "Input names not verified."
+    }
+   ],
+   "mergeKey": "reviewId / reviewUrl",
+   "deliverable": "Theme table with counts and 2-3 short quotes each, rating trend by month, response-rate to owners, recommended actions.",
+   "costHint": "$0.0003-$0.01 per review (Glassdoor highest).",
+   "risks": [
+    "Reviews: reviewers are private individuals. Use aggregate themes and short attributed quotes; do not build contact lists from reviewers."
+   ]
+  },
+  {
+   "id": "employee-reviews",
+   "area": "research",
+   "status": "local guide; qualification needed",
+   "goal": "Summarise what employees say about a company (pros, cons, management advice) for recruiting, sales timing or due diligence.",
+   "askFirst": [
+    "Which companies?",
+    "How many reviews each (default 50)?",
+    "What are you deciding?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/glassdoor-reviews-scraper",
+     "why": "Employee reviews.",
+     "input": {
+      "companyNames": [
+       "<company>"
+      ],
+      "maxReviewsPerCompany": 50,
+      "sortBy": "date"
+     },
+     "keepFields": [
+      "companyName",
+      "companyRating",
+      "rating",
+      "reviewTitle",
+      "pros",
+      "cons",
+      "adviceToManagement",
+      "reviewDate",
+      "employmentStatus",
+      "jobTitle"
+     ],
+     "inputVerified": true,
+     "priceEvents": "review-scraped $0.01"
+    },
+    {
+     "actor": "khadinakbar/kununu-reviews-scraper",
+     "why": "DACH-region employer reviews.",
+     "input": {},
+     "keepFields": [
+      "rating",
+      "pros",
+      "cons"
+     ],
+     "inputVerified": true,
+     "note": "Input names not verified."
+    }
+   ],
+   "mergeKey": "reviewId",
+   "deliverable": "Aggregated themes by department and period; no reviewer names.",
+   "costHint": "Glassdoor review $0.01 each.",
+   "risks": [
+    "Reviews: reviewers are private individuals. Use aggregate themes and short attributed quotes; do not build contact lists from reviewers.",
+    "Source rights for Glassdoor data must be qualified before commercial use."
+   ]
+  },
+  {
+   "id": "market-and-news-monitor",
+   "area": "research",
+   "status": "live shelf tool (company_news) plus Google News Actor",
+   "goal": "Track news about named companies or a topic with dated sources.",
+   "askFirst": [
+    "Which companies, topic or tickers?",
+    "How far back and in which region?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/google-news-scraper",
+     "why": "Google News articles.",
+     "input": {
+      "searchQueries": [
+       "<company or topic>"
+      ],
+      "timeRange": "7d",
+      "maxResultsPerQuery": 20,
+      "regionLanguage": "US:en",
+      "decodeUrls": true
+     },
+     "keepFields": [
+      "title",
+      "url",
+      "url_resolved",
+      "scrapedAt"
+     ],
+     "inputVerified": true,
+     "priceEvents": "article-scraped $0.003; article-full-text $0.004"
+    },
+    {
+     "actor": "khadinakbar/google-alerts-alternative",
+     "why": "Recurring alert feed.",
+     "input": {},
+     "keepFields": [
+      "item"
+     ],
+     "inputVerified": true,
+     "priceEvents": "alert-item-emitted $0.01",
+     "note": "Input names not verified; check schema."
+    }
+   ],
+   "mergeKey": "resolved article url",
+   "deliverable": "Dated news list with publisher, one-line gist and link, grouped by company or topic.",
+   "costHint": "$0.003 per article.",
+   "risks": [
+    "Summarise; do not reproduce article text.",
+    "Market data: price quotes carry exchange, delay and licence limits. Give timestamp, source and delay; never give personalised investment advice; refuse trade execution."
+   ]
+  },
+  {
+   "id": "app-store-keyword-research",
+   "area": "research",
+   "status": "owned-source candidate",
+   "goal": "Research app store keyword rankings, competitors and reviews for ASO.",
+   "askFirst": [
+    "Store (iOS or Google Play), country, keywords or app ids?",
+    "Which competitor apps to track?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/app-store-aso-keyword-scraper",
+     "why": "Keyword rankings and keyword ideas for tracked apps.",
+     "input": {
+      "keywords": [
+       "<keyword>"
+      ],
+      "store": "ios",
+      "country": "us",
+      "trackApps": [
+       "<app id>"
+      ],
+      "topN": 20
+     },
+     "keepFields": [
+      "keyword",
+      "rank",
+      "app"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/apple-app-store-all-in-one-scraper",
+     "why": "App details, ratings, reviews.",
+     "input": {
+      "queries": [
+       "<keyword>"
+      ],
+      "country": "us",
+      "includeReviews": true,
+      "maxReviewsPerApp": 50
+     },
+     "keepFields": [
+      "appName",
+      "developer",
+      "rating",
+      "price",
+      "appUrl"
+     ],
+     "inputVerified": true,
+     "priceEvents": "app-result $0.003; review $0.0003"
+    },
+    {
+     "actor": "khadinakbar/google-play-all-in-one-scraper",
+     "why": "Play Store details.",
+     "input": {
+      "mode": "search",
+      "searchQuery": "<keyword>",
+      "country": "us",
+      "includeReviews": true,
+      "maxReviews": 50
+     },
+     "keepFields": [
+      "title",
+      "developer",
+      "installs",
+      "score",
+      "url"
+     ],
+     "inputVerified": true,
+     "priceEvents": "review-scraped $0.00025; result-scraped $0.0006; app-detail-scraped $0.0025"
+    }
+   ],
+   "mergeKey": "appId",
+   "deliverable": "Keyword-by-app rank table, competitor listing facts, top review themes. Mark storefront, platform and date.",
+   "costHint": "App $0.003; review $0.0003.",
+   "risks": [
+    "Rank is per storefront and snapshot; label both."
+   ]
+  },
+  {
+   "id": "amazon-and-tiktok-shop-research",
+   "area": "research",
+   "status": "owned-source candidate",
+   "goal": "Look up Amazon products by ASIN or search, and TikTok Shop products and reviews, with price and timestamp.",
+   "askFirst": [
+    "ASINs or search words? Which marketplace?",
+    "TikTok Shop region and category?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/amazon-product-details-scraper",
+     "why": "Product details by ASIN.",
+     "input": {
+      "asins": [
+       "<ASIN>"
+      ],
+      "country": "US",
+      "scrapeProductDetails": true
+     },
+     "keepFields": [
+      "asin",
+      "title",
+      "price",
+      "rating",
+      "reviewCount",
+      "seller"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/amazon-search-scraper",
+     "why": "Search results.",
+     "input": {
+      "searchQueries": [
+       "<keyword>"
+      ],
+      "country": "US",
+      "maxResultsPerQuery": 50,
+      "minRating": 4
+     },
+     "keepFields": [
+      "title",
+      "price",
+      "rating",
+      "asin"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/tiktok-shop-scraper",
+     "why": "TikTok Shop products and reviews.",
+     "input": {
+      "searchQueries": [
+       "<keyword>"
+      ],
+      "region": "US",
+      "maxResults": 50,
+      "includeDetails": true,
+      "includeReviews": true
+     },
+     "keepFields": [
+      "productId",
+      "title",
+      "price",
+      "soldCount",
+      "rating",
+      "reviewCount"
+     ],
+     "inputVerified": true,
+     "priceEvents": "product-found $0.002; review-extracted $0.001; product-detail $0.0062"
+    }
+   ],
+   "mergeKey": "asin / productId",
+   "deliverable": "Product table with price and \"observed on\" timestamp, variant and geography noted.",
+   "costHint": "$0.002-$0.003 per product.",
+   "risks": [
+    "Prices change; always timestamp and state geography/variant."
+   ]
+  },
+  {
+   "id": "local-discovery-yelp-tripadvisor",
+   "area": "research",
+   "status": "partial",
+   "goal": "Discover local businesses on Yelp, Tripadvisor and Maps with ratings, categories and photos for market scans.",
+   "askFirst": [
+    "City and category?",
+    "Which platforms?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/google-maps-leads-scraper",
+     "why": "Maps listings.",
+     "input": {},
+     "keepFields": [
+      "place"
+     ],
+     "inputVerified": false,
+     "priceEvents": "place-scraped $0.005",
+     "note": "Replacement Actor: rebuild input from its live schema."
+    },
+    {
+     "actor": "khadinakbar/tripadvisor-scraper",
+     "why": "Tripadvisor listings.",
+     "input": {},
+     "keepFields": [
+      "listing"
+     ],
+     "inputVerified": true,
+     "priceEvents": "listing-scraped $0.003; review-scraped $0.001",
+     "note": "Input names not verified."
+    },
+    {
+     "actor": "khadinakbar/yelp-reviews-scraper",
+     "why": "Yelp business summary rows.",
+     "input": {
+      "businessSlugs": [
+       "<slug>"
+      ],
+      "includeBusinessSummary": true,
+      "maxReviewsPerBusiness": 0
+     },
+     "keepFields": [
+      "businessName",
+      "businessAvgRating",
+      "businessReviewCount",
+      "businessCategories",
+      "businessAddress"
+     ],
+     "inputVerified": true,
+     "priceEvents": "business-resolved $0.012; review-scraped $0.0008"
+    }
+   ],
+   "mergeKey": "business name + address",
+   "deliverable": "Cross-platform comparison table.",
+   "costHint": "$0.003-$0.012 per business.",
+   "risks": [
+    "Google Maps data: Google's terms limit extraction, storage and redistribution. VibeLeads' own review (20 Nov 2026) held Maps-derived CSVs for public release until written rights cover the route. Use for the user's own prospecting only; do not resell or publish the list."
+   ]
+  },
+  {
+   "id": "patent-and-trademark-research",
+   "area": "research",
+   "status": "live shelf tools",
+   "goal": "Find companies with new patents or trademark filings on a topic, or check a trademark name for conflicts.",
+   "askFirst": [
+    "Topic, owner name or the mark to check?",
+    "Which jurisdictions and dates?"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/google-patents-scraper",
+     "why": "Patent search by topic, assignee or date.",
+     "input": {
+      "mode": "search",
+      "searchQuery": "<topic>",
+      "dateFrom": "<date>",
+      "maxResults": 50
+     },
+     "keepFields": [
+      "patentId",
+      "title",
+      "assignee",
+      "inventors",
+      "filingDate",
+      "publicationDate",
+      "status"
+     ],
+     "inputVerified": true,
+     "priceEvents": "patent-found $0.002; patent-detailed $0.005"
+    },
+    {
+     "actor": "khadinakbar/uspto-trademark-batch-search",
+     "why": "US trademark search by term, owner or class.",
+     "input": {
+      "searchTerms": [
+       "<mark>"
+      ],
+      "matchMode": "similar",
+      "maxResultsPerTerm": 10
+     },
+     "keepFields": [
+      "searchTerm",
+      "wordmark",
+      "serialNumber",
+      "recordStatus",
+      "matchFound"
+     ],
+     "inputVerified": true,
+     "priceEvents": "trademark-result $0.005"
+    }
+   ],
+   "mergeKey": "patentId / serialNumber",
+   "deliverable": "List of filers/assignees as company leads, or a trademark conflict table. Not legal advice.",
+   "costHint": "Patent $0.002, trademark $0.005 per result.",
+   "risks": [
+    "Not legal advice; patents publish ~18 months after filing so \"recent\" means recently published."
+   ]
+  },
+  {
+   "id": "youtube-transcripts-and-comments",
+   "area": "research",
+   "status": "gap on VibeLeads; Actors exist",
+   "goal": "Get captions/transcripts and comments for YouTube videos, a channel or a search, for research or content repurposing.",
+   "askFirst": [
+    "Video, channel or search words?",
+    "Language and how many?",
+    "Is this for research or republishing? (republishing needs rights)"
+   ],
+   "steps": [
+    {
+     "actor": "khadinakbar/youtube-transcript-extractor",
+     "why": "Transcripts with timestamps.",
+     "input": {
+      "videoUrls": [
+       "<url>"
+      ],
+      "language": "en",
+      "includeMetadata": true,
+      "outputFormat": "json"
+     },
+     "keepFields": [
+      "videoId",
+      "title",
+      "transcript",
+      "language"
+     ],
+     "inputVerified": true
+    },
+    {
+     "actor": "khadinakbar/youtube-comments-scraper",
+     "why": "Comments and replies.",
+     "input": {
+      "videoIds": [
+       "<id>"
+      ],
+      "maxComments": 200,
+      "includeReplies": false,
+      "sortBy": "top"
+     },
+     "keepFields": [
+      "author",
+      "text",
+      "likes",
+      "publishedAt"
+     ],
+     "inputVerified": true,
+     "note": "Output names indicative."
+    }
+   ],
+   "mergeKey": "videoId",
+   "deliverable": "Transcript text file per video with a missing-caption report; comment theme summary.",
+   "costHint": "Transcript cost is dominated by compute; use quote first.",
+   "risks": [
+    "YouTube: terms restrict automated access and reuse of identifiable data; the owner's review (20 Nov) keeps direct YouTube collection out of public release until written rights exist. Use public channel pages and published business contacts only; keep creator contact candidates unverified and out of the deliverable unless the user approves.",
+    "Transcripts are the creators' copyrighted words: summarise, do not republish.",
+    "Comment authors are individuals: aggregate only."
+   ]
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 # Local inspection contract
 
-`inspect-project` helper 1.1.0 emits one JSON document on stdout. Diagnostics go to stderr. Exit 0 means the bounded manifest inspection completed; exit 1 means it is blocked. Neither establishes a working app, available toolchain or device test.
+`inspect-project` helper 1.2.0 emits one JSON document on stdout. Diagnostics go to stderr. Exit 0 means the manifest inspection completed. Exit 1 identifies a blocker. Verify the app, toolchain, and device behavior separately.
 
 ## Inputs and access
 
-Select one existing regular project directory. Optional `--goal` is a non-sensitive single line of at most 200 characters. `--intent` accepts `auto`, `build`, `fix`, `audit`, `improve`, `import`, `review`, `release`, `resume`, `research`, `design` or `grow`. Explicit intent takes precedence. `--task-id` accepts a lowercase identifier of at most 80 characters; omit it for a fresh ID. Pass each option once.
+Select one existing regular project directory. Optional `--goal` is a non-sensitive single line of at most 200 characters. `--intent` accepts `auto`, `build`, `fix`, `audit`, `improve`, `import`, `review`, `release`, `resume`, `research`, `design`, or `grow`. Explicit intent takes precedence. `--task-id` accepts a lowercase identifier of at most 80 characters. Omit it for a fresh ID. Pass each option once.
 
-The helper reads `package.json` and `app.json` as bounded JSON objects, each at most 128 KiB. It checks only the presence of public framework and instruction markers. It refuses symbolic-link markers, does not echo arbitrary manifest fields or script bodies, and never reads environment files, private keys, app sessions or installer credentials. The project basename and supplied goal are returned, so use non-sensitive names. It requires only Node.js and installs nothing.
+The helper reads `package.json` and `app.json` as JSON objects, each at most 128 KiB. It checks `pubspec.yaml` up to the same limit for a Flutter dependency marker. It can recognize a top-level Xcode project or workspace from up to 512 directory entries. An Xcode marker establishes project type and leaves the target platform to be checked. A workspace root may require choosing the specific app folder. The helper refuses symbolic-link markers, and excludes environment files, private keys, app sessions, and installer credentials. It returns the project basename and supplied goal, so use non-sensitive names.
 
 ## Result fields
 

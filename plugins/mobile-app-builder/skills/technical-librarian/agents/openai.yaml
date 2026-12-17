@@ -1,0 +1,5 @@
+interface:
+  display_name: Technical Librarian
+  short_description: Find a specific preserved mobile workflow, SDK reference, platfo
+  default_prompt: Use $technical-librarian for the relevant app task and return
+    a verified result.

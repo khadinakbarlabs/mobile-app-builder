@@ -7,10 +7,12 @@ description: "Find profitable underserved iOS App Store niches by analyzing comp
 
 Identify profitable, underserved iOS niches. Returns ranked opportunities with TAM, competition density, first-mover assessment.
 
+Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md).
+
 ## Method
 1. Pick seed surface: AI wrapper niches | Apple Intelligence-native | indie utility | Apple ecosystem (widgets/Watch) | recently-disrupted-by-Apple
 2. Competitor density scan: App Store search top 10-20 apps for keyword. How many have <100 reviews? = low entry barrier.
-3. AppFigures / SensorTower public data on category leader revenue + download trend
+3. Use observed store listings, ranks and review counts to assess competition. Label downloads and revenue as unknown unless supported by the Actor's output.
 4. Reviews complaining loudly = pain that incumbents aren't solving
 5. Indie wedge filter: ≥1 underserved sub-segment + native iOS-26-only capability + monetization path with prior art
 

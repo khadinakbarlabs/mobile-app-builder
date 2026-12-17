@@ -5,13 +5,13 @@ description: "Deep teardown of a competitor Android app: install, screen-record 
 
 # Dissect Competitor Android App
 
-Same protocol as iOS `dissect-competitor-app`, with Android-specific captures.
+Use [the publisher's Google Play Actor](../research-coordinator/references/apify-research.md) or its export for public listing, screenshot and review evidence. Use the user's dated, permissioned captures for in-app observations.
 
 ## The 5-phase teardown
 
 ### Phase 1: Install + first impression (10 min)
-1. Play Store: install via Play Store (not sideload)
-2. Screen record from first tap (use scrcpy + obs, or built-in Android 11+ screen record)
+1. Match the Google Play Actor listing to the captured version
+2. Review the supplied recording from first tap
 3. Time to first value: cold install → first useful screen
 4. Permission asks: which permissions, when, how framed
 
@@ -76,7 +76,7 @@ Document every screen + Android-specific:
 - scrcpy (mirror + record Android to Mac)
 - Android Studio Layout Inspector (live UI debugging)
 - Charles Proxy (network inspection)
-- Apify "App Store Screenshot Downloader" (Play store assets in bulk)
+- Publisher's Google Play Actor for screenshots exposed in public listing data
 
 ## Pair with
 - `mine-play-reviews` for the review side

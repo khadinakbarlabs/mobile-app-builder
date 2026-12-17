@@ -1,0 +1,1083 @@
+{
+ "category": "content-tools",
+ "title": "Content tools",
+ "snapshot": "2026-12-17",
+ "count": 23,
+ "actors": [
+  {
+   "actor": "khadinakbar/google-images-scraper",
+   "title": "Google Images Scraper: Full-Size URLs, Filters, Cheap",
+   "what": "Scrape Google Images by keyword or pasted link: full-size image URL, source page, size and domain.",
+   "subcategory": "google images",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "maxResultsPerQuery",
+    "country",
+    "language",
+    "safeSearch",
+    "imageSize",
+    "imageType",
+    "imageColor"
+   ],
+   "exampleInput": {
+    "queries": [
+     "golden retriever puppy"
+    ],
+    "maxResultsPerQuery": 100,
+    "country": "us",
+    "language": "en",
+    "safeSearch": "off",
+    "imageSize": "any",
+    "imageType": "any",
+    "imageColor": "any"
+   },
+   "keyOutput": [
+    "query",
+    "position",
+    "title",
+    "imageUrl",
+    "thumbnailUrl",
+    "sourceName",
+    "sourcePageUrl",
+    "originalWidth",
+    "originalHeight",
+    "isProduct"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "image-scraped",
+    "usd": 0.0002
+   },
+   "users30d": 6,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-images-scraper"
+  },
+  {
+   "actor": "khadinakbar/ai-text-humanizer",
+   "title": "AI Text Humanizer — Write Naturally",
+   "what": "Rewrite stiff or machine-sounding drafts into clear, natural writing.",
+   "subcategory": "ai text humanizer",
+   "requiredInput": [
+    "text"
+   ],
+   "keyInput": [
+    "text",
+    "operation",
+    "mode",
+    "style",
+    "language",
+    "additionalTexts",
+    "includeOriginal"
+   ],
+   "exampleInput": {
+    "text": "Our small team builds practical tools for busy people. We test each change carefully and listen to customer feedback before deciding what to improve next.",
+    "operation": "humanize",
+    "mode": "premium",
+    "style": "default",
+    "language": "auto",
+    "additionalTexts": [],
+    "includeOriginal": false
+   },
+   "keyOutput": [
+    "id",
+    "inputIndexes",
+    "model",
+    "humanizedText",
+    "inputWordCount",
+    "outputWordCount",
+    "readabilityScore",
+    "processedAt",
+    "originalText",
+    "mode"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "text-humanized",
+    "usd": 0.7
+   },
+   "users30d": 2,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ai-text-humanizer"
+  },
+  {
+   "actor": "khadinakbar/website-uptime-monitor",
+   "title": "Website Uptime Monitor & SSL Expiry Checker",
+   "what": "Check website uptime, SSL certificate expiry, response time, redirects, page title and parked domains for up to 10,000 URLs.",
+   "subcategory": "website uptime monitor",
+   "keyInput": [
+    "startUrls",
+    "urls",
+    "keyword",
+    "regex",
+    "expectedStatusCodes",
+    "method",
+    "checkSsl",
+    "followRedirects"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://www.google.com"
+     },
+     {
+      "url": "https://www.github.com"
+     },
+     {
+      "url": "https://example.com"
+     }
+    ],
+    "urls": [],
+    "keyword": "Sign up",
+    "regex": "sign\\s*up|register",
+    "expectedStatusCodes": [],
+    "method": "GET",
+    "checkSsl": true,
+    "followRedirects": true
+   },
+   "keyOutput": [
+    "url",
+    "isUp",
+    "healthScore",
+    "performanceGrade",
+    "statusCode",
+    "statusText",
+    "responseTimeMs",
+    "ssl",
+    "contentMatch",
+    "redirects"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "url-checked",
+    "usd": 0.002
+   },
+   "users30d": 2,
+   "playbooks": [
+    "local-business-leads",
+    "no-website-businesses",
+    "slow-website-businesses",
+    "website-redesign-pitch-list"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/website-uptime-monitor"
+  },
+  {
+   "actor": "khadinakbar/ai-content-detector",
+   "title": "AI Content Detector - AI Text & ChatGPT Checker API",
+   "what": "Check pasted text for AI writing.",
+   "subcategory": "ai content detector",
+   "keyInput": [
+    "texts",
+    "text",
+    "maxTexts",
+    "maxCharacters",
+    "includeSentences",
+    "includeTextPreview",
+    "aiThreshold",
+    "humanThreshold"
+   ],
+   "exampleInput": {
+    "texts": [
+     "Artificial intelligence has transformed the way organizations approach content creation, enabling teams to produce high-quality written materials at unprecedented speed and scale. By leveraging large "
+    ],
+    "text": "The morning market opened mixed as traders digested overnight futures and a handful of earnings prints.",
+    "maxTexts": 1,
+    "maxCharacters": 4000,
+    "includeSentences": true,
+    "includeTextPreview": true,
+    "aiThreshold": 80,
+    "humanThreshold": 20
+   },
+   "keyOutput": [
+    "textId",
+    "classification",
+    "aiPercentage",
+    "humanPercentage",
+    "textWordCount",
+    "aiWordCount",
+    "characterCount",
+    "truncated",
+    "feedback",
+    "additionalFeedback"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "text-detected",
+    "usd": 0.02
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/ai-content-detector"
+  },
+  {
+   "actor": "khadinakbar/google-lens-visual-search",
+   "title": "Google Lens Visual Search API — Image Matches",
+   "what": "Find Google visual-search matches for public image URLs.",
+   "subcategory": "google lens visual",
+   "requiredInput": [
+    "imageUrls"
+   ],
+   "keyInput": [
+    "imageUrls",
+    "maxResults",
+    "locationCode",
+    "languageCode"
+   ],
+   "exampleInput": {
+    "imageUrls": [
+     "https://upload.wikimedia.org/wikipedia/commons/e/ed/Elon_Musk_Royal_Society.jpg"
+    ],
+    "maxResults": 10,
+    "locationCode": 2840,
+    "languageCode": "en"
+   },
+   "keyOutput": [
+    "imageUrl",
+    "googleAssociatedQuery",
+    "checkUrl",
+    "organicMatches",
+    "imageMatches",
+    "refinementChips",
+    "locationCode",
+    "languageCode",
+    "providerTaskId",
+    "retrievedAt"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "visual-search-request",
+    "usd": 0.0125
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-lens-visual-search"
+  },
+  {
+   "actor": "khadinakbar/theresanaiforthat-ai-tools-scraper",
+   "title": "TheresAnAIForThat Scraper: AI Tools & Launches",
+   "what": "Scrape There's An AI For That (TheresAnAIForThat): AI tools by search words, task, launch month or newest, with websites, prices, ratings, views and maker contacts.",
+   "subcategory": "theresanaiforthat ai tools",
+   "keyInput": [
+    "searchQueries",
+    "tasks",
+    "lists",
+    "releasedIn",
+    "startUrls",
+    "sortBy",
+    "maxItems",
+    "pricingModels"
+   ],
+   "exampleInput": {
+    "searchQueries": [
+     "video editing"
+    ],
+    "maxItems": 50
+   },
+   "keyOutput": [
+    "id",
+    "name",
+    "url",
+    "toolKind",
+    "tagline",
+    "website",
+    "task",
+    "taskUrl",
+    "pricing",
+    "pricingModel"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tool",
+    "usd": 0.0015
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/theresanaiforthat-ai-tools-scraper"
+  },
+  {
+   "actor": "khadinakbar/website-change-triggers",
+   "title": "Website Change Monitor & Sales Trigger Alerts",
+   "what": "Website change monitor that turns real changes on business sites into plain-English sales trigger alerts: new pages, price changes, hiring, redesigns, ad tags, contact details and closing notices.",
+   "subcategory": "website change triggers",
+   "keyInput": [
+    "sites",
+    "watchlist",
+    "signals",
+    "keyPages",
+    "minSeverity",
+    "maxSites",
+    "maxChangesPerSite",
+    "watchCertificateExpiry"
+   ],
+   "exampleInput": {
+    "sites": [
+     "info.cern.ch",
+     "paulgraham.com",
+     "berkshirehathaway.com"
+    ],
+    "watchlist": "default",
+    "keyPages": "auto",
+    "minSeverity": "low",
+    "maxChangesPerSite": 10,
+    "watchCertificateExpiry": false
+   },
+   "keyOutput": [
+    "site",
+    "inputUrl",
+    "watchlist",
+    "status",
+    "changes",
+    "triggerScore",
+    "pitchAngle",
+    "noiseSuppressed",
+    "changesAvailable",
+    "billedEvents"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "site-checked",
+    "usd": 0.004
+   },
+   "users30d": 1,
+   "playbooks": [
+    "website-change-trigger-watch"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/website-change-triggers"
+  },
+  {
+   "actor": "khadinakbar/website-url-extractor",
+   "title": "Website URL Extractor — Sitemap & Link Crawler, URL Lists",
+   "what": "Extract unique URLs from any website: crawl links or read XML sitemaps with lastmod dates.",
+   "subcategory": "website url",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "discovery",
+    "maxPages",
+    "maxDepth",
+    "maxResults",
+    "maxRequests",
+    "maxResponseBytes",
+    "maxRunSecs"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     {
+      "url": "https://example.com/"
+     }
+    ],
+    "discovery": "crawl",
+    "maxPages": 10,
+    "maxDepth": 2,
+    "maxResults": 1000,
+    "maxRequests": 200,
+    "maxResponseBytes": 2000000,
+    "maxRunSecs": 120
+   },
+   "keyOutput": [
+    "url",
+    "sourceUrl",
+    "rootHostname",
+    "anchorText",
+    "pageTitle",
+    "source",
+    "lastmod",
+    "linkType",
+    "resourceType",
+    "rel"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "url-extracted",
+    "usd": 0.0008
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/website-url-extractor"
+  },
+  {
+   "actor": "khadinakbar/x-article-to-markdown-scraper",
+   "title": "X Article to Markdown Converter",
+   "what": "Convert X long-form Articles to Markdown from status URLs or tweet IDs.",
+   "subcategory": "twitter/x",
+   "requiredInput": [
+    "articleUrls"
+   ],
+   "keyInput": [
+    "articleUrls",
+    "includeImages",
+    "includeMetadata"
+   ],
+   "exampleInput": {
+    "articleUrls": [
+     "https://x.com/Decentralisedco/status/1905545699552375179"
+    ],
+    "includeImages": true,
+    "includeMetadata": true
+   },
+   "keyOutput": [
+    "articleId",
+    "title",
+    "authorName",
+    "authorHandle",
+    "publishedAt",
+    "likeCount",
+    "viewCount",
+    "wordCount",
+    "url",
+    "markdown"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "article-converted",
+    "usd": 0.008
+   },
+   "users30d": 1,
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/x-article-to-markdown-scraper"
+  },
+  {
+   "actor": "khadinakbar/braintwin",
+   "title": "Braintwin: Shared Memory for AI Agents",
+   "what": "Shared memory for AI agents.",
+   "subcategory": "braintwin",
+   "keyInput": [
+    "notes",
+    "mode",
+    "drainLimit",
+    "dueOnly",
+    "followLimit"
+   ],
+   "exampleInput": {
+    "notes": "Personal memory server for my coding agents.",
+    "mode": "serve",
+    "drainLimit": 20,
+    "dueOnly": false,
+    "followLimit": 10
+   },
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "tool-call",
+    "usd": 0.002
+   },
+   "schema": "missing-schema",
+   "url": "https://apify.com/khadinakbar/braintwin"
+  },
+  {
+   "actor": "khadinakbar/chatgpt-apps-directory-scraper",
+   "title": "ChatGPT Apps Scraper: Directory, Claude & MCP",
+   "what": "Scrape the ChatGPT apps directory and the Claude marketplace: app name, maker, category, description, skills, tools, MCP server URL, website and listing date.",
+   "subcategory": "chatgpt apps directory",
+   "keyInput": [
+    "includeChatgptApps",
+    "includeClaudeMarketplace",
+    "includeMcpRegistry",
+    "searchTerms",
+    "categories",
+    "appLinks",
+    "maxResults",
+    "readListingPages"
+   ],
+   "exampleInput": {
+    "includeChatgptApps": true,
+    "includeClaudeMarketplace": true,
+    "includeMcpRegistry": false,
+    "maxResults": 100,
+    "readListingPages": true
+   },
+   "keyOutput": [
+    "uniqueId",
+    "listingType",
+    "directory",
+    "name",
+    "tagline",
+    "description",
+    "developer",
+    "isFirstParty",
+    "category",
+    "categories"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "app-listing",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/chatgpt-apps-directory-scraper"
+  },
+  {
+   "actor": "khadinakbar/dnstwister-typosquatting-detector",
+   "title": "Typosquatting & Lookalike Domain Detector",
+   "what": "Find registered typo, homoglyph, combo-squat, subdomain and TLD lookalikes of your domain with DNS, mail, web, certificate, registration-age and phishing evidence for authorized brand monitoring.",
+   "subcategory": "dnstwister typosquatting detector",
+   "requiredInput": [
+    "domain"
+   ],
+   "keyInput": [
+    "domain",
+    "maxCandidates",
+    "maxResults",
+    "maxHttpProbes",
+    "fuzzers",
+    "checkHttp",
+    "checkTls",
+    "concurrency"
+   ],
+   "exampleInput": {
+    "domain": "example.com",
+    "maxCandidates": 150,
+    "maxResults": 25,
+    "maxHttpProbes": 25,
+    "fuzzers": [
+     "addition",
+     "bitsquatting",
+     "cyrillic"
+    ],
+    "checkHttp": true,
+    "checkTls": true,
+    "concurrency": 20
+   },
+   "keyOutput": [
+    "seedDomain",
+    "domain",
+    "unicodeDomain",
+    "url",
+    "fuzzer",
+    "editDistance",
+    "similarityScore",
+    "dnsStatus",
+    "registered",
+    "aRecords"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "registered-domain",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/dnstwister-typosquatting-detector"
+  },
+  {
+   "actor": "khadinakbar/firecrawl-alternative",
+   "title": "Website to Markdown Converter — Firecrawl Alternative",
+   "what": "Convert public websites to clean Markdown with a bounded crawl.",
+   "subcategory": "firecrawl alternative",
+   "requiredInput": [
+    "startUrls"
+   ],
+   "keyInput": [
+    "startUrls",
+    "crawlScope",
+    "maxPages",
+    "maxDepth",
+    "useSitemap",
+    "includeUrlPatterns",
+    "excludeUrlPatterns",
+    "includeHtml"
+   ],
+   "exampleInput": {
+    "startUrls": [
+     "https://example.com"
+    ],
+    "crawlScope": "same-hostname",
+    "maxPages": 5,
+    "maxDepth": 1,
+    "useSitemap": false,
+    "includeUrlPatterns": [],
+    "excludeUrlPatterns": [],
+    "includeHtml": false
+   },
+   "keyOutput": [
+    "sourceUrl",
+    "finalUrl",
+    "canonicalUrl",
+    "statusCode",
+    "contentType",
+    "title",
+    "description",
+    "language",
+    "headings",
+    "wordCount"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page-extracted",
+    "usd": 0.002
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/firecrawl-alternative"
+  },
+  {
+   "actor": "khadinakbar/frase-alternative",
+   "title": "SEO Content Brief Generator",
+   "what": "Turn pages you choose, or search results you already have, into SEO content briefs: intent, outline, heading gaps, questions, titles, entities, word target and a draft check, with source links.",
+   "subcategory": "frase alternative",
+   "requiredInput": [
+    "keyword"
+   ],
+   "keyInput": [
+    "keyword",
+    "locationName",
+    "languageCode",
+    "maxCompetitorPages",
+    "responseFormat"
+   ],
+   "exampleInput": {
+    "keyword": "best project management software",
+    "locationName": "United States",
+    "languageCode": "en",
+    "maxCompetitorPages": 5,
+    "responseFormat": "concise"
+   },
+   "keyOutput": [
+    "keyword",
+    "locationName",
+    "languageCode",
+    "sourcePagesRequested",
+    "sourcePagesAnalyzed",
+    "sourcePages",
+    "recommendedOutline",
+    "coverageTopics",
+    "researchQuestions",
+    "contentSignals"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "content-outline-brief",
+    "usd": 0.0499
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/frase-alternative"
+  },
+  {
+   "actor": "khadinakbar/google-lens-ocr-api",
+   "title": "Image to Text OCR API — Photos, Scans & PDF",
+   "what": "Read text from images, screenshots and scanned PDFs.",
+   "subcategory": "google lens ocr",
+   "requiredInput": [
+    "imageUrls"
+   ],
+   "keyInput": [
+    "imageUrls",
+    "outputDetail",
+    "languageHint",
+    "regionHint"
+   ],
+   "exampleInput": {
+    "imageUrls": [
+     "https://tesseract.projectnaptha.com/img/eng_bw.png"
+    ],
+    "outputDetail": "full",
+    "languageHint": "en",
+    "regionHint": "US"
+   },
+   "keyOutput": [
+    "imageUrl",
+    "fullText",
+    "language",
+    "wordCount",
+    "lineCount",
+    "outputDetail",
+    "lines",
+    "words",
+    "imageWidth",
+    "imageHeight"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "image-ocr",
+    "usd": 0.0009
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/google-lens-ocr-api"
+  },
+  {
+   "actor": "khadinakbar/huggingface-all-in-one-scraper",
+   "title": "Hugging Face Scraper — Models, Datasets & Spaces",
+   "what": "Scrape the Hugging Face Hub from any URL or text query, with automatic detection of models, datasets, spaces, papers, users, orgs and collections.",
+   "subcategory": "huggingface",
+   "keyInput": [
+    "mode",
+    "targets",
+    "entityType",
+    "resultsPerTarget",
+    "sortBy",
+    "filterTask",
+    "filterLibrary",
+    "filterLanguage"
+   ],
+   "exampleInput": {
+    "mode": "targets",
+    "targets": [
+     "https://huggingface.co/meta-llama/Llama-3.1-8B",
+     "https://huggingface.co/datasets/squad",
+     "qwen 3 instruct"
+    ],
+    "entityType": "models",
+    "resultsPerTarget": 50,
+    "sortBy": "downloads",
+    "filterTask": "text-generation",
+    "filterLibrary": "transformers",
+    "filterLanguage": "en"
+   },
+   "keyOutput": [
+    "itemType",
+    "id",
+    "url",
+    "author",
+    "downloads",
+    "likes",
+    "trendingScore",
+    "pipelineTag",
+    "libraryName",
+    "license"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "result",
+    "usd": 0.0012
+   },
+   "playbooks": [
+    "developer-and-startup-builders"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/huggingface-all-in-one-scraper"
+  },
+  {
+   "actor": "khadinakbar/metascraper-metadata-extractor",
+   "title": "URL Metadata Scraper — Open Graph & Link Previews",
+   "what": "Get title, description, preview image, author, dates, Open Graph, Twitter cards and JSON-LD from a list of web pages.",
+   "subcategory": "reviews",
+   "keyInput": [
+    "urls",
+    "startUrls",
+    "linkFile",
+    "maxResults",
+    "includeRawMetaTags",
+    "includeJsonLd",
+    "includeLinksAndFeeds",
+    "includeStructuredData"
+   ],
+   "exampleInput": {
+    "urls": [
+     "https://example.com"
+    ],
+    "startUrls": [],
+    "includeRawMetaTags": true,
+    "includeJsonLd": true,
+    "includeLinksAndFeeds": true,
+    "includeStructuredData": false
+   },
+   "keyOutput": [
+    "sourceUrl",
+    "finalUrl",
+    "statusCode",
+    "status",
+    "charged",
+    "reason",
+    "contentType",
+    "fetchedAt",
+    "durationMs",
+    "metadata"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "metadata-extracted",
+    "usd": 0.0018
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/metascraper-metadata-extractor"
+  },
+  {
+   "actor": "khadinakbar/pingdom-alternative",
+   "title": "Website Release Check: Post-Deploy Smoke Test",
+   "what": "Run a post-deploy smoke test: check page status, text, headers, redirects, speed and certificates, wait until live, and get one clear pass or fail.",
+   "subcategory": "pingdom alternative",
+   "requiredInput": [
+    "targets"
+   ],
+   "keyInput": [
+    "targets",
+    "expectedStatusCodes",
+    "expectedText",
+    "checkTls",
+    "maxRedirects"
+   ],
+   "exampleInput": {
+    "targets": [
+     {
+      "url": "https://example.com"
+     }
+    ],
+    "expectedStatusCodes": [
+     200
+    ],
+    "expectedText": "healthy",
+    "checkTls": true,
+    "maxRedirects": 3
+   },
+   "keyOutput": [
+    "reportId",
+    "reportType",
+    "targetUrl",
+    "finalUrl",
+    "availabilityState",
+    "isAvailable",
+    "statusCode",
+    "responseTimeMs",
+    "redirects",
+    "tls"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "availability-check",
+    "usd": 0.0004
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/pingdom-alternative"
+  },
+  {
+   "actor": "khadinakbar/scrapingbee-alternative",
+   "title": "Web Page Scraper — ScrapingBee Alternative",
+   "what": "Fetch up to 1,000 public web pages as Markdown, text, HTML or cleaned HTML.",
+   "subcategory": "scrapingbee alternative",
+   "requiredInput": [
+    "urls"
+   ],
+   "keyInput": [
+    "urls",
+    "outputFormat",
+    "renderJavaScript",
+    "waitUntil",
+    "takeScreenshot"
+   ],
+   "exampleInput": {
+    "urls": [
+     "https://example.com"
+    ],
+    "outputFormat": "markdown",
+    "renderJavaScript": true,
+    "waitUntil": "domcontentloaded",
+    "takeScreenshot": false
+   },
+   "keyOutput": [
+    "requestedUrl",
+    "finalUrl",
+    "statusCode",
+    "pageTitle",
+    "outputFormat",
+    "content",
+    "contentTruncated",
+    "externalScriptsBlocked",
+    "screenshotKey",
+    "fetchRoute"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "page-snapshot",
+    "usd": 0.008
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/scrapingbee-alternative"
+  },
+  {
+   "actor": "khadinakbar/unsplash-image-scraper",
+   "title": "Unsplash Image Scraper",
+   "what": "Collect free Unsplash photos from searches, collections, topics or photographers: image links, size, colour, likes and photographer details.",
+   "subcategory": "unsplash image",
+   "requiredInput": [
+    "queries"
+   ],
+   "keyInput": [
+    "queries",
+    "maxItemsPerQuery",
+    "maxTotalItems",
+    "orientation",
+    "color",
+    "orderBy"
+   ],
+   "exampleInput": {
+    "queries": [
+     "mountains",
+     "minimal home office"
+    ],
+    "maxItemsPerQuery": 20,
+    "maxTotalItems": 100,
+    "orientation": "any",
+    "color": "any",
+    "orderBy": "relevant"
+   },
+   "keyOutput": [
+    "id",
+    "title",
+    "description",
+    "altDescription",
+    "photoUrl",
+    "imageUrlRaw",
+    "imageUrlFull",
+    "imageUrlRegular",
+    "imageUrlSmall",
+    "imageUrlThumb"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "image-found",
+    "usd": 0.003
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/unsplash-image-scraper"
+  },
+  {
+   "actor": "khadinakbar/wayback-machine-scraper",
+   "title": "Wayback Machine Scraper: Snapshots & Site History",
+   "what": "Scrape the Internet Archive Wayback Machine: every saved copy of a page with date, status and content fingerprint, the copy closest to a date, every archived page of a website, and saved page text.",
+   "subcategory": "wayback machine",
+   "requiredInput": [
+    "urls"
+   ],
+   "keyInput": [
+    "urls",
+    "mode",
+    "matchType",
+    "dateFrom",
+    "dateTo",
+    "targetDate",
+    "statusFilter",
+    "collapse"
+   ],
+   "exampleInput": {
+    "urls": [
+     "apple.com"
+    ],
+    "mode": "history",
+    "statusFilter": "200",
+    "collapse": "digest"
+   },
+   "keyOutput": [
+    "type",
+    "inputUrl",
+    "originalUrl",
+    "urlKey",
+    "timestamp",
+    "capturedAt",
+    "snapshotUrl",
+    "rawSnapshotUrl",
+    "statusCode",
+    "mimeType"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "snapshot-row",
+    "usd": 0.0005
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/wayback-machine-scraper"
+  },
+  {
+   "actor": "khadinakbar/website-screenshot-scraper",
+   "title": "Website Screenshot API: Full Page, Mobile & PDF",
+   "what": "Take screenshots of any web page: visible area or full page, desktop, tablet or mobile size, as PNG, JPEG, WebP or PDF.",
+   "subcategory": "website screenshot",
+   "requiredInput": [
+    "urls"
+   ],
+   "keyInput": [
+    "urls",
+    "device",
+    "fullPage",
+    "format",
+    "imageQuality",
+    "delaySecs",
+    "waitForSelector"
+   ],
+   "exampleInput": {
+    "urls": [
+     "https://apify.com"
+    ],
+    "device": "desktop",
+    "fullPage": false,
+    "format": "png",
+    "imageQuality": 80,
+    "delaySecs": 0
+   },
+   "keyOutput": [
+    "id",
+    "position",
+    "url",
+    "finalUrl",
+    "title",
+    "statusCode",
+    "status",
+    "error",
+    "device",
+    "viewportWidth"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "screenshot",
+    "usd": 0.003
+   },
+   "leaveEmpty": [
+    "hideCookieBanners"
+   ],
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/website-screenshot-scraper"
+  },
+  {
+   "actor": "khadinakbar/yandex-reverse-image-search-api",
+   "title": "Yandex Reverse Image Search API",
+   "what": "Reverse-search public image URLs on Yandex Images.",
+   "subcategory": "yandex reverse image",
+   "requiredInput": [
+    "imageUrls"
+   ],
+   "keyInput": [
+    "imageUrls",
+    "maxResultsPerImage",
+    "includeSites",
+    "includeSimilarImages",
+    "includeTags",
+    "includeImageSizes",
+    "yandexDomain",
+    "includeShopProducts"
+   ],
+   "exampleInput": {
+    "imageUrls": [
+     "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg"
+    ],
+    "maxResultsPerImage": 20,
+    "includeSites": true,
+    "includeSimilarImages": true,
+    "includeTags": true,
+    "includeImageSizes": false,
+    "yandexDomain": "yandex.com",
+    "includeShopProducts": false
+   },
+   "keyOutput": [
+    "status",
+    "agentSummary",
+    "imageUrl",
+    "searchUrl",
+    "yandexDomain",
+    "matchedEntity",
+    "sites",
+    "similarImages",
+    "imageTags",
+    "imageSizes"
+   ],
+   "price": {
+    "model": "PAY_PER_EVENT",
+    "mainEvent": "image-search-completed",
+    "usd": 0.02
+   },
+   "schema": "ok",
+   "url": "https://apify.com/khadinakbar/yandex-reverse-image-search-api"
+  }
+ ]
+}

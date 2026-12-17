@@ -7,10 +7,9 @@ description: "Build Custom Product Pages (CPPs) for use cases, ad sources, and s
 
 Apple raised CPP cap from 35 to **70 per app** in October 2025. Each CPP = its own URL + screenshots + app preview videos + promotional text.
 
-## AppTweak data
-- **+5.9% CVR** vs default product page on average
-- **+8.6% CVR** when paired with paid Search Ads traffic
-- Top apps use 30+ CPPs
+## Evidence for a variant
+
+Use [the publisher's Apify Actors](../research-coordinator/references/apify-research.md) for public listing, query and audience research. Use evidence from your own app to evaluate its performance. Use the App Store Actor or its export to observe listings and query patterns. Use your own page conversion after launch to evaluate results.
 
 ## What a CPP is
 You assign keywords from your main keyword field to specific CPPs. When user searches one of those terms, the CPP renders instead of default.

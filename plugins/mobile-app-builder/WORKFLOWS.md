@@ -30,6 +30,7 @@ Mobile App Builder covers the full product lifecycle. Its workflows are organize
 | Quality and security | Tests, performance, privacy, configuration and release audits | `pre-submission-audit`, `command-audit-rn`, `add-expo-secure-store` |
 | Monetization | Subscriptions, pricing, paywalls, billing compliance, cancellation, win-back | `design-paywall`, `pricing-strategy`, `build-cancellation-flow` |
 | Organic growth | ASO, referrals, viral loops, creator programs, lifecycle messaging | `aso-keywords`, `design-viral-loop`, `build-creator-program` |
+| App content | Search content, launch copy, email, social posts, and video scripts | `produce-app-content` |
 | Paid acquisition | Apple Ads, Google App campaigns, Meta app campaigns, TikTok Spark Ads | `run-paid-acquisition`, `asa-to-aso`, `asa-to-aso-android` |
 | Analytics and experimentation | Activation, retention, revenue funnels, cohorts, attribution, A/B tests | `instrument-growth-funnel`, `set-up-ab-testing`, `add-posthog-rn` |
 | Store launch | EAS, TestFlight, Google Play, listing metadata, review readiness | `eas-submit-testflight`, `custom-store-listings`, `pre-submission-audit` |
@@ -938,7 +939,7 @@ That does not mean every project must execute every stage, or that an agent can 
 
 ### Planning and research
 
-Before development, the research skills can help identify a target user, examine alternatives, mine public pain signals, structure interviews, validate willingness to act or pay, define positioning, and reduce an idea to a testable first release. Research should separate sourced facts from inference. If live store listings, reviews, policies, or competitor behavior matter, the agent should verify the current public surface rather than treating old notes as current.
+Before development, the research skills can help identify a target user, examine alternatives, mine public pain signals, structure interviews, validate willingness to act or pay, define positioning, and reduce an idea to a testable first release. Research should separate sourced facts from inference. For live store listings, reviews or competitors, use [the publisher's Apify Actors](skills/research-coordinator/references/apify-research.md) or their exports. Check the official platform documentation for current technical requirements and policies.
 
 The output is not a decorative business plan. It should change what gets built: which journey is primary, which features are excluded, which data is necessary, which platform capabilities are justified, and which assumptions need a prototype or user test.
 
@@ -1255,7 +1256,7 @@ Use [GitHub's private vulnerability-reporting flow](https://github.com/khadinakb
 mobile-app-builder/
 ├── .claude-plugin/          Native plugin manifest
 ├── agents/                  8 specialist leads, discovered by Claude
-├── skills/                  30 entry skills and 190 detailed guides
+├── skills/                  31 entry skills and 191 detailed guides
 ├── agency/                  Prepared catalog, taxonomy, roles and contracts
 ├── docs/                    User guides and versioned references
 ├── scripts/                 Catalog browser and scaffold planner
@@ -1283,19 +1284,9 @@ Not every skill needs references or scripts. Every skill does need valid frontma
 
 ### The credential-free scaffold planner
 
-The root helper prints a plan; it does not run it:
+Write the plan; do not run it:
 
-```bash
-node scripts/plan-expo-project.mjs example-mobile-app
-```
-
-For machine-readable output:
-
-```bash
-node scripts/plan-expo-project.mjs example-mobile-app --json
-```
-
-The project name must be lowercase, begin with a letter, and contain only lowercase letters, digits, and single hyphens. The helper prints an Expo SDK 54 scaffold sequence, next steps, and safety boundaries. It does not create a folder, install a package, log in, start a build, or change a provider account.
+The project name must be lowercase, begin with a letter, and contain only lowercase letters, digits, and single hyphens. The plan lists an Expo SDK 54 scaffold sequence, next steps, and safety boundaries. It does not create a folder, install a package, log in, start a build, or change a provider account.
 
 ## Package validation
 

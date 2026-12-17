@@ -1,0 +1,5 @@
+interface:
+  display_name: Mobile Data Engineer
+  short_description: 'Add or repair app state, queries, local persistence and offline '
+  default_prompt: Use $mobile-data-engineer for the relevant app task and return a
+    verified result.

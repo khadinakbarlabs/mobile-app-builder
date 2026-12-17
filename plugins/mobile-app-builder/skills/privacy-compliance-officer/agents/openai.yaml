@@ -1,0 +1,5 @@
+interface:
+  display_name: Privacy & Compliance Officer
+  short_description: 'Review app privacy, consent, account deletion, data disclosure, '
+  default_prompt: Use $privacy-compliance-officer for the relevant app task and return
+    a verified result.

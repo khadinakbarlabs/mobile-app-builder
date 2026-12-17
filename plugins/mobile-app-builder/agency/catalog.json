@@ -3,11 +3,11 @@
   "departments": [
     {
       "id": "research",
-      "title": "Research & intelligence",
+      "title": "Research desk",
       "agents": [
-        "research-lead"
+        "head-of-research"
       ],
-      "outcome": "Evidence for demand, competitors, user pain, ads and inspiration.",
+      "outcome": "Evidence for demand, competitors, users, search, social, creators, ads and leads, collected with Apify and turned into decisions.",
       "sourceRoles": [
         "market-researcher",
         "store-intelligence-analyst",
@@ -19,7 +19,7 @@
       "id": "strategy",
       "title": "Product & business strategy",
       "agents": [
-        "strategy-lead"
+        "product-manager"
       ],
       "outcome": "A focused brief, MVP, positioning and monetization contract.",
       "sourceRoles": [
@@ -30,7 +30,7 @@
       "id": "design",
       "title": "UX, visual design & inspiration",
       "agents": [
-        "design-lead"
+        "design-director"
       ],
       "outcome": "Accessible journeys, coherent visuals and an implementation-ready design handoff.",
       "sourceRoles": [
@@ -42,7 +42,7 @@
       "id": "engineering",
       "title": "Architecture & development",
       "agents": [
-        "engineering-lead"
+        "tech-lead"
       ],
       "outcome": "A complete tested vertical slice with clear data, native and platform boundaries.",
       "sourceRoles": [
@@ -54,7 +54,7 @@
       "id": "quality",
       "title": "QA, security & performance",
       "agents": [
-        "quality-lead"
+        "qa-lead"
       ],
       "outcome": "Reproducible behavioral evidence and reviewed security/privacy boundaries.",
       "sourceRoles": [
@@ -66,7 +66,7 @@
       "id": "launch",
       "title": "Store production & release",
       "agents": [
-        "launch-lead"
+        "release-director"
       ],
       "outcome": "Verified metadata, screenshots, localization and owner-authorized release preparation.",
       "sourceRoles": [
@@ -78,7 +78,7 @@
       "id": "growth",
       "title": "Marketing, ads & experimentation",
       "agents": [
-        "growth-lead"
+        "head-of-growth"
       ],
       "outcome": "Measurable activation, retention, acquisition and revenue experiments.",
       "sourceRoles": [
@@ -90,7 +90,7 @@
       "id": "operations",
       "title": "Project direction & operations",
       "agents": [
-        "delivery-lead"
+        "project-manager"
       ],
       "outcome": "Clear ownership, coordination, continuity and release evidence.",
       "sourceRoles": [
@@ -102,9 +102,27 @@
   "categories": [
     {
       "department": "research",
+      "id": "research-operations",
+      "title": "Research desk operations",
+      "count": 4
+    },
+    {
+      "department": "research",
       "id": "market-discovery",
       "title": "Markets & demand",
-      "count": 6
+      "count": 7
+    },
+    {
+      "department": "research",
+      "id": "user-research",
+      "title": "User research & voice of customer",
+      "count": 4
+    },
+    {
+      "department": "research",
+      "id": "app-store-intelligence",
+      "title": "App stores & ASO",
+      "count": 2
     },
     {
       "department": "research",
@@ -114,15 +132,33 @@
     },
     {
       "department": "research",
-      "id": "user-research",
-      "title": "User research",
+      "id": "search-visibility",
+      "title": "SEO & AI search",
       "count": 3
     },
     {
       "department": "research",
-      "id": "actor-research",
-      "title": "Research tools & evidence",
-      "count": 3
+      "id": "social-intelligence",
+      "title": "Social media competitors",
+      "count": 1
+    },
+    {
+      "department": "research",
+      "id": "influencer-marketing",
+      "title": "Influencer marketing",
+      "count": 2
+    },
+    {
+      "department": "research",
+      "id": "ad-intelligence",
+      "title": "Competitor ads",
+      "count": 2
+    },
+    {
+      "department": "research",
+      "id": "lead-generation",
+      "title": "Lead generation & partnerships",
+      "count": 1
     },
     {
       "department": "strategy",
@@ -170,7 +206,7 @@
       "department": "engineering",
       "id": "auth-backend",
       "title": "Authentication & backend",
-      "count": 5
+      "count": 6
     },
     {
       "department": "engineering",
@@ -287,27 +323,9 @@
       "count": 2
     },
     {
-      "department": "research",
-      "id": "store-intelligence",
-      "title": "Store Intelligence",
-      "count": 1
-    },
-    {
-      "department": "research",
-      "id": "influencer-intelligence",
-      "title": "Influencer Intelligence",
-      "count": 1
-    },
-    {
-      "department": "research",
-      "id": "ad-intelligence",
-      "title": "Ad Intelligence",
-      "count": 1
-    },
-    {
       "department": "growth",
-      "id": "seo-intelligence",
-      "title": "SEO Intelligence",
+      "id": "content-marketing",
+      "title": "App content marketing",
       "count": 1
     }
   ],
@@ -319,7 +337,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "accessibility-audit",
@@ -328,7 +346,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "accessibility",
-      "entrySkill": "guide-accessibility"
+      "entrySkill": "accessibility-specialist"
     },
     {
       "id": "accessibility-audit-android",
@@ -337,7 +355,7 @@
       "platform": "android",
       "department": "quality",
       "category": "accessibility",
-      "entrySkill": "guide-accessibility"
+      "entrySkill": "accessibility-specialist"
     },
     {
       "id": "account-deletion-flow",
@@ -346,7 +364,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "account-deletion-flow-android",
@@ -355,7 +373,7 @@
       "platform": "android",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "add-android-foldable-tablet",
@@ -364,7 +382,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-android-foreground-service",
@@ -373,7 +391,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-android-pip",
@@ -382,7 +400,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-android-quick-actions",
@@ -391,7 +409,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-android-widget-glance",
@@ -400,7 +418,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-app-actions-slices",
@@ -409,7 +427,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-app-attestation",
@@ -418,7 +436,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "auth-backend",
-      "entrySkill": "guide-auth-backend"
+      "entrySkill": "backend-engineer"
     },
     {
       "id": "add-app-clips",
@@ -427,7 +445,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-app-icon-launch-screen",
@@ -436,7 +454,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-deep-links",
@@ -445,7 +463,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-drizzle-sqlite",
@@ -454,7 +472,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "state-storage",
-      "entrySkill": "guide-state-storage"
+      "entrySkill": "mobile-data-engineer"
     },
     {
       "id": "add-edge-to-edge-android",
@@ -463,7 +481,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-expo-apple-targets",
@@ -472,7 +490,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-expo-camera",
@@ -481,7 +499,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-expo-camera-android",
@@ -490,7 +508,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-expo-notifications",
@@ -499,7 +517,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "add-expo-notifications-fcm",
@@ -508,7 +526,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "add-expo-secure-store",
@@ -517,7 +535,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "state-storage",
-      "entrySkill": "guide-state-storage"
+      "entrySkill": "mobile-data-engineer"
     },
     {
       "id": "add-expo-secure-store-keystore",
@@ -526,7 +544,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "state-storage",
-      "entrySkill": "guide-state-storage"
+      "entrySkill": "mobile-data-engineer"
     },
     {
       "id": "add-firebase-android",
@@ -535,7 +553,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "auth-backend",
-      "entrySkill": "guide-auth-backend"
+      "entrySkill": "backend-engineer"
     },
     {
       "id": "add-flashlist",
@@ -544,7 +562,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-foundation-models",
@@ -553,7 +571,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "ai-capabilities",
-      "entrySkill": "guide-ai-capabilities"
+      "entrySkill": "ai-engineer"
     },
     {
       "id": "add-gemini-nano",
@@ -562,7 +580,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "ai-capabilities",
-      "entrySkill": "guide-ai-capabilities"
+      "entrySkill": "ai-engineer"
     },
     {
       "id": "add-google-signin-credential-manager",
@@ -571,7 +589,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "auth-backend",
-      "entrySkill": "guide-auth-backend"
+      "entrySkill": "backend-engineer"
     },
     {
       "id": "add-haptics",
@@ -580,7 +598,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-haptics-android",
@@ -589,7 +607,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-image",
@@ -598,7 +616,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-image-android",
@@ -607,7 +625,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-live-activity",
@@ -616,7 +634,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-nativewind-android",
@@ -625,7 +643,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-onesignal-push",
@@ -634,7 +652,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "add-openai-streaming-rn",
@@ -643,7 +661,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "ai-capabilities",
-      "entrySkill": "guide-ai-capabilities"
+      "entrySkill": "ai-engineer"
     },
     {
       "id": "add-posthog-rn",
@@ -652,7 +670,7 @@
       "platform": "shared",
       "department": "growth",
       "category": "analytics-experiments",
-      "entrySkill": "guide-analytics-experiments"
+      "entrySkill": "product-analyst"
     },
     {
       "id": "add-posthog-rn-android",
@@ -661,7 +679,7 @@
       "platform": "android",
       "department": "growth",
       "category": "analytics-experiments",
-      "entrySkill": "guide-analytics-experiments"
+      "entrySkill": "product-analyst"
     },
     {
       "id": "add-predictive-back",
@@ -670,7 +688,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-reanimated",
@@ -679,7 +697,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "add-sentry-rn",
@@ -688,7 +706,7 @@
       "platform": "shared",
       "department": "operations",
       "category": "observability",
-      "entrySkill": "guide-reliability"
+      "entrySkill": "reliability-engineer"
     },
     {
       "id": "add-sentry-rn-android",
@@ -697,7 +715,7 @@
       "platform": "android",
       "department": "operations",
       "category": "observability",
-      "entrySkill": "guide-reliability"
+      "entrySkill": "reliability-engineer"
     },
     {
       "id": "add-supabase-auth",
@@ -706,7 +724,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "auth-backend",
-      "entrySkill": "guide-auth-backend"
+      "entrySkill": "backend-engineer"
     },
     {
       "id": "add-supabase-auth-android",
@@ -715,7 +733,16 @@
       "platform": "android",
       "department": "engineering",
       "category": "auth-backend",
-      "entrySkill": "guide-auth-backend"
+      "entrySkill": "backend-engineer"
+    },
+    {
+      "id": "apify-data-backend",
+      "description": "Use the publisher's Apify Actors as the data backend of an app the user is building: leads, store data, reviews, social, creators, SEO, ads, jobs or any public web data. The app calls its own server; the server runs a capped Actor run and returns clean rows. Use when the user says 'my app needs scraped data', 'lead finder app', 'pull Google Maps data into my app', 'creator search feature', 'SEO tool app', 'apify backend', 'data from the internet in my app'.",
+      "path": "skills/apify-data-backend/guide.md",
+      "platform": "shared",
+      "department": "engineering",
+      "category": "auth-backend",
+      "entrySkill": "backend-engineer"
     },
     {
       "id": "add-tanstack-query",
@@ -724,7 +751,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "state-storage",
-      "entrySkill": "guide-state-storage"
+      "entrySkill": "mobile-data-engineer"
     },
     {
       "id": "add-watch-app",
@@ -733,7 +760,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-wear-os-app",
@@ -742,7 +769,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-widgets",
@@ -751,7 +778,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "native-extensions",
-      "entrySkill": "guide-native-extensions"
+      "entrySkill": "native-platform-engineer"
     },
     {
       "id": "add-zustand",
@@ -760,7 +787,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "state-storage",
-      "entrySkill": "guide-state-storage"
+      "entrySkill": "mobile-data-engineer"
     },
     {
       "id": "android-research-library",
@@ -769,16 +796,16 @@
       "platform": "android",
       "department": "operations",
       "category": "reference-library",
-      "entrySkill": "guide-reference-library"
+      "entrySkill": "technical-librarian"
     },
     {
       "id": "apify-mobile-research",
-      "description": "Collect mobile market, review, Reddit, ad, web, and design-inspiration evidence with configured Apify Actors through an explicitly connected tool or owner-operated CLI. Use for budgeted research with source provenance and reproducible run records.",
+      "description": "Collect market, store, review, keyword, ad, creator and content evidence with the publisher's Apify Actors through the Apify CLI. Now run by the Research Operations Manager.",
       "path": "skills/apify-mobile-research/guide.md",
       "platform": "shared",
       "department": "research",
-      "category": "actor-research",
-      "entrySkill": "guide-market-intelligence"
+      "category": "research-operations",
+      "entrySkill": "research-coordinator"
     },
     {
       "id": "app-naming",
@@ -787,7 +814,7 @@
       "platform": "ios",
       "department": "strategy",
       "category": "positioning",
-      "entrySkill": "guide-positioning"
+      "entrySkill": "brand-strategist"
     },
     {
       "id": "app-naming-android",
@@ -796,7 +823,7 @@
       "platform": "android",
       "department": "strategy",
       "category": "positioning",
-      "entrySkill": "guide-positioning"
+      "entrySkill": "brand-strategist"
     },
     {
       "id": "app-store-server-notifications",
@@ -805,7 +832,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "app-store-server-notifications-android",
@@ -814,7 +841,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "apply-hig",
@@ -823,7 +850,7 @@
       "platform": "ios",
       "department": "design",
       "category": "platform-design",
-      "entrySkill": "guide-platform-design"
+      "entrySkill": "ui-designer"
     },
     {
       "id": "apply-liquid-glass",
@@ -832,7 +859,7 @@
       "platform": "ios",
       "department": "design",
       "category": "platform-design",
-      "entrySkill": "guide-platform-design"
+      "entrySkill": "ui-designer"
     },
     {
       "id": "apply-material-you-dynamic-colors",
@@ -841,7 +868,7 @@
       "platform": "android",
       "department": "design",
       "category": "platform-design",
-      "entrySkill": "guide-platform-design"
+      "entrySkill": "ui-designer"
     },
     {
       "id": "apply-material3",
@@ -850,7 +877,7 @@
       "platform": "android",
       "department": "design",
       "category": "platform-design",
-      "entrySkill": "guide-platform-design"
+      "entrySkill": "ui-designer"
     },
     {
       "id": "asa-to-aso",
@@ -859,7 +886,7 @@
       "platform": "ios",
       "department": "growth",
       "category": "paid-acquisition",
-      "entrySkill": "guide-paid-acquisition"
+      "entrySkill": "paid-acquisition-manager"
     },
     {
       "id": "asa-to-aso-android",
@@ -868,7 +895,7 @@
       "platform": "android",
       "department": "growth",
       "category": "paid-acquisition",
-      "entrySkill": "guide-paid-acquisition"
+      "entrySkill": "paid-acquisition-manager"
     },
     {
       "id": "aso-keywords",
@@ -877,7 +904,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "aso-keywords-play",
@@ -886,7 +913,7 @@
       "platform": "android",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "build-affiliate-program",
@@ -895,25 +922,25 @@
       "platform": "shared",
       "department": "growth",
       "category": "organic-creators",
-      "entrySkill": "guide-organic-growth"
+      "entrySkill": "organic-growth-manager"
     },
     {
       "id": "build-cancellation-flow",
-      "description": "Build a cancellation / churn-interception flow with an exit survey, reason-matched save offers, and graceful exit \u2014 preserving rating and recovering 10\u201335% of cancellations. Use when the user says 'cancellation flow', 'cancel survey', 'save offer', 'prevent churn', 'subscription cancel', 'downgrade flow', or 'retention offer'.",
+      "description": "Build a cancellation / churn-interception flow with an exit survey, reason-matched save offers, and graceful exit — preserving rating and recovering 10–35% of cancellations. Use when the user says 'cancellation flow', 'cancel survey', 'save offer', 'prevent churn', 'subscription cancel', 'downgrade flow', or 'retention offer'.",
       "path": "skills/build-cancellation-flow/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "build-creator-program",
-      "description": "Build a creator-led TikTok/Reels/Shorts marketing program \u2014 the Cal AI acquisition model (seed organic creators, repurpose top-performing organic content as paid Spark Ads). Use when the user says 'creator marketing', 'influencer program', 'TikTok growth', 'UGC program', 'Spark Ads', 'creator deals', or wants app growth via creators.",
+      "description": "Build a creator-led TikTok/Reels/Shorts marketing program — the Cal AI acquisition model (seed organic creators, repurpose top-performing organic content as paid Spark Ads). Use when the user says 'creator marketing', 'influencer program', 'TikTok growth', 'UGC program', 'Spark Ads', 'creator deals', or wants app growth via creators.",
       "path": "skills/build-creator-program/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "organic-creators",
-      "entrySkill": "guide-organic-growth"
+      "entrySkill": "organic-growth-manager"
     },
     {
       "id": "build-in-public-x",
@@ -922,7 +949,7 @@
       "platform": "shared",
       "department": "growth",
       "category": "organic-creators",
-      "entrySkill": "guide-organic-growth"
+      "entrySkill": "organic-growth-manager"
     },
     {
       "id": "build-review-routing",
@@ -931,7 +958,7 @@
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "build-web-app",
@@ -940,7 +967,7 @@
       "platform": "web",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "build-win-back-flow",
@@ -949,7 +976,7 @@
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "choose-backend",
@@ -958,7 +985,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "choose-storage",
@@ -967,7 +994,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "code-signing",
@@ -976,7 +1003,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "code-signing-android",
@@ -985,7 +1012,7 @@
       "platform": "android",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "command-aso-pass",
@@ -994,7 +1021,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "command-aso-pass-play",
@@ -1003,7 +1030,7 @@
       "platform": "android",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "command-audit-android",
@@ -1012,7 +1039,7 @@
       "platform": "android",
       "department": "quality",
       "category": "behavior-device",
-      "entrySkill": "guide-behavior-device"
+      "entrySkill": "device-qa-tester"
     },
     {
       "id": "command-audit-rn",
@@ -1021,7 +1048,7 @@
       "platform": "shared",
       "department": "quality",
       "category": "behavior-device",
-      "entrySkill": "guide-behavior-device"
+      "entrySkill": "device-qa-tester"
     },
     {
       "id": "command-build-onboarding",
@@ -1030,7 +1057,7 @@
       "platform": "shared",
       "department": "design",
       "category": "design-handoff",
-      "entrySkill": "guide-design-handoff"
+      "entrySkill": "design-engineer"
     },
     {
       "id": "command-build-paywall",
@@ -1039,7 +1066,7 @@
       "platform": "ios",
       "department": "design",
       "category": "design-handoff",
-      "entrySkill": "guide-design-handoff"
+      "entrySkill": "design-engineer"
     },
     {
       "id": "command-build-paywall-android",
@@ -1048,7 +1075,7 @@
       "platform": "android",
       "department": "design",
       "category": "design-handoff",
-      "entrySkill": "guide-design-handoff"
+      "entrySkill": "design-engineer"
     },
     {
       "id": "command-build-review-prompt",
@@ -1057,7 +1084,7 @@
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "command-eas-deploy",
@@ -1066,7 +1093,7 @@
       "platform": "shared",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "command-eas-deploy-android",
@@ -1075,7 +1102,7 @@
       "platform": "android",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "command-research",
@@ -1083,8 +1110,8 @@
       "path": "skills/command-research/guide.md",
       "platform": "shared",
       "department": "research",
-      "category": "actor-research",
-      "entrySkill": "guide-market-intelligence"
+      "category": "research-operations",
+      "entrySkill": "research-coordinator"
     },
     {
       "id": "command-research-android",
@@ -1092,8 +1119,8 @@
       "path": "skills/command-research-android/guide.md",
       "platform": "android",
       "department": "research",
-      "category": "actor-research",
-      "entrySkill": "guide-market-intelligence"
+      "category": "research-operations",
+      "entrySkill": "research-coordinator"
     },
     {
       "id": "command-scaffold-app",
@@ -1102,7 +1129,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "command-ship-it",
@@ -1111,7 +1138,7 @@
       "platform": "shared",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "competitor-aso-teardown",
@@ -1120,7 +1147,7 @@
       "platform": "ios",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "competitor-feature-matrix",
@@ -1129,7 +1156,7 @@
       "platform": "shared",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "competitor-onboarding-teardown",
@@ -1138,7 +1165,7 @@
       "platform": "shared",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "competitor-paywall-analysis",
@@ -1147,7 +1174,7 @@
       "platform": "shared",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "competitor-paywall-analysis-android",
@@ -1156,7 +1183,7 @@
       "platform": "android",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "configure-aab-build",
@@ -1165,7 +1192,7 @@
       "platform": "android",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "custom-product-pages",
@@ -1174,7 +1201,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "custom-store-listings",
@@ -1183,7 +1210,7 @@
       "platform": "android",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "data-safety-form",
@@ -1192,7 +1219,7 @@
       "platform": "android",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "design-app-icon-adaptive",
@@ -1201,25 +1228,25 @@
       "platform": "android",
       "department": "engineering",
       "category": "interface-media",
-      "entrySkill": "guide-interface-media"
+      "entrySkill": "mobile-ui-engineer"
     },
     {
       "id": "design-lifecycle-messaging",
-      "description": "Design the cross-channel (push + email + in-app) lifecycle messaging cadence that drives retention without spamming \u2014 frequency capping, first-72-hours, re-engagement, and win-back coordination. Use when the user says 'lifecycle messaging', 'retention emails', 'push cadence', 're-engagement', 'frequency capping', 'onboarding emails', or 'lifecycle automation'.",
+      "description": "Design the cross-channel (push + email + in-app) lifecycle messaging cadence that drives retention without spamming — frequency capping, first-72-hours, re-engagement, and win-back coordination. Use when the user says 'lifecycle messaging', 'retention emails', 'push cadence', 're-engagement', 'frequency capping', 'onboarding emails', or 'lifecycle automation'.",
       "path": "skills/design-lifecycle-messaging/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "design-onboarding-funnel",
-      "description": "Design onboarding as a conversion sales funnel (the Cal AI / Jake Castillo pattern) \u2014 the deliberate alternative to activation-first onboarding. Use when the user says 'high-converting onboarding', 'sales funnel onboarding', 'quiz onboarding', 'personalization onboarding', 'Cal AI style onboarding', or wants to maximize trial-start and trial-to-paid conversion.",
+      "description": "Design onboarding as a conversion sales funnel (the Cal AI / Jake Castillo pattern) — the deliberate alternative to activation-first onboarding. Use when the user says 'high-converting onboarding', 'sales funnel onboarding', 'quiz onboarding', 'personalization onboarding', 'Cal AI style onboarding', or wants to maximize trial-start and trial-to-paid conversion.",
       "path": "skills/design-onboarding-funnel/guide.md",
       "platform": "shared",
       "department": "design",
       "category": "journeys-conversion",
-      "entrySkill": "guide-journeys-conversion"
+      "entrySkill": "conversion-designer"
     },
     {
       "id": "design-onboarding-quiz",
@@ -1228,7 +1255,7 @@
       "platform": "shared",
       "department": "design",
       "category": "journeys-conversion",
-      "entrySkill": "guide-journeys-conversion"
+      "entrySkill": "conversion-designer"
     },
     {
       "id": "design-paywall",
@@ -1237,7 +1264,7 @@
       "platform": "ios",
       "department": "design",
       "category": "journeys-conversion",
-      "entrySkill": "guide-journeys-conversion"
+      "entrySkill": "conversion-designer"
     },
     {
       "id": "design-paywall-android",
@@ -1246,7 +1273,7 @@
       "platform": "android",
       "department": "design",
       "category": "journeys-conversion",
-      "entrySkill": "guide-journeys-conversion"
+      "entrySkill": "conversion-designer"
     },
     {
       "id": "design-push-strategy",
@@ -1255,16 +1282,16 @@
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "design-retention-loop",
-      "description": "Design the habit-forming retention loop that moves D1/D7/D30 retention \u2014 the Hook Model, streaks, investments, daily-use triggers. Use when the user says 'retention', 'D1 retention', 'habit-forming', 'streaks', 'stickiness', 'keep users coming back', 'DAU/MAU', or wants to stop the greater than 90%-churn-by-day-30 problem.",
+      "description": "Design the habit-forming retention loop that moves D1/D7/D30 retention — the Hook Model, streaks, investments, daily-use triggers. Use when the user says 'retention', 'D1 retention', 'habit-forming', 'streaks', 'stickiness', 'keep users coming back', 'DAU/MAU', or wants to stop the greater than 90%-churn-by-day-30 problem.",
       "path": "skills/design-retention-loop/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "retention-lifecycle",
-      "entrySkill": "guide-retention-lifecycle"
+      "entrySkill": "lifecycle-marketer"
     },
     {
       "id": "design-screenshots",
@@ -1273,7 +1300,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "design-screenshots-play",
@@ -1282,16 +1309,16 @@
       "platform": "android",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "design-shareable-result-card",
-      "description": "Design and implement a shareable result card that turns an in-app outcome into organic marketing \u2014 the Wordle grid / Cal AI calorie card / Spotify Wrapped pattern. Use when the user says 'shareable card', 'viral share', 'Instagram Story share', 'result card', 'share image', 'make my app viral', or wants organic word-of-mouth.",
+      "description": "Design and implement a shareable result card that turns an in-app outcome into organic marketing — the Wordle grid / Cal AI calorie card / Spotify Wrapped pattern. Use when the user says 'shareable card', 'viral share', 'Instagram Story share', 'result card', 'share image', 'make my app viral', or wants organic word-of-mouth.",
       "path": "skills/design-shareable-result-card/guide.md",
       "platform": "shared",
       "department": "design",
       "category": "journeys-conversion",
-      "entrySkill": "guide-journeys-conversion"
+      "entrySkill": "conversion-designer"
     },
     {
       "id": "design-splash-screen",
@@ -1300,16 +1327,16 @@
       "platform": "android",
       "department": "design",
       "category": "journeys-conversion",
-      "entrySkill": "guide-journeys-conversion"
+      "entrySkill": "conversion-designer"
     },
     {
       "id": "design-viral-loop",
-      "description": "Design a viral growth loop with a measurable viral coefficient (K-factor), give-get referrals, and invite-to-unlock mechanics \u2014 the Dropbox/Wordle/Duolingo pattern. Use when the user says 'viral coefficient', 'K-factor', 'referral mechanic', 'give-get', 'invite-to-unlock', 'make my app go viral', or wants engineered word-of-mouth.",
+      "description": "Design a viral growth loop with a measurable viral coefficient (K-factor), give-get referrals, and invite-to-unlock mechanics — the Dropbox/Wordle/Duolingo pattern. Use when the user says 'viral coefficient', 'K-factor', 'referral mechanic', 'give-get', 'invite-to-unlock', 'make my app go viral', or wants engineered word-of-mouth.",
       "path": "skills/design-viral-loop/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "organic-creators",
-      "entrySkill": "guide-organic-growth"
+      "entrySkill": "organic-growth-manager"
     },
     {
       "id": "dissect-competitor-android-app",
@@ -1318,7 +1345,7 @@
       "platform": "android",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "dissect-competitor-app",
@@ -1327,7 +1354,7 @@
       "platform": "ios",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "e2e-checklist",
@@ -1336,7 +1363,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "behavior-device",
-      "entrySkill": "guide-behavior-device"
+      "entrySkill": "device-qa-tester"
     },
     {
       "id": "e2e-checklist-android",
@@ -1345,7 +1372,7 @@
       "platform": "android",
       "department": "quality",
       "category": "behavior-device",
-      "entrySkill": "guide-behavior-device"
+      "entrySkill": "device-qa-tester"
     },
     {
       "id": "eas-build-profiles",
@@ -1354,7 +1381,7 @@
       "platform": "shared",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "eas-build-profiles-android",
@@ -1363,7 +1390,7 @@
       "platform": "android",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "eas-submit-play",
@@ -1372,7 +1399,7 @@
       "platform": "android",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "eas-submit-testflight",
@@ -1381,7 +1408,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "eas-update-rollout",
@@ -1390,7 +1417,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "eas-update-rollout-android",
@@ -1399,7 +1426,7 @@
       "platform": "android",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "enable-r8-proguard",
@@ -1408,7 +1435,7 @@
       "platform": "android",
       "department": "quality",
       "category": "performance",
-      "entrySkill": "guide-reliability"
+      "entrySkill": "reliability-engineer"
     },
     {
       "id": "engineering-workflow-guard",
@@ -1417,7 +1444,7 @@
       "platform": "shared",
       "department": "operations",
       "category": "agency-coordination",
-      "entrySkill": "guide-workflow-coordination"
+      "entrySkill": "project-coordinator"
     },
     {
       "id": "enroll-apple-developer",
@@ -1426,7 +1453,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "enroll-google-play-developer",
@@ -1435,7 +1462,7 @@
       "platform": "android",
       "department": "launch",
       "category": "build-signing",
-      "entrySkill": "guide-build-signing"
+      "entrySkill": "build-engineer"
     },
     {
       "id": "figma-to-rn",
@@ -1444,7 +1471,7 @@
       "platform": "shared",
       "department": "design",
       "category": "design-handoff",
-      "entrySkill": "guide-design-handoff"
+      "entrySkill": "design-engineer"
     },
     {
       "id": "figma-to-rn-android",
@@ -1453,7 +1480,7 @@
       "platform": "android",
       "department": "design",
       "category": "design-handoff",
-      "entrySkill": "guide-design-handoff"
+      "entrySkill": "design-engineer"
     },
     {
       "id": "find-niche",
@@ -1462,7 +1489,7 @@
       "platform": "ios",
       "department": "research",
       "category": "market-discovery",
-      "entrySkill": "guide-market-discovery"
+      "entrySkill": "product-researcher"
     },
     {
       "id": "find-niche-android",
@@ -1471,7 +1498,7 @@
       "platform": "android",
       "department": "research",
       "category": "market-discovery",
-      "entrySkill": "guide-market-discovery"
+      "entrySkill": "product-researcher"
     },
     {
       "id": "generate-privacy-policy",
@@ -1480,7 +1507,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "generate-privacy-policy-android",
@@ -1489,7 +1516,7 @@
       "platform": "android",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "generate-terms-of-service",
@@ -1498,7 +1525,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "google-play-15-percent-tier",
@@ -1507,7 +1534,7 @@
       "platform": "android",
       "department": "strategy",
       "category": "monetization",
-      "entrySkill": "guide-monetization"
+      "entrySkill": "monetization-strategist"
     },
     {
       "id": "handle-anr-android",
@@ -1516,7 +1543,7 @@
       "platform": "android",
       "department": "quality",
       "category": "performance",
-      "entrySkill": "guide-reliability"
+      "entrySkill": "reliability-engineer"
     },
     {
       "id": "install-android-cli-tools",
@@ -1525,7 +1552,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "install-android-studio",
@@ -1534,7 +1561,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "install-cli-tools",
@@ -1543,7 +1570,7 @@
       "platform": "ios",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "install-cursor-vscode",
@@ -1552,7 +1579,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "install-jdk-gradle",
@@ -1561,7 +1588,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "install-node-stack",
@@ -1570,16 +1597,16 @@
       "platform": "shared",
       "department": "engineering",
       "category": "architecture-tooling",
-      "entrySkill": "guide-architecture-tooling"
+      "entrySkill": "solutions-architect"
     },
     {
       "id": "instrument-growth-funnel",
-      "description": "Instrument the full mobile growth funnel \u2014 install \u2192 activate \u2192 trial \u2192 convert \u2192 retain \u2192 refer \u2014 with the right events, cohort analysis, and the 2026 RevenueCat benchmarks to beat. Use when the user says 'what should I track', 'analytics events', 'growth metrics', 'funnel tracking', 'cohort analysis', 'instrumentation', 'KPI dashboard', or 'how do I measure my app'.",
+      "description": "Instrument the full mobile growth funnel — install → activate → trial → convert → retain → refer — with the right events, cohort analysis, and the 2026 RevenueCat benchmarks to beat. Use when the user says 'what should I track', 'analytics events', 'growth metrics', 'funnel tracking', 'cohort analysis', 'instrumentation', 'KPI dashboard', or 'how do I measure my app'.",
       "path": "skills/instrument-growth-funnel/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "analytics-experiments",
-      "entrySkill": "guide-analytics-experiments"
+      "entrySkill": "product-analyst"
     },
     {
       "id": "integrate-revenuecat-rn",
@@ -1588,7 +1615,7 @@
       "platform": "shared",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "integrate-revenuecat-rn-android",
@@ -1597,7 +1624,7 @@
       "platform": "android",
       "department": "engineering",
       "category": "notifications-billing",
-      "entrySkill": "guide-notifications-billing"
+      "entrySkill": "notifications-billing-engineer"
     },
     {
       "id": "internal-testing-track",
@@ -1606,7 +1633,7 @@
       "platform": "android",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "interview-users",
@@ -1615,7 +1642,7 @@
       "platform": "shared",
       "department": "research",
       "category": "user-research",
-      "entrySkill": "guide-user-research"
+      "entrySkill": "ux-researcher"
     },
     {
       "id": "ios-research-library",
@@ -1624,7 +1651,7 @@
       "platform": "ios",
       "department": "operations",
       "category": "reference-library",
-      "entrySkill": "guide-reference-library"
+      "entrySkill": "technical-librarian"
     },
     {
       "id": "jtbd-interview",
@@ -1633,7 +1660,7 @@
       "platform": "shared",
       "department": "research",
       "category": "user-research",
-      "entrySkill": "guide-user-research"
+      "entrySkill": "ux-researcher"
     },
     {
       "id": "launch-on-hacker-news",
@@ -1642,7 +1669,7 @@
       "platform": "shared",
       "department": "growth",
       "category": "organic-creators",
-      "entrySkill": "guide-organic-growth"
+      "entrySkill": "organic-growth-manager"
     },
     {
       "id": "localize-figs-j",
@@ -1651,7 +1678,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "localize-figs-j-android",
@@ -1660,7 +1687,7 @@
       "platform": "android",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "market-validation",
@@ -1669,7 +1696,7 @@
       "platform": "shared",
       "department": "research",
       "category": "market-discovery",
-      "entrySkill": "guide-market-discovery"
+      "entrySkill": "product-researcher"
     },
     {
       "id": "market-validation-android",
@@ -1678,7 +1705,7 @@
       "platform": "android",
       "department": "research",
       "category": "market-discovery",
-      "entrySkill": "guide-market-discovery"
+      "entrySkill": "product-researcher"
     },
     {
       "id": "mine-competitor-reviews",
@@ -1687,7 +1714,7 @@
       "platform": "ios",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "mine-play-reviews",
@@ -1696,7 +1723,7 @@
       "platform": "android",
       "department": "research",
       "category": "competitor-intelligence",
-      "entrySkill": "guide-competitor-intelligence"
+      "entrySkill": "competitive-analyst"
     },
     {
       "id": "mine-reddit-android-pain-points",
@@ -1705,7 +1732,7 @@
       "platform": "android",
       "department": "research",
       "category": "market-discovery",
-      "entrySkill": "guide-market-discovery"
+      "entrySkill": "product-researcher"
     },
     {
       "id": "mine-reddit-pain-points",
@@ -1714,7 +1741,7 @@
       "platform": "shared",
       "department": "research",
       "category": "market-discovery",
-      "entrySkill": "guide-market-discovery"
+      "entrySkill": "product-researcher"
     },
     {
       "id": "mobile-ad-intelligence",
@@ -1723,7 +1750,7 @@
       "platform": "shared",
       "department": "research",
       "category": "ad-intelligence",
-      "entrySkill": "guide-market-intelligence"
+      "entrySkill": "research-coordinator"
     },
     {
       "id": "mobile-app-agency",
@@ -1732,7 +1759,7 @@
       "platform": "shared",
       "department": "operations",
       "category": "agency-coordination",
-      "entrySkill": "guide-workflow-coordination"
+      "entrySkill": "project-coordinator"
     },
     {
       "id": "mobile-app-builder-ios-android",
@@ -1741,7 +1768,7 @@
       "platform": "android",
       "department": "operations",
       "category": "agency-coordination",
-      "entrySkill": "guide-workflow-coordination"
+      "entrySkill": "project-coordinator"
     },
     {
       "id": "mobile-design-references",
@@ -1750,25 +1777,25 @@
       "platform": "shared",
       "department": "design",
       "category": "platform-design",
-      "entrySkill": "guide-platform-design"
+      "entrySkill": "ui-designer"
     },
     {
       "id": "mobile-influencer-intelligence",
-      "description": "Discover and vet TikTok, Instagram and YouTube creators using portfolio Apify Actors, then prepare measurable influencer marketing pilots. Use for creator shortlists, audience fit and campaign briefs.",
+      "description": "Discover and vet TikTok, Instagram and YouTube creators and plan measurable pilots with the publisher's Apify Actors. Now run by the Influencer Marketing Manager.",
       "path": "skills/mobile-influencer-intelligence/guide.md",
       "platform": "shared",
       "department": "research",
-      "category": "influencer-intelligence",
-      "entrySkill": "guide-market-intelligence"
+      "category": "influencer-marketing",
+      "entrySkill": "research-coordinator"
     },
     {
       "id": "mobile-seo-intelligence",
-      "description": "Research mobile-app website keywords, SERPs and technical SEO using portfolio Apify Actors. Use for app marketing sites, content opportunities, crawl audits and measurable organic acquisition alongside ASO.",
+      "description": "Improve the app website's Google and AI search visibility with the publisher's Apify Actors. Now run by the SEO Specialist and AI Search Specialist.",
       "path": "skills/mobile-seo-intelligence/guide.md",
       "platform": "shared",
-      "department": "growth",
-      "category": "seo-intelligence",
-      "entrySkill": "guide-organic-growth"
+      "department": "research",
+      "category": "search-visibility",
+      "entrySkill": "organic-growth-manager"
     },
     {
       "id": "mobile-store-asset-production",
@@ -1777,16 +1804,16 @@
       "platform": "shared",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "mobile-store-intelligence",
-      "description": "Research Apple App Store and Google Play competitors, listings, reviews, chart positions and ASO opportunities with public Apify Actors. Use before positioning, design or store optimization.",
+      "description": "Compare Apple App Store and Google Play competitors, charts, keywords and reviews with the publisher's Apify Actors. Now run by the App Store Analyst.",
       "path": "skills/mobile-store-intelligence/guide.md",
       "platform": "shared",
       "department": "research",
-      "category": "store-intelligence",
-      "entrySkill": "guide-market-intelligence"
+      "category": "app-store-intelligence",
+      "entrySkill": "research-coordinator"
     },
     {
       "id": "mom-test",
@@ -1795,7 +1822,7 @@
       "platform": "shared",
       "department": "research",
       "category": "user-research",
-      "entrySkill": "guide-user-research"
+      "entrySkill": "ux-researcher"
     },
     {
       "id": "optimize-aab-size",
@@ -1804,7 +1831,7 @@
       "platform": "android",
       "department": "quality",
       "category": "performance",
-      "entrySkill": "guide-reliability"
+      "entrySkill": "reliability-engineer"
     },
     {
       "id": "optimize-bundle-size",
@@ -1813,7 +1840,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "performance",
-      "entrySkill": "guide-reliability"
+      "entrySkill": "reliability-engineer"
     },
     {
       "id": "pair-android-device",
@@ -1822,7 +1849,7 @@
       "platform": "android",
       "department": "quality",
       "category": "behavior-device",
-      "entrySkill": "guide-behavior-device"
+      "entrySkill": "device-qa-tester"
     },
     {
       "id": "pair-physical-device",
@@ -1831,7 +1858,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "behavior-device",
-      "entrySkill": "guide-behavior-device"
+      "entrySkill": "device-qa-tester"
     },
     {
       "id": "paywall-compliance",
@@ -1840,7 +1867,7 @@
       "platform": "ios",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "paywall-compliance-play",
@@ -1849,7 +1876,7 @@
       "platform": "android",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "phased-release",
@@ -1858,7 +1885,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "phased-release-play",
@@ -1867,7 +1894,7 @@
       "platform": "android",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "plan-launch",
@@ -1876,7 +1903,7 @@
       "platform": "shared",
       "department": "launch",
       "category": "launch-planning",
-      "entrySkill": "guide-launch-planning"
+      "entrySkill": "launch-planner"
     },
     {
       "id": "plan-launch-android",
@@ -1885,7 +1912,7 @@
       "platform": "android",
       "department": "launch",
       "category": "launch-planning",
-      "entrySkill": "guide-launch-planning"
+      "entrySkill": "launch-planner"
     },
     {
       "id": "play-ai-disclosure",
@@ -1894,7 +1921,7 @@
       "platform": "android",
       "department": "quality",
       "category": "privacy-compliance",
-      "entrySkill": "guide-privacy-compliance"
+      "entrySkill": "privacy-compliance-officer"
     },
     {
       "id": "play-listing-experiments",
@@ -1903,7 +1930,7 @@
       "platform": "android",
       "department": "launch",
       "category": "metadata-assets",
-      "entrySkill": "guide-metadata-assets"
+      "entrySkill": "aso-specialist"
     },
     {
       "id": "play-pass-application",
@@ -1912,7 +1939,7 @@
       "platform": "android",
       "department": "strategy",
       "category": "monetization",
-      "entrySkill": "guide-monetization"
+      "entrySkill": "monetization-strategist"
     },
     {
       "id": "position-pitch",
@@ -1921,7 +1948,7 @@
       "platform": "ios",
       "department": "strategy",
       "category": "positioning",
-      "entrySkill": "guide-positioning"
+      "entrySkill": "brand-strategist"
     },
     {
       "id": "position-pitch-android",
@@ -1930,7 +1957,7 @@
       "platform": "android",
       "department": "strategy",
       "category": "positioning",
-      "entrySkill": "guide-positioning"
+      "entrySkill": "brand-strategist"
     },
     {
       "id": "pre-registration-campaign",
@@ -1939,7 +1966,7 @@
       "platform": "android",
       "department": "launch",
       "category": "launch-planning",
-      "entrySkill": "guide-launch-planning"
+      "entrySkill": "launch-planner"
     },
     {
       "id": "pre-submission-audit",
@@ -1948,7 +1975,7 @@
       "platform": "ios",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "pre-submission-audit-play",
@@ -1957,7 +1984,7 @@
       "platform": "android",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "prepare-anthropic-plugin",
@@ -1966,7 +1993,7 @@
       "platform": "shared",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "prepare-chatgpt-app-submission",
@@ -1975,7 +2002,7 @@
       "platform": "shared",
       "department": "launch",
       "category": "submission-rollout",
-      "entrySkill": "guide-submission-rollout"
+      "entrySkill": "release-engineer"
     },
     {
       "id": "pricing-strategy",
@@ -1984,7 +2011,7 @@
       "platform": "shared",
       "department": "strategy",
       "category": "monetization",
-      "entrySkill": "guide-monetization"
+      "entrySkill": "monetization-strategist"
     },
     {
       "id": "pricing-strategy-android",
@@ -1993,25 +2020,25 @@
       "platform": "android",
       "department": "strategy",
       "category": "monetization",
-      "entrySkill": "guide-monetization"
+      "entrySkill": "monetization-strategist"
     },
     {
       "id": "run-paid-acquisition",
-      "description": "Run paid acquisition for a mobile app \u2014 Apple Search Ads (intent capture), TikTok Spark Ads (demand generation from creator content), and Meta Advantage+ app campaigns. Use when the user says 'Apple Search Ads', 'ASA', 'TikTok ads', 'Spark Ads', 'Meta app install ads', 'paid acquisition', 'paid CPI', 'app install campaign', or 'user acquisition'.",
+      "description": "Run paid acquisition for a mobile app — Apple Search Ads (intent capture), TikTok Spark Ads (demand generation from creator content), and Meta Advantage+ app campaigns. Use when the user says 'Apple Search Ads', 'ASA', 'TikTok ads', 'Spark Ads', 'Meta app install ads', 'paid acquisition', 'paid CPI', 'app install campaign', or 'user acquisition'.",
       "path": "skills/run-paid-acquisition/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "paid-acquisition",
-      "entrySkill": "guide-paid-acquisition"
+      "entrySkill": "paid-acquisition-manager"
     },
     {
       "id": "set-up-ab-testing",
-      "description": "Set up A/B testing infrastructure for an Expo/React Native app \u2014 the single most-cited growth lever (Cal AI ran 5 real experiments/month across 46 trigger points). Use when the user says 'A/B testing', 'experiment', 'split test', 'feature flag', 'experimentation', 'test paywall variants', or 'optimize conversion'.",
+      "description": "Set up A/B testing infrastructure for an Expo/React Native app — the single most-cited growth lever (Cal AI ran 5 real experiments/month across 46 trigger points). Use when the user says 'A/B testing', 'experiment', 'split test', 'feature flag', 'experimentation', 'test paywall variants', or 'optimize conversion'.",
       "path": "skills/set-up-ab-testing/guide.md",
       "platform": "shared",
       "department": "growth",
       "category": "analytics-experiments",
-      "entrySkill": "guide-analytics-experiments"
+      "entrySkill": "product-analyst"
     },
     {
       "id": "set-up-project-guidance",
@@ -2020,7 +2047,106 @@
       "platform": "shared",
       "department": "operations",
       "category": "agency-coordination",
-      "entrySkill": "guide-workflow-coordination"
+      "entrySkill": "project-coordinator"
+    },
+    {
+      "id": "produce-app-content",
+      "description": "Turn confirmed app facts and audience evidence into a content brief or finished draft for one channel.",
+      "path": "skills/produce-app-content/guide.md",
+      "platform": "shared",
+      "department": "growth",
+      "category": "content-marketing",
+      "entrySkill": "content-marketer"
+    },
+    {
+      "id": "research-operations-manager",
+      "description": "Runs the mobile app team's research desk on the publisher's Apify Actors: Apify CLI sign-in, choosing the right specialist and Actor, cost preview, capped runs and clean exports. Start here for any external research.",
+      "path": "skills/research-operations-manager/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "research-operations",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "app-store-analyst",
+      "description": "Analyzes Apple App Store and Google Play competitors, charts, search results, ASO keywords and reviews with the publisher's Apify Actors. Use for competitor listings, store rankings, ASO keyword picks and review themes.",
+      "path": "skills/app-store-analyst/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "app-store-intelligence",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "user-insights-researcher",
+      "description": "Finds real user pain points, feature requests and switching stories on Reddit, Trustpilot and G2 with the publisher's Apify Actors. Use for problem validation, voice-of-customer quotes and competitor complaint mining.",
+      "path": "skills/user-insights-researcher/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "user-research",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "market-trends-analyst",
+      "description": "Measures demand for an app idea with Google Trends, autocomplete, keyword volume, long-tail expansion and TikTok trends via the publisher's Apify Actors. Use for niche validation, seasonality, country choice and keyword lists.",
+      "path": "skills/market-trends-analyst/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "market-discovery",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "seo-specialist",
+      "description": "Improves the app website's Google visibility using the publisher's Apify Actors for SERP snapshots, rank tracking, technical audits, crawls, domain authority, backlink gaps and traffic estimates. Use for landing-page SEO, competitor web research and link building.",
+      "path": "skills/seo-specialist/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "search-visibility",
+      "entrySkill": "organic-growth-manager"
+    },
+    {
+      "id": "ai-search-specialist",
+      "description": "Checks whether ChatGPT, Perplexity, Gemini and Google AI Overviews mention or cite the app, and which sources they trust, using the publisher's Apify Actors. Use for AI visibility audits, citation-source targeting and before/after tracking.",
+      "path": "skills/ai-search-specialist/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "search-visibility",
+      "entrySkill": "organic-growth-manager"
+    },
+    {
+      "id": "social-media-analyst",
+      "description": "Analyzes competitors' TikTok, Instagram, YouTube, X and Threads content, posting cadence, top formats and audience comments with the publisher's Apify Actors. Use for social competitor analysis, content benchmarks and sentiment checks.",
+      "path": "skills/social-media-analyst/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "social-intelligence",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "influencer-marketing-manager",
+      "description": "Discovers and vets TikTok, Instagram and YouTube creators with the publisher's Apify Actors, scores audience fit and plans measurable influencer pilots. Use for creator shortlists, vetting and campaign briefs.",
+      "path": "skills/influencer-marketing-manager/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "influencer-marketing",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "ad-intelligence-analyst",
+      "description": "Collects competitors' public ads from Meta, TikTok, Google, LinkedIn, Pinterest and Snapchat ad libraries with the publisher's Apify Actors and turns them into creative tests. Use for ad swipe files, angle analysis and paid acquisition planning.",
+      "path": "skills/ad-intelligence-analyst/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "ad-intelligence",
+      "entrySkill": "research-coordinator"
+    },
+    {
+      "id": "lead-generation-specialist",
+      "description": "Builds verified lists of businesses, partners, resellers and journalists with public contact routes using the publisher's Apify Actors. Use for B2B app prospecting, partnership outreach, press lists and email validation.",
+      "path": "skills/lead-generation-specialist/guide.md",
+      "platform": "shared",
+      "department": "research",
+      "category": "lead-generation",
+      "entrySkill": "research-coordinator"
     }
   ]
 }

@@ -1,10 +1,21 @@
 # Start where your app is
 
-You can begin with an idea, a research question or a working app. Tell the assistant what you want to achieve in ordinary language. It should choose the relevant roles and workflows for you; you do not need to learn the department names or install every skill separately.
+Describe what you want to do in one sentence. Start with what you have, whether that's an idea, a screenshot, a store link, build logs, or a connected project.
+
+The [mobile app team](APP-TEAM.md) picks the right lead for the job and brings in another role when it needs a handoff.
+
+| Start with | Share | Get back |
+| --- | --- | --- |
+| Plan a new app | Who it helps and the problem you want to solve | One first feature, a small build plan, and a way to test demand |
+| Review an existing app | A repo you want reviewed, screenshots, build logs, or a description of the issue | The highest-priority fix with evidence and a way to check it |
+| Research a market | An app category, competitor links, target market, or an Apify Actor export | A comparison with source links, recurring problems, and a feature or change to test |
+| Launch or grow an app | Your store listing or website, active channels, and a result you want | One release priority or growth test with an owner and evidence |
+
+Use the material already in the conversation. Ask one focused question only when the answer changes the next step. Give the user a useful first result even if some facts are missing. Label assumptions and give one next action.
 
 The assistant can keep a small, user-owned project context card so later tasks reuse your goals, stack and accepted decisions. For a repository, the local manifest snapshot provides safe starting clues; it does not replace reading the actual app. See [how context and reporting work](INTELLIGENT-WORKFLOW.md).
 
-If you prefer a direct command, use `/mobile-app-builder:new-app` for an idea or `/mobile-app-builder:improve-app` for an existing project. Focused commands are `/mobile-app-builder:research-app`, `/mobile-app-builder:design-app`, `/mobile-app-builder:build-app`, `/mobile-app-builder:test-app`, `/mobile-app-builder:launch-app` and `/mobile-app-builder:grow-app`. Each command routes to only the relevant detailed guides.
+In ChatGPT, describe the goal in plain language. Hosts that support native commands also offer `/mobile-app-builder:new-app` for an idea and `/mobile-app-builder:improve-app` for an existing project. Related shortcuts cover research, design, building, testing, launch, and growth.
 
 ## I have an idea or want to research an opportunity
 
@@ -12,9 +23,9 @@ Say:
 
 > I want to build an app for [audience] that helps with [problem]. Start by researching the opportunity before choosing features. My target market is [country/language].
 
-The assistant first checks what you already know and any available project files. It researches demand, Apple/Google Play competitors, review themes and useful design patterns, using public sources or a bounded backend research plan. You receive a concise evidence brief, uncertainties and a proposed first useful feature. No paid research runs start without sufficient existing budget authorization.
+External research uses [the publisher's Apify Actors](../skills/research-coordinator/references/apify-research.md). Sign in once with the Apify CLI (`apify login`) in a terminal; a research desk of nine specialists then picks the right Actor and previews the cost. Without a terminal, run the suggested commands yourself or share a matching Actor export. Expect a scoped plan first and an evidence brief once data is available.
 
-Then you can choose the next useful step: validate the idea, refine positioning, design the core journey or build a small working slice. The assistant covers iOS, Android and web by default when the platform is unspecified, labels that assumption, and checks it before platform-specific work or account setup. It records the product decisions so later stages reuse them.
+Keep the first feature platform-neutral while the platform is open. Choose a platform once the user goal or implementation requires it. For a demand check, use [market research](../skills/research-coordinator/SKILL.md) to connect the evidence to one feature or change the user can test.
 
 ## I already have an app
 
@@ -22,7 +33,7 @@ Say:
 
 > Inspect this app and help me [fix a problem / improve the design / add a feature / prepare a release / grow it]. Preserve the current product direction and working features.
 
-The assistant starts with the repository instructions, current stack/version, working changes and relevant evidence. It identifies what is already implemented and asks only for information that changes the next action. It doesn't scaffold a replacement app or begin a full market study automatically.
+With repo access, start with its instructions, current stack, working changes, and evidence for the affected journey. With screenshots or notes, review the evidence they contain and give a focused next check. When the user provides only an issue description, give a short triage and name the most useful file, screenshot, or log to share next. Keep the existing app as the project.
 
 For a reported bug, it reproduces the affected interaction where tools permit, makes a focused fix and verifies the behavior. For design work, it reviews the actual flow and preserves established choices unless you ask for a redesign. For launch work, it checks the intended build, store assets and release evidence. For growth, it begins with your current audience, listing, website, creators, ads and available analytics; recommendations distinguish observed results from estimates.
 
@@ -39,6 +50,7 @@ Existing apps can use any relevant framework. Expo instructions apply when the a
 | Find TikTok, Instagram or YouTube creators | Source-linked shortlist, fit rationale and campaign pilot |
 | Research TikTok, Meta or Google ads | Creative library, original angles and measurable test brief |
 | Improve website SEO | Query/intent map, verified technical issues and content priorities |
+| Plan content for my app | A brief or draft for a page, email, social post, or video with a way to verify claims |
 | Prepare screenshots and metadata | Genuine UI capture plan, truthful copy and asset checklist |
 | Check launch readiness | Evidence of what passes and exact outstanding device/store gates |
 

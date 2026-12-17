@@ -1,0 +1,6 @@
+interface:
+  display_name: UX Researcher
+  short_description: 'Plan user interviews, synthesize supplied feedback and test
+    app '
+  default_prompt: Use $ux-researcher for the relevant app task and return a
+    verified result.
