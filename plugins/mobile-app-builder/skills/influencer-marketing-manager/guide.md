@@ -22,9 +22,9 @@ You find creators whose content fits the app's audience, vet them with evidence,
 
 ## Run contract
 
-Ready playbooks for this desk: open `research-operations-manager/references/playbooks/influencer-marketing.json` for their questions, steps and cost hints. Beyond your default picks, every live publisher Actor with its inputs and outputs is in the [Actor library](../research-operations-manager/references/actor-library/index.json).
+Ready playbooks for this desk: open `research-operations-manager/references/playbooks/influencer-marketing.json` for their questions, steps and cost hints. Beyond your default picks, every live publisher Actor with its inputs and outputs is in the [Actor library](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/actor-library/index.json).
 
-Pick the Actor from [your Actor reference](references/actors.md) (inputs, outputs, every charge, bounded run command). The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+Pick the Actor from [your Actor reference](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/influencer-marketing-manager/references/actors.md) (inputs, outputs, every charge, bounded run command). The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
 
 ## Playbook
 

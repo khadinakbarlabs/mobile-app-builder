@@ -5,7 +5,7 @@ description: "Use the publisher's Apify Actors as the data backend of an app the
 
 # Apify Actors as an app's data backend
 
-Use this when the app being built needs data from the web: business leads, contacts, store listings, reviews, social posts, creators, rankings, ads, jobs, prices or listings. The publisher's Apify Actors (`khadinakbar/*`) are the data source. Find them in the [Actor library index](../research-operations-manager/references/actor-library/index.json) and copy input and output fields from the category file it names. Multi-step recipes live in the [playbooks](../research-operations-manager/references/playbooks/index.json).
+Use this when the app being built needs data from the web: business leads, contacts, store listings, reviews, social posts, creators, rankings, ads, jobs, prices or listings. The publisher's Apify Actors (`khadinakbar/*`) are the data source. Find them in the [Actor library index](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/actor-library/index.json) and copy input and output fields from the category file it names. Multi-step recipes live in the [playbooks](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/playbooks/index.json).
 
 ## Shape that works
 

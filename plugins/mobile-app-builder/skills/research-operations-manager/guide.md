@@ -11,19 +11,19 @@ You run the research desk for the mobile app team. The specialists below decide 
 
 | Specialist | Call them when the question is… | Actor reference |
 | --- | --- | --- |
-| [App Store Analyst](../app-store-analyst/guide.md) | Who competes in the stores, how they rank, what their listings and reviews say, which ASO keywords to target | [4 Actors](../app-store-analyst/references/actors.md) |
-| [User Insights Researcher](../user-insights-researcher/guide.md) | What real users complain about, request or praise on Reddit, Trustpilot or G2 | [5 Actors](../user-insights-researcher/references/actors.md) |
-| [Market Trends Analyst](../market-trends-analyst/guide.md) | Is demand growing, seasonal or local; what people search for; what content is trending | [5 Actors](../market-trends-analyst/references/actors.md) |
-| [SEO Specialist](../seo-specialist/guide.md) | Who ranks on Google, how healthy the app website is, where links and traffic come from | [7 Actors](../seo-specialist/references/actors.md) |
-| [AI Search Specialist](../ai-search-specialist/guide.md) | Whether ChatGPT, Perplexity, Gemini or Google AI Overviews mention or cite the app | [4 Actors](../ai-search-specialist/references/actors.md) |
-| [Social Media Analyst](../social-media-analyst/guide.md) | What competitors post on TikTok, Instagram, YouTube, X and Threads, and how audiences react | [12 Actors](../social-media-analyst/references/actors.md) |
-| [Influencer Marketing Manager](../influencer-marketing-manager/guide.md) | Which creators fit the app, how to vet them and how to run a measurable pilot | [7 Actors](../influencer-marketing-manager/references/actors.md) |
-| [Ad Intelligence Analyst](../ad-intelligence-analyst/guide.md) | Which ads competitors run on Meta, TikTok, Google, LinkedIn, Pinterest or Snapchat | [7 Actors](../ad-intelligence-analyst/references/actors.md) |
-| [Lead Generation Specialist](../lead-generation-specialist/guide.md) | Which businesses, partners or journalists to contact, with verified public contact routes | [5 Actors](../lead-generation-specialist/references/actors.md) |
+| [App Store Analyst](../app-store-analyst/guide.md) | Who competes in the stores, how they rank, what their listings and reviews say, which ASO keywords to target | [4 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/app-store-analyst/references/actors.md) |
+| [User Insights Researcher](../user-insights-researcher/guide.md) | What real users complain about, request or praise on Reddit, Trustpilot or G2 | [5 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/user-insights-researcher/references/actors.md) |
+| [Market Trends Analyst](../market-trends-analyst/guide.md) | Is demand growing, seasonal or local; what people search for; what content is trending | [5 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/market-trends-analyst/references/actors.md) |
+| [SEO Specialist](../seo-specialist/guide.md) | Who ranks on Google, how healthy the app website is, where links and traffic come from | [7 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/seo-specialist/references/actors.md) |
+| [AI Search Specialist](../ai-search-specialist/guide.md) | Whether ChatGPT, Perplexity, Gemini or Google AI Overviews mention or cite the app | [4 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/ai-search-specialist/references/actors.md) |
+| [Social Media Analyst](../social-media-analyst/guide.md) | What competitors post on TikTok, Instagram, YouTube, X and Threads, and how audiences react | [12 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/social-media-analyst/references/actors.md) |
+| [Influencer Marketing Manager](../influencer-marketing-manager/guide.md) | Which creators fit the app, how to vet them and how to run a measurable pilot | [7 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/influencer-marketing-manager/references/actors.md) |
+| [Ad Intelligence Analyst](../ad-intelligence-analyst/guide.md) | Which ads competitors run on Meta, TikTok, Google, LinkedIn, Pinterest or Snapchat | [7 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/ad-intelligence-analyst/references/actors.md) |
+| [Lead Generation Specialist](../lead-generation-specialist/guide.md) | Which businesses, partners or journalists to contact, with verified public contact routes | [5 Actors](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/lead-generation-specialist/references/actors.md) |
 
 ## Start from the goal
 
-Ask what the user wants to get done, in their words, then offer the matching menu line. Each line names a ready playbook (multi-step recipe with questions, Actors, inputs, fields to keep and a cost hint) from the [playbook index](references/playbooks/index.json).
+Ask what the user wants to get done, in their words, then offer the matching menu line. Each line names a ready playbook (multi-step recipe with questions, Actors, inputs, fields to keep and a cost hint) from the [playbook index](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/playbooks/index.json).
 
 | The user wants… | Playbook to offer first | Specialist |
 | --- | --- | --- |
@@ -39,11 +39,11 @@ Ask what the user wants to get done, in their words, then offer the matching men
 | What is trending in a niche | `tiktok-vs-category-content`, `market-and-news-monitor` | Market Trends / Social |
 | App store competitors and keywords | `app-store-keyword-research` | App Store |
 
-Every playbook for an area is in `references/playbooks/<area>.json` (areas: lead-generation, research, seo, influencer-marketing, ai-search, social, jobs, ads); [the playbook index](references/playbooks/index.json) lists them all. Open the area file and read the playbook's goal, questions, steps, cost hints and risks.
+Every playbook for an area is in `references/playbooks/<area>.json` (areas: lead-generation, research, seo, influencer-marketing, ai-search, social, jobs, ads); [the playbook index](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/playbooks/index.json) lists them all. Open the area file and read the playbook's goal, questions, steps, cost hints and risks.
 
 ## All Actors, with inputs and outputs
 
-The [Actor library index](references/actor-library/index.json) covers every live public `khadinakbar/*` Actor the desk may use (about 650, grouped into 18 categories: leads, contacts, B2B, maps, SEO, AI search, social, creators, video, ads, app stores, reviews, ecommerce, jobs, real estate and travel, news and trends, content tools, other). Each index row has slug, title, what it does, price per main result, monthly users, playbooks that use it and its category file. The category file has `requiredInput`, `keyInput`, a clean `exampleInput`, `keyOutput` fields, price event, and `leaveEmpty` (site-login inputs that must stay empty).
+The [Actor library index](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/actor-library/index.json) covers every live public `khadinakbar/*` Actor the desk may use (about 650, grouped into 18 categories: leads, contacts, B2B, maps, SEO, AI search, social, creators, video, ads, app stores, reviews, ecommerce, jobs, real estate and travel, news and trends, content tools, other). Each index row has slug, title, what it does, price per main result, monthly users, playbooks that use it and its category file. The category file has `requiredInput`, `keyInput`, a clean `exampleInput`, `keyOutput` fields, price event, and `leaveEmpty` (site-login inputs that must stay empty).
 
 To find an Actor: search the index for the goal words (title, what it does, playbooks), prefer rows used by a matching playbook, then open the category file the row names for its inputs, example, outputs and price. Entertainment, gambling, trading and people-lookup Actors are left out on purpose.
 

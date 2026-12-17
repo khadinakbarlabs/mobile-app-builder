@@ -1,4 +1,0 @@
-interface:
-  display_name: Organic Growth Manager
-  short_description: Audit app discovery and plan relevant creator pilots
-  default_prompt: Use $organic-growth-manager to find my app's best SEO or influencer opportunity and propose one test.

@@ -13,6 +13,6 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 | --- | --- | --- |
 | command-build-onboarding | shared | [Open guide](../command-build-onboarding/guide.md) |
 | command-build-paywall | ios | [Open guide](../command-build-paywall/guide.md) |
-| command-build-paywall-android | android | [Open guide](../command-build-paywall-android/guide.md) |
-| figma-to-rn | shared | [Open guide](../figma-to-rn/guide.md) |
-| figma-to-rn-android | android | [Open guide](../figma-to-rn-android/guide.md) |
+| command-build-paywall-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/command-build-paywall-android/guide.md) |
+| figma-to-rn | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/figma-to-rn/guide.md) |
+| figma-to-rn-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/figma-to-rn-android/guide.md) |

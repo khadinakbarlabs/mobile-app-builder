@@ -27,10 +27,10 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 
 ## Specialist roles
 
-- [market-researcher](../agency/roles/market-researcher.md): Collect dated market, competitor, review, and ad evidence with Apify-backed research plans and explicit sample limits.
-- [store-intelligence-analyst](../agency/roles/store-intelligence-analyst.md): Research Apple and Google Play listings, reviews, charts and ASO opportunities with separately labeled store evidence.
-- [creator-researcher](../agency/roles/creator-researcher.md): Discover and vet TikTok, Instagram and YouTube creators and prepare evidence-led influencer marketing pilots.
-- [ads-intelligence-analyst](../agency/roles/ads-intelligence-analyst.md): Research TikTok, Meta and Google public ads and develop original creative experiments with honest coverage limits.
+- [market-researcher](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/market-researcher.md): Collect dated market, competitor, review, and ad evidence with Apify-backed research plans and explicit sample limits.
+- [store-intelligence-analyst](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/store-intelligence-analyst.md): Research Apple and Google Play listings, reviews, charts and ASO opportunities with separately labeled store evidence.
+- [creator-researcher](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/creator-researcher.md): Discover and vet TikTok, Instagram and YouTube creators and prepare evidence-led influencer marketing pilots.
+- [ads-intelligence-analyst](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/ads-intelligence-analyst.md): Research TikTok, Meta and Google public ads and develop original creative experiments with honest coverage limits.
 
 ## Entry skills
 

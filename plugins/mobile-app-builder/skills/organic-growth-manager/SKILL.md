@@ -22,10 +22,10 @@ Use the [Influencer Marketing Manager](../influencer-marketing-manager/guide.md)
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | ai-search-specialist | shared | [Open guide](../ai-search-specialist/guide.md) |
-| build-affiliate-program | shared | [Open guide](../build-affiliate-program/guide.md) |
-| build-creator-program | shared | [Open guide](../build-creator-program/guide.md) |
-| build-in-public-x | shared | [Open guide](../build-in-public-x/guide.md) |
-| design-viral-loop | shared | [Open guide](../design-viral-loop/guide.md) |
-| launch-on-hacker-news | shared | [Open guide](../launch-on-hacker-news/guide.md) |
+| build-affiliate-program | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/build-affiliate-program/guide.md) |
+| build-creator-program | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/build-creator-program/guide.md) |
+| build-in-public-x | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/build-in-public-x/guide.md) |
+| design-viral-loop | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/design-viral-loop/guide.md) |
+| launch-on-hacker-news | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/launch-on-hacker-news/guide.md) |
 | mobile-seo-intelligence | shared | [Open guide](../mobile-seo-intelligence/guide.md) |
 | seo-specialist | shared | [Open guide](../seo-specialist/guide.md) |

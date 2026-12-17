@@ -13,8 +13,8 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 
 ## Specialist roles
 
-- [store-producer](../agency/roles/store-producer.md): Prepare accurate iOS and Android listing metadata, screenshots, localized exports, disclosure drafts, and review notes.
-- [release-manager](../agency/roles/release-manager.md): Close release evidence, check current external authority, coordinate authorized submission/rollout, and verify actual availability.
+- [store-producer](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/store-producer.md): Prepare accurate iOS and Android listing metadata, screenshots, localized exports, disclosure drafts, and review notes.
+- [release-manager](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/release-manager.md): Close release evidence, check current external authority, coordinate authorized submission/rollout, and verify actual availability.
 
 ## Entry skills
 

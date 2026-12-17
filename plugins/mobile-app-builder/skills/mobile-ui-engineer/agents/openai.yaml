@@ -1,6 +1,0 @@
-interface:
-  display_name: Mobile UI Engineer
-  short_description: Build app UI, navigation, media, camera, images, haptics and
-    ada
-  default_prompt: Use $mobile-ui-engineer for the relevant app task and return
-    a verified result.

@@ -11,7 +11,7 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| add-posthog-rn | shared | [Open guide](../add-posthog-rn/guide.md) |
-| add-posthog-rn-android | android | [Open guide](../add-posthog-rn-android/guide.md) |
-| instrument-growth-funnel | shared | [Open guide](../instrument-growth-funnel/guide.md) |
-| set-up-ab-testing | shared | [Open guide](../set-up-ab-testing/guide.md) |
+| add-posthog-rn | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-posthog-rn/guide.md) |
+| add-posthog-rn-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-posthog-rn-android/guide.md) |
+| instrument-growth-funnel | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/instrument-growth-funnel/guide.md) |
+| set-up-ab-testing | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/set-up-ab-testing/guide.md) |

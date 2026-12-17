@@ -7,7 +7,7 @@ description: "Resume an app task, audit or review a change, import a supplied ar
 
 Start with [the mobile app team](../../docs/APP-TEAM.md) and [the first-chat workflow](../../docs/START-HERE.md). Pick the lead for the user's current job and bring in another role when needed. Use what the user has already provided and give the smallest useful result. For an existing app, use available repo evidence first. Screenshots, logs, or notes are enough for a scoped review. If local access is missing, explain which claim needs repo or device evidence and give one next step.
 
-Use [the context and reporting workflow](../../docs/INTELLIGENT-WORKFLOW.md) for longer work. Choose one lead and the smallest useful guide set. Use the local manifest snapshot only when a consuming app repository is available. Preserve a concise, user-owned context card when decisions should carry into later sessions. Offer [recurring-work recipes](../../docs/RECURRING-WORK.md) only for a user-chosen repeated outcome.
+Use [the context and reporting workflow](../../docs/INTELLIGENT-WORKFLOW.md) for longer work. Choose one lead and the smallest useful guide set. Use the local manifest snapshot only when a consuming app repository is available. Preserve a concise, user-owned context card when decisions should carry into later sessions. Offer [recurring-work recipes](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/docs/RECURRING-WORK.md) only for a user-chosen repeated outcome.
 
 Choose the smallest relevant workflow below. Read its detailed guide and supporting references before acting. Preserve the existing app and verified product direction when one exists. Check current platform documentation for changing APIs, policies and store rules.
 

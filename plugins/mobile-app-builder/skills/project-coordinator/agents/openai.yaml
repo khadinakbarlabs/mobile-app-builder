@@ -1,5 +1,0 @@
-interface:
-  display_name: Project Coordinator
-  short_description: 'Resume an app task, audit or review a change, import a supplied '
-  default_prompt: Use $project-coordinator for the relevant app task and return
-    a verified result.

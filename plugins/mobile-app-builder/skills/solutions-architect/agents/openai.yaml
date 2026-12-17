@@ -1,6 +1,0 @@
-interface:
-  display_name: Solutions Architect
-  short_description: Choose iOS, Android and web app architecture, backend, storage
-    a
-  default_prompt: Use $solutions-architect for the relevant app task and return
-    a verified result.

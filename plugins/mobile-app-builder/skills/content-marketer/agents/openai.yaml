@@ -1,4 +1,0 @@
-interface:
-  display_name: Content Marketer
-  short_description: Write app pages, posts, videos, and launch emails
-  default_prompt: Use $content-marketer to draft one useful piece of content for my app and show the claims I need to verify.

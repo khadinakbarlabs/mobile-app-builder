@@ -5,7 +5,7 @@ argument-hint: "app and growth goal"
 
 # grow-app
 
-Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). Distinguish installs, first useful result and repeat value. If the user wants continuing monitoring, use the bounded [recurring-work recipes](../docs/RECURRING-WORK.md).
+Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). Distinguish installs, first useful result and repeat value. If the user wants continuing monitoring, use the bounded [recurring-work recipes](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/docs/RECURRING-WORK.md).
 
 Read the [growth jobs in the team guide](../docs/APP-TEAM.md#pick-a-growth-job) and open the entry skill for the requested outcome. For activation, retention, and measurement, use [lifecycle](../skills/lifecycle-marketer/SKILL.md) or [experiments](../skills/product-analyst/SKILL.md).
 

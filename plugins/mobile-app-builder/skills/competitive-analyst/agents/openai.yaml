@@ -1,5 +1,0 @@
-interface:
-  display_name: Competitive Analyst
-  short_description: Compare app competitors, store listings and user reviews to find
-  default_prompt: Use $competitive-analyst for the relevant app task and
-    return a verified result.

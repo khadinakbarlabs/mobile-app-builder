@@ -5,7 +5,7 @@ argument-hint: "target platform and release"
 
 # launch-app
 
-Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). For ongoing release checks that the user requests, use the bounded [recurring-work recipes](../docs/RECURRING-WORK.md).
+Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). For ongoing release checks that the user requests, use the bounded [recurring-work recipes](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/docs/RECURRING-WORK.md).
 
 Read only the entry skills relevant to the request: [aso-specialist](../skills/aso-specialist/SKILL.md), [build-engineer](../skills/build-engineer/SKILL.md), [release-engineer](../skills/release-engineer/SKILL.md), [launch-planner](../skills/launch-planner/SKILL.md).
 

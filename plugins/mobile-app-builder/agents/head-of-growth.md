@@ -13,8 +13,8 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 
 ## Specialist roles
 
-- [growth-strategist](../agency/roles/growth-strategist.md): Design measurable mobile acquisition, onboarding, retention, and creative experiments with truthful claims and explicit budgets.
-- [seo-strategist](../agency/roles/seo-strategist.md): Research web keywords, SERPs and technical SEO for app marketing sites and connect organic discovery to activation.
+- [growth-strategist](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/growth-strategist.md): Design measurable mobile acquisition, onboarding, retention, and creative experiments with truthful claims and explicit budgets.
+- [seo-strategist](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/seo-strategist.md): Research web keywords, SERPs and technical SEO for app marketing sites and connect organic discovery to activation.
 
 ## Entry skills
 

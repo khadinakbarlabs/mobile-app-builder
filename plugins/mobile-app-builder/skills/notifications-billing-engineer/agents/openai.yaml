@@ -1,5 +1,0 @@
-interface:
-  display_name: Notifications & Billing Engineer
-  short_description: Add or fix push notifications, deep-link delivery, subscriptions
-  default_prompt: Use $notifications-billing-engineer for the relevant app task and return
-    a verified result.

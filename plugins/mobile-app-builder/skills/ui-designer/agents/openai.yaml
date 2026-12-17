@@ -1,6 +1,0 @@
-interface:
-  display_name: UI Designer
-  short_description: Apply iOS and Android design principles, accessible patterns
-    and
-  default_prompt: Use $ui-designer for the relevant app task and return
-    a verified result.

@@ -1,4 +1,0 @@
-interface:
-  display_name: Research Coordinator
-  short_description: Find competitor gaps from reviews and search demand
-  default_prompt: Use $research-coordinator to compare competing apps and suggest one feature based on recurring complaints.

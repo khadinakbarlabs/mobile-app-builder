@@ -13,7 +13,7 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| app-naming | ios | [Open guide](../app-naming/guide.md) |
-| app-naming-android | android | [Open guide](../app-naming-android/guide.md) |
-| position-pitch | ios | [Open guide](../position-pitch/guide.md) |
-| position-pitch-android | android | [Open guide](../position-pitch-android/guide.md) |
+| app-naming | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/app-naming/guide.md) |
+| app-naming-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/app-naming-android/guide.md) |
+| position-pitch | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/position-pitch/guide.md) |
+| position-pitch-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/position-pitch-android/guide.md) |

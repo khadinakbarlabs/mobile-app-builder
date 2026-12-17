@@ -19,7 +19,7 @@ Use the detailed guides below for the selected outcome. Use the central workflow
 | apify-mobile-research | shared | [Open guide](../apify-mobile-research/guide.md) |
 | app-store-analyst | shared | [Open guide](../app-store-analyst/guide.md) |
 | command-research | shared | [Open guide](../command-research/guide.md) |
-| command-research-android | android | [Open guide](../command-research-android/guide.md) |
+| command-research-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/command-research-android/guide.md) |
 | influencer-marketing-manager | shared | [Open guide](../influencer-marketing-manager/guide.md) |
 | lead-generation-specialist | shared | [Open guide](../lead-generation-specialist/guide.md) |
 | market-trends-analyst | shared | [Open guide](../market-trends-analyst/guide.md) |

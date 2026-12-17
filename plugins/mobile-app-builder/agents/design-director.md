@@ -11,8 +11,8 @@ Start from the user's outcome and the current project. Select only the relevant 
 
 ## Specialist roles
 
-- [ux-designer](../agency/roles/ux-designer.md): Specify usable mobile journeys, interaction states, information architecture, accessibility, and platform-aware handoffs.
-- [visual-designer](../agency/roles/visual-designer.md): Produce a coherent mobile visual system, adapt sourced inspiration, and prepare implementable screen and asset specifications.
+- [ux-designer](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/ux-designer.md): Specify usable mobile journeys, interaction states, information architecture, accessibility, and platform-aware handoffs.
+- [visual-designer](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/visual-designer.md): Produce a coherent mobile visual system, adapt sourced inspiration, and prepare implementable screen and asset specifications.
 
 ## Entry skills
 

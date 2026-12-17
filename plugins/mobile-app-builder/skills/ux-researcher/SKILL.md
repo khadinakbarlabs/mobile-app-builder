@@ -13,6 +13,6 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| interview-users | shared | [Open guide](../interview-users/guide.md) |
-| jtbd-interview | shared | [Open guide](../jtbd-interview/guide.md) |
-| mom-test | shared | [Open guide](../mom-test/guide.md) |
+| interview-users | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/interview-users/guide.md) |
+| jtbd-interview | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/jtbd-interview/guide.md) |
+| mom-test | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/mom-test/guide.md) |

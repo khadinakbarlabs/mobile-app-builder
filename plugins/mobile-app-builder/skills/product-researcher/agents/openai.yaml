@@ -1,6 +1,0 @@
-interface:
-  display_name: Product Researcher
-  short_description: Research a new app idea, validate the user problem and demand
-    ev
-  default_prompt: Use $product-researcher for the relevant app task and return
-    a verified result.

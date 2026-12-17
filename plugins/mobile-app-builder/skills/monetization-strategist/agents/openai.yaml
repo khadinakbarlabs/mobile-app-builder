@@ -1,6 +1,0 @@
-interface:
-  display_name: Monetization Strategist
-  short_description: Choose app pricing, subscriptions or freemium boundaries from
-    us
-  default_prompt: Use $monetization-strategist for the relevant app task and return a verified
-    result.

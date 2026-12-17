@@ -1,4 +1,0 @@
-interface:
-  display_name: ASO Specialist
-  short_description: Draft store listing copy, screenshots, and an ASO test
-  default_prompt: Use $aso-specialist to improve my app listing using competitor evidence and real app features.

@@ -16,14 +16,14 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | aso-keywords | ios | [Open guide](../aso-keywords/guide.md) |
-| aso-keywords-play | android | [Open guide](../aso-keywords-play/guide.md) |
+| aso-keywords-play | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/aso-keywords-play/guide.md) |
 | command-aso-pass | ios | [Open guide](../command-aso-pass/guide.md) |
-| command-aso-pass-play | android | [Open guide](../command-aso-pass-play/guide.md) |
-| custom-product-pages | ios | [Open guide](../custom-product-pages/guide.md) |
-| custom-store-listings | android | [Open guide](../custom-store-listings/guide.md) |
+| command-aso-pass-play | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/command-aso-pass-play/guide.md) |
+| custom-product-pages | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/custom-product-pages/guide.md) |
+| custom-store-listings | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/custom-store-listings/guide.md) |
 | design-screenshots | ios | [Open guide](../design-screenshots/guide.md) |
-| design-screenshots-play | android | [Open guide](../design-screenshots-play/guide.md) |
-| localize-figs-j | ios | [Open guide](../localize-figs-j/guide.md) |
-| localize-figs-j-android | android | [Open guide](../localize-figs-j-android/guide.md) |
-| mobile-store-asset-production | shared | [Open guide](../mobile-store-asset-production/guide.md) |
-| play-listing-experiments | android | [Open guide](../play-listing-experiments/guide.md) |
+| design-screenshots-play | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/design-screenshots-play/guide.md) |
+| localize-figs-j | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/localize-figs-j/guide.md) |
+| localize-figs-j-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/localize-figs-j-android/guide.md) |
+| mobile-store-asset-production | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/mobile-store-asset-production/guide.md) |
+| play-listing-experiments | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/play-listing-experiments/guide.md) |

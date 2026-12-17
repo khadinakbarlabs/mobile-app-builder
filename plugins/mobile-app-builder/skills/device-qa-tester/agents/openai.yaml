@@ -1,5 +1,0 @@
-interface:
-  display_name: Device QA Tester
-  short_description: Reproduce and test app behavior on relevant iOS and Android devi
-  default_prompt: Use $device-qa-tester for the relevant app task and return
-    a verified result.
