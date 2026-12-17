@@ -22,8 +22,8 @@ Creating a Sentry project, running its wizard, uploading source maps, or storing
 
 ```bash
 npm exec --no -- expo install @sentry/react-native
-npx @sentry/wizard@8.0.0 -i reactNative
-# Wizard prompts for Sentry org + project, configures everything
+# Then run the Sentry setup wizard as the Sentry React Native docs describe:
+# https://docs.sentry.io/platforms/react-native/
 ```
 
 This adds:

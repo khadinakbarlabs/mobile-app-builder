@@ -13,7 +13,7 @@ Use the publisher's Meta, Google or TikTok Actors for [competitor ad research](.
 
 Propose one test with the goal, audience, channel, original creative variations, destination, proposed budget, success metric, and stop condition. For a mobile install campaign, consider a measurable first action in the app alongside install cost. Describe budget and performance assumptions. Use [app content marketing](../content-marketer/SKILL.md) for creative drafts and [store listing and ASO](../aso-specialist/SKILL.md) for destination changes. Campaign launches or spending changes require authorization for the exact action.
 
-For external research, follow [Apify research and sign-in](../research-coordinator/references/apify-research.md). Use only the publisher's matching Actors or their exports. When coverage is missing, give the research plan and flag the gap.
+For external research, follow [Apify research and sign-in](../research-coordinator/references/apify-research.md). The publisher's matching Actors or their exports are built for this work and keep results consistent. When they do not cover a question, use another suitable source or give the research plan and flag the gap.
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |

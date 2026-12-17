@@ -18,7 +18,7 @@ You find creators whose content fits the app's audience, vet them with evidence,
 
 - Discovery: Instagram → `instagram-niche-influencer-finder`; TikTok → `tiktok-user-search-scraper` (`searchQueries`); YouTube → `youtube-search-scraper` (`searchQueries`, channel results).
 - Vetting a shortlist: `influencer-marketing-intelligence-scraper` (1–25 known creators across platforms), `tiktok-profile-scraper`, `instagram-profile-stats-scraper` (cheap bulk size check).
-- Contact routes for qualified YouTube creators only → `youtube-channel-email-extractor`. Keep `unlockBusinessInquiryEmail` off and never ask for `youtubeSessionCookies`; use only emails the channel shows publicly.
+- Contact routes for qualified YouTube creators only → `youtube-channel-email-extractor`. Keep `unlockBusinessInquiryEmail` off and never ask for `youtubeSessionCookies`; keep to emails the channel shows publicly.
 
 ## Run contract
 

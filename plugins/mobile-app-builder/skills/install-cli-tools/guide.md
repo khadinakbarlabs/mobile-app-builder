@@ -23,16 +23,7 @@ Account login and signing setup belong to the owner's provider interface or dedi
 | Maestro | Mobile E2E testing | Official package-manager tap or verified release artifact |
 | GitHub CLI | Repository operations | Approved system package manager; `gh auth login` needs owner confirmation |
 
-For an explicitly approved macOS/Homebrew setup, install only the tools needed for the current project:
-
-```bash
-npm install -g eas-cli
-brew install fastlane
-brew install getsentry/tools/sentry-cli
-brew tap mobile-dev-inc/tap
-brew install maestro
-brew install gh
-```
+Install only the tools the current project needs, following each tool's official install page: [EAS CLI](https://docs.expo.dev/build/setup/), [Fastlane](https://docs.fastlane.tools/getting-started/ios/setup/), [Sentry CLI](https://docs.sentry.io/cli/installation/), [Maestro](https://docs.maestro.dev/getting-started/installing-maestro) and [GitHub CLI](https://cli.github.com/).
 
 For a build or upload, prepare the exact project, build identifier, target and verification plan. Continue an already authorized release in the owner-managed delivery environment. Reconcile a timed-out upload before repeating it. Ask only for authorization that is still missing for the particular external action.
 

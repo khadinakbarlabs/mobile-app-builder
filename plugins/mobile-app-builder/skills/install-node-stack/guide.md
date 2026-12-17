@@ -23,11 +23,7 @@ Choose one owner-approved package-manager or signed-installer path for the user'
 | pnpm | Corepack or the approved system package manager |
 | Bun | The approved system package manager or a verified official release artifact |
 
-For macOS users who have explicitly approved Homebrew, a typical local setup is:
-
-```bash
-brew install nvm pnpm bun
-```
+Follow the official install pages for [nvm](https://github.com/nvm-sh/nvm#installing-and-updating), [pnpm](https://pnpm.io/installation) and [Bun](https://bun.sh/docs/installation).
 
 Follow the package manager's printed post-install instructions for shell configuration instead of copying profile changes blindly.
 
@@ -40,7 +36,7 @@ pnpm --version
 bun --version
 ```
 
-Pin a compatible runtime in a project-local `.nvmrc` only after confirming the project's toolchain. Then run `npx expo-doctor@1.20.4` from the app root to catch SDK or native dependency drift.
+Pin a compatible runtime in a project-local `.nvmrc` only after confirming the project's toolchain. Then run Expo Doctor from the app root, as the [Expo docs](https://docs.expo.dev/develop/tools/#expo-doctor) describe, to catch SDK or native dependency drift.
 
 ## Safety checks
 

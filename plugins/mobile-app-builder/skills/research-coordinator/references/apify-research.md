@@ -1,12 +1,12 @@
 # Research with Apify
 
-The mobile app team's research desk uses the publisher's Apify Actors (`khadinakbar/*`) as the only source of external research data they cover: app stores, reviews, communities, demand trends, web SEO, AI search, social content, creators, ads and leads. Accept an existing export from one of those Actors with its Actor name, market, date and run ID. Use links, app IDs, keywords and screenshots the user shares to set the scope, and the user's own app files for project work.
+The mobile app team's research desk uses the publisher's Apify Actors (`khadinakbar/*`) as its main source of external research data for the areas they cover: app stores, reviews, communities, demand trends, web SEO, AI search, social content, creators, ads and leads. Accept an existing export from one of those Actors with its Actor name, market, date and run ID. Use links, app IDs, keywords and screenshots the user shares to set the scope, and the user's own app files for project work.
 
-When no Actor covers a question, say which evidence is missing and continue with the plan or the independent work. Keep findings tied to the Apify sample. Avoid web search, browser collection, other data providers and unverified exports as substitutes.
+When no Actor covers a question, say which evidence is missing and continue with the plan or the independent work. Keep findings tied to the sample you collected and name each source. Web search, the user's own exports or other sources can fill gaps; label where each finding came from.
 
 ## Sign in with the Apify CLI
 
-1. The user installs the official [Apify CLI](https://docs.apify.com/cli/docs/installation) if needed (`npm install -g apify-cli`).
+1. The user installs the official [Apify CLI](https://docs.apify.com/cli/docs/installation) if needed, following that page.
 2. In their own terminal they run `apify login` and approve the sign-in in the browser. The CLI keeps the session; never ask for or paste a token.
 3. `apify info` confirms the account. Share only whether sign-in worked.
 
