@@ -19,9 +19,7 @@ Android 11 and below: fallback to expo-splash-screen full-screen image.
 
 ## RN+Expo config
 
-```bash
-npm exec --no -- expo install expo-splash-screen
-```
+Add `expo-splash-screen` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 `app.json`:
 ```json

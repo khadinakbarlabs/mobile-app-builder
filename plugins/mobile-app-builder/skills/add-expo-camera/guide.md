@@ -8,9 +8,7 @@ description: "Add expo-camera for in-app camera, video recording, barcode scanni
 In-app camera for photo, video, barcode/QR.
 
 ## Install
-```bash
-npm exec --no -- expo install expo-camera
-```
+Add `expo-camera` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## app.json
 ```json

@@ -8,9 +8,7 @@ description: "Add Reanimated 4 for spring animations, gestures, shared element t
 React Native Reanimated 4 (stable July 2025, New Architecture only). CSS-style declarative animations + worklets.
 
 ## Install
-```bash
-npm exec --no -- expo install react-native-reanimated react-native-gesture-handler react-native-worklets
-```
+Add `react-native-reanimated`, `react-native-gesture-handler`, `react-native-worklets` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 Add to `babel.config.js`:
 ```js

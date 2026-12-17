@@ -8,9 +8,7 @@ description: "Add haptic feedback (impact, notification, selection) via expo-hap
 iOS Taptic Engine feedback via expo-haptics.
 
 ## Install
-```bash
-npm exec --no -- expo install expo-haptics
-```
+Add `expo-haptics` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## Usage
 ```tsx

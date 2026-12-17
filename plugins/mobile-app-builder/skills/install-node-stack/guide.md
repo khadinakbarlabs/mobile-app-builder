@@ -10,7 +10,7 @@ Installing runtimes modifies the user's workstation and shell profile. Explain t
 ## Expo SDK 54 baseline
 
 - Use a currently supported Node 20.19+ runtime, then verify the project's exact Expo SDK compatibility.
-- Use the package manager already approved for the project. Prefer `npm exec --no -- expo install` for Expo SDK-compatible dependencies.
+- Use the package manager already approved for the project. Prefer [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) for Expo SDK-compatible dependencies.
 - Keep runtime configuration local to the workstation; never place access tokens or private registry credentials in project source.
 
 ## Recommended installation paths
@@ -20,7 +20,7 @@ Choose one owner-approved package-manager or signed-installer path for the user'
 | Tool | Safer default |
 |---|---|
 | Node version manager | A system package manager or the official release artifact after validating its published checksum/signature |
-| pnpm | Corepack or the approved system package manager |
+| pnpm | The [official pnpm install page](https://pnpm.io/installation) |
 | Bun | The approved system package manager or a verified official release artifact |
 
 Follow the official install pages for [nvm](https://github.com/nvm-sh/nvm#installing-and-updating), [pnpm](https://pnpm.io/installation) and [Bun](https://bun.sh/docs/installation).
@@ -31,7 +31,6 @@ Follow the package manager's printed post-install instructions for shell configu
 
 ```bash
 node --version
-corepack --version
 pnpm --version
 bun --version
 ```

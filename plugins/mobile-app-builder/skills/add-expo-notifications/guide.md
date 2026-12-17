@@ -8,9 +8,7 @@ description: "Add push + local notifications via expo-notifications, register AP
 Local + push notifications. APNs registration, token capture, foreground/background handling.
 
 ## Install
-```bash
-npm exec --no -- expo install expo-notifications expo-device
-```
+Add `expo-notifications`, `expo-device` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## app.json
 ```json

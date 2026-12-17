@@ -27,13 +27,8 @@ Your device appears. If "Preparing debugger support" hangs >5 min, restart devic
 Same panel: check "Connect via network". After this, you can debug over WiFi when both Mac and device are on same network.
 
 ### 5. Run RN/Expo app on device
-```bash
-# Expo
-npm exec --no -- expo run:ios --device
-
-# Bare RN
-npm exec --no -- react-native run-ios --device "the user's iPhone"
-```
+For Expo, run it on the device with the project's Expo CLI (`expo run:ios --device`).
+For bare React Native, use the project's React Native CLI (`react-native run-ios --device`).
 
 ## Common gotchas
 

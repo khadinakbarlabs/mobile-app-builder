@@ -8,9 +8,7 @@ description: "Use expo-secure-store for secrets (tokens, API keys) backed by iOS
 Encrypted at-rest storage backed by iOS Keychain. Use for auth tokens, API keys, anything sensitive.
 
 ## Install
-```bash
-npm exec --no -- expo install expo-secure-store
-```
+Add `expo-secure-store` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## Usage
 ```ts

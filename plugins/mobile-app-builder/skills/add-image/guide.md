@@ -8,9 +8,7 @@ description: "Use expo-image for performant image loading + caching, never react
 `expo-image` is the 2026 default for image loading + caching. Replaces `react-native` Image.
 
 ## Install
-```bash
-npm exec --no -- expo install expo-image
-```
+Add `expo-image` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## Basic usage
 ```tsx

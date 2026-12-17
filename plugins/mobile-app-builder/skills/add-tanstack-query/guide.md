@@ -8,9 +8,7 @@ description: "Add TanStack Query (React Query) for server state in an Expo app. 
 Server state, caching, refetching, mutations, optimistic UI.
 
 ## Install
-```bash
-npm install @tanstack/react-query
-```
+Add `@tanstack/react-query` with the project's package manager.
 
 ## Setup in root
 ```tsx

@@ -8,9 +8,8 @@ description: "Adopt iOS 26 Liquid Glass material in React Native via expo-glass-
 iOS 26's defining material. Two libraries available; both fall back gracefully on older iOS.
 
 ## Option A: expo-glass-effect (Expo SDK 54+)
-```bash
-npm exec --no -- expo install expo-glass-effect
-```
+Add `expo-glass-effect` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
+
 ```tsx
 import { GlassView } from 'expo-glass-effect';
 
@@ -29,9 +28,7 @@ import { GlassView } from 'expo-glass-effect';
 
 ## Option B: @callstack/liquid-glass (Fabric/TurboModules)
 For production New Architecture apps that want closer parity to SwiftUI's glass:
-```bash
-npm install @callstack/liquid-glass
-```
+Add `@callstack/liquid-glass` with the project's package manager.
 
 ## Fallback for iOS <26
 Use `expo-blur`:

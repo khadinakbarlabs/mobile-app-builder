@@ -105,9 +105,7 @@ In `app.json`:
 
 Use Apple's free icon library instead of bundling custom icons.
 
-```bash
-pnpm add expo-symbols
-```
+Add `expo-symbols` with the project's package manager.
 
 ```tsx
 import { SymbolView } from 'expo-symbols';

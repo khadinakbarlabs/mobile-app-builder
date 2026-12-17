@@ -8,9 +8,7 @@ description: "Replace FlatList with FlashList v2 for high-performance lists. Use
 FlashList v2 — JS-only rewrite, no estimates needed, supports any-size horizontal items. The 2026 default for any list with >50 items.
 
 ## Install
-```bash
-npm exec --no -- expo install @shopify/flash-list
-```
+Add `@shopify/flash-list` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## Replace FlatList
 ```tsx

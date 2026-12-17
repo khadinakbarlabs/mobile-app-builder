@@ -11,10 +11,8 @@ Use app-owned public project configuration, persistent sessions and validated ma
 
 In the consuming Expo app, after dependency changes are authorized:
 
-```bash
-pnpm add @supabase/supabase-js react-native-url-polyfill
-npm exec --no -- expo install @react-native-async-storage/async-storage expo-apple-authentication expo-linking
-```
+Add `@supabase/supabase-js`, `react-native-url-polyfill` with the project's package manager.
+Add `@react-native-async-storage/async-storage`, `expo-apple-authentication`, `expo-linking` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## Explicit public client configuration
 

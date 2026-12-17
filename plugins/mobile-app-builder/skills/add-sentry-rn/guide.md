@@ -20,11 +20,8 @@ Creating a Sentry project, running its wizard, uploading source maps, or storing
 
 ## Install (Expo)
 
-```bash
-npm exec --no -- expo install @sentry/react-native
-# Then run the Sentry setup wizard as the Sentry React Native docs describe:
-# https://docs.sentry.io/platforms/react-native/
-```
+Add `@sentry/react-native` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
+Then run the Sentry setup wizard as the [Sentry React Native docs](https://docs.sentry.io/platforms/react-native/) describe.
 
 This adds:
 - `@sentry/react-native` to deps

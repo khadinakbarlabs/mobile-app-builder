@@ -11,7 +11,7 @@ Create the smallest cross-platform foundation that meets the stated product goal
 
 1. Confirm the app name, target users, core outcome, supported platforms, offline/backend needs, and whether the user wants a local scaffold now.
 2. Scope a small first release before generating code. Draft or delegate screen flows only when the host supports it.
-3. Use the SDK 54 baseline in [the Expo reference](../add-deep-links/references/01-expo-sdk-54.md): TypeScript, Expo Router where file-based navigation fits, and `npm exec --no -- expo install` for Expo-compatible dependencies.
+3. Use the SDK 54 baseline in [the Expo reference](../add-deep-links/references/01-expo-sdk-54.md): TypeScript, Expo Router where file-based navigation fits, and [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) for Expo-compatible dependencies.
 4. When a scaffold checklist is useful, check the project name (lowercase, starts with a letter, letters, digits and single hyphens) and write the local commands for the user. Never log in, create provider accounts, or handle credentials.
 5. Add only the capabilities the app needs. Typical local choices are state management, secure local storage, image handling, haptics, and a test runner. Do not add RevenueCat, analytics, push, a backend, or native modules unless the product requires them.
 6. Add an `AGENTS.md` stack contract with `set-up-project-guidance` after the user confirms the project structure.

@@ -8,9 +8,7 @@ description: "Add Zustand state management to an Expo app for UI state. Use when
 Lightweight, hook-based state for UI / client state. Pair with TanStack Query for server state.
 
 ## Install
-```bash
-npm install zustand
-```
+Add `zustand` with the project's package manager.
 
 ## Basic store
 ```ts

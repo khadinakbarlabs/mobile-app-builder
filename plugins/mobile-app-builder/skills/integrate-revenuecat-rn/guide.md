@@ -12,9 +12,7 @@ RevenueCat is one option for React Native + Expo subscriptions. Check its curren
 Creating a RevenueCat project, accessing App Store Connect or Play credentials, importing products, and starting an EAS development build are external actions. Obtain owner approval for the account, app identifiers, products, and build target. Do not place provider credentials in this plugin, source control, prompts, screenshots, or logs.
 
 ## Install
-```bash
-npm exec --no -- expo install react-native-purchases react-native-purchases-ui
-```
+Add `react-native-purchases`, `react-native-purchases-ui` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
 
 ## app.json
 ```json

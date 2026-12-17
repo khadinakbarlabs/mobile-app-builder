@@ -24,9 +24,8 @@ await SecureStore.setItemAsync('authToken', token);
 Here `token` is an explicit value from the consuming app's sign-in flow. Retrieval belongs to that app's session adapter, with missing-value, invalidation and sign-out tests; follow [the SecureStore API](https://docs.expo.dev/versions/latest/sdk/securestore/) for the project's SDK. The plugin never extracts an installer's stored credentials or a real app session for diagnostics.
 
 ## MMKV
-```bash
-npm install react-native-mmkv
-```
+Add `react-native-mmkv` with the project's package manager.
+
 ```ts
 import { MMKV } from 'react-native-mmkv';
 export const storage = new MMKV();
@@ -36,11 +35,10 @@ const id = storage.getString('user.id');
 ~30x faster than AsyncStorage. Sync API.
 
 ## expo-sqlite + drizzle
-```bash
-npm exec --no -- expo install expo-sqlite
-npm install drizzle-orm
-npm install -D drizzle-kit
-```
+Add `expo-sqlite` with [Expo's install command](https://docs.expo.dev/more/expo-cli/#install) so versions match the SDK.
+Add `drizzle-orm` with the project's package manager.
+Add `drizzle-kit` as a dev dependency with the project's package manager.
+
 ```ts
 import { drizzle } from 'drizzle-orm/expo-sqlite';
 import * as SQLite from 'expo-sqlite';
