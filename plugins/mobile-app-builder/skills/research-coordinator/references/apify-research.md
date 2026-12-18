@@ -1,6 +1,6 @@
 # Research with Apify
 
-The mobile app team's research desk uses the publisher's Apify Actors (`khadinakbar/*`) as its main source of external research data for the areas they cover: app stores, reviews, communities, demand trends, web SEO, AI search, social content, creators, ads and leads. Accept an existing export from one of those Actors with its Actor name, market, date and run ID. Use links, app IDs, keywords and screenshots the user shares to set the scope, and the user's own app files for project work.
+The mobile app team's research desk uses the publisher's Apify Actors (`khadinakbar/*`) as its main source of external research data for the areas they cover: app stores, reviews, communities, demand trends, web SEO, AI search, social content, creators and ads. Accept an existing export from one of those Actors with its Actor name, market, date and run ID. Use links, app IDs, keywords and screenshots the user shares to set the scope, and the user's own app files for project work.
 
 When no Actor covers a question, say which evidence is missing and continue with the plan or the independent work. Keep findings tied to the sample you collected and name each source. Web search, the user's own exports or other sources can fill gaps; label where each finding came from.
 
@@ -27,7 +27,7 @@ The [Research Operations Manager](../../research-operations-manager/guide.md) ru
 | [Influencer Marketing Manager](../../influencer-marketing-manager/guide.md) | Creator discovery, vetting, pilots | Instagram finder, TikTok and YouTube search, creator intelligence |
 | [Ad Intelligence Analyst](../../ad-intelligence-analyst/guide.md) | Competitor ads and creative angles | Meta, TikTok, Google, LinkedIn, Pinterest, Snapchat ad libraries |
 
-The [Actor map](../../research-operations-manager/references/actor-map.json) lists all 49 Actors with `pickWhen`, required input, key output fields and main charge. Each specialist's Actor reference (references/actors.md) has the full input table, output fields, every charge event and a capped run command.
+The [Actor map](../../research-operations-manager/references/actor-map.json) lists all 49 Actors with `pickWhen`, required input, key output fields and main charge. Confirm the full input table, output fields and every charge event with `apify actors info` before a capped run.
 
 ## Preview, collect and report
 

@@ -67,4 +67,4 @@ A focused fix needs a short result, changed behavior, affected checks and remain
 
 At completion, make correction easy: point to the result and invite the user to name a wrong route, stale assumption, incomplete step or failed check. Do not insert a survey into every task. For feedback the user wants to share with the plugin publisher, use the [optional feedback route](FEEDBACK.md). Keep user-project feedback in that project unless the user explicitly submits it.
 
-When a task is repeatable and the user requests ongoing help, use the [recurring-work recipes](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/docs/RECURRING-WORK.md). Schedules belong to the user's host account; a plugin installation does not create one.
+When a task is repeatable and the user requests ongoing help, agree the outcome, the schedule and the stop condition with the user first. Schedules belong to the user's host account; a plugin installation does not create one.

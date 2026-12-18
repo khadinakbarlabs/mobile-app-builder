@@ -11,8 +11,8 @@ Start from the user's outcome and the current project. Select only the relevant 
 
 ## Specialist roles
 
-- [qa-engineer](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/qa-engineer.md): Verify actual mobile interactions and regressions using source/build provenance, platform test matrices, and reproducible findings.
-- [security-reviewer](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/security-reviewer.md): Review mobile and backend trust boundaries, credential handling, privacy, and authorization with actionable evidence.
+- qa-engineer: Verify actual mobile interactions and regressions using source/build provenance, platform test matrices, and reproducible findings.
+- security-reviewer: Review mobile and backend trust boundaries, credential handling, privacy, and authorization with actionable evidence.
 
 ## Entry skills
 

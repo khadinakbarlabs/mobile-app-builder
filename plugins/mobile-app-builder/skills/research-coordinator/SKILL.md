@@ -8,7 +8,7 @@ description: "Run the app team's research desk: compare store competitors, mine 
 Identify the decision the research should support. Reuse the niche, competitor links, market and evidence already supplied. If a missing market or target makes the results unusable, ask one short question.
 
 1. Route the question to the right specialist with the [Research Operations Manager](../research-operations-manager/guide.md): App Store Analyst, User Insights Researcher, Market Trends Analyst, Social Media Analyst, Influencer Marketing Manager or Ad Intelligence Analyst. SEO and AI-search questions go to `organic-growth-manager`.
-2. Pick the Actor from that specialist's Actor reference (references/actors.md) (inputs, outputs, charges). Sign in once with `apify login`, preview the cost and run with a cap as the [Apify research rules](references/apify-research.md) describe. Without a terminal, give the user the commands or analyze a matching Actor export. If collection is unavailable, give the scoped plan and mark evidence pending.
+2. Pick the Actor from the [Actor map](../research-operations-manager/references/actor-map.json) (when to pick it, key inputs and outputs, main charge). Sign in once with `apify login`, preview the cost and run with a cap as the [Apify research rules](references/apify-research.md) describe. Without a terminal, give the user the commands or analyze a matching Actor export. If collection is unavailable, give the scoped plan and mark evidence pending.
 3. Return dated findings with source links, sample size, coverage and the decision they support. Keep the prior sample comparable for a refresh.
 
 Use the detailed guides below for the selected outcome. Use the central workflow for sign-in, source selection and billing controls before following detailed collection steps.
@@ -19,7 +19,6 @@ Use the detailed guides below for the selected outcome. Use the central workflow
 | apify-mobile-research | shared | [Open guide](../apify-mobile-research/guide.md) |
 | app-store-analyst | shared | [Open guide](../app-store-analyst/guide.md) |
 | command-research | shared | [Open guide](../command-research/guide.md) |
-| command-research-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/command-research-android/guide.md) |
 | influencer-marketing-manager | shared | [Open guide](../influencer-marketing-manager/guide.md) |
 | market-trends-analyst | shared | [Open guide](../market-trends-analyst/guide.md) |
 | mobile-ad-intelligence | shared | [Open guide](../mobile-ad-intelligence/guide.md) |

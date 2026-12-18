@@ -13,12 +13,4 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| competitor-aso-teardown | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/competitor-aso-teardown/guide.md) |
-| competitor-feature-matrix | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/competitor-feature-matrix/guide.md) |
-| competitor-onboarding-teardown | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/competitor-onboarding-teardown/guide.md) |
-| competitor-paywall-analysis | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/competitor-paywall-analysis/guide.md) |
-| competitor-paywall-analysis-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/competitor-paywall-analysis-android/guide.md) |
-| dissect-competitor-android-app | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/dissect-competitor-android-app/guide.md) |
-| dissect-competitor-app | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/dissect-competitor-app/guide.md) |
 | mine-competitor-reviews | ios | [Open guide](../mine-competitor-reviews/guide.md) |
-| mine-play-reviews | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/mine-play-reviews/guide.md) |

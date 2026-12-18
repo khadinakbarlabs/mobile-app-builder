@@ -14,5 +14,3 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | plan-launch | shared | [Open guide](../plan-launch/guide.md) |
-| plan-launch-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/plan-launch-android/guide.md) |
-| pre-registration-campaign | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/pre-registration-campaign/guide.md) |

@@ -13,7 +13,7 @@ If `apify info` says you are not signed in, ask the user to run `apify login` th
 
 ## 2. Read the Actor before you build input
 
-Find the Actor first if you do not have one: search `actor-library/index.json` for the goal words and check `playbooks/index.json` for a matching playbook; the category file named in the index row has the snapshot inputs, example and outputs. Then confirm live:
+Find the Actor first if you do not have one: look up the specialist's entries in the [Actor map](actor-map.json) and pick by `pickWhen`. Then confirm live:
 
 ```sh
 apify actors info khadinakbar/<slug> --json            # title, build, pricing
@@ -21,7 +21,7 @@ apify actors info khadinakbar/<slug> --input --json    # live input schema
 apify actors info khadinakbar/<slug> --readme          # modes, limits, examples
 ```
 
-Compare with the specialist's Actor reference (references/actors.md). Use the live schema when they differ. Write the input to a new JSON file in the project's ignored research folder (for example `research/inputs/<date>-<slug>.json`). Check required fields, enum values, country/language codes and every limit field (`maxResults`, `maxItems`, per-query limits). Leave out modes that need an extra credential.
+Compare with the Actor map entry. Use the live schema when they differ. Write the input to a new JSON file in the project's ignored research folder (for example `research/inputs/<date>-<slug>.json`). Check required fields, enum values, country/language codes and every limit field (`maxResults`, `maxItems`, per-query limits). Leave out modes that need an extra credential.
 
 ## 3. Preview the cost and get a yes
 

@@ -11,7 +11,4 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| google-play-15-percent-tier | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/google-play-15-percent-tier/guide.md) |
-| play-pass-application | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/play-pass-application/guide.md) |
 | pricing-strategy | shared | [Open guide](../pricing-strategy/guide.md) |
-| pricing-strategy-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/pricing-strategy-android/guide.md) |

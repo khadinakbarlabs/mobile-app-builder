@@ -17,6 +17,5 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| asa-to-aso | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/asa-to-aso/guide.md) |
-| asa-to-aso-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/asa-to-aso-android/guide.md) |
-| run-paid-acquisition | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/run-paid-acquisition/guide.md) |
+| asa-to-aso | ios | [Open guide](../asa-to-aso/guide.md) |
+| run-paid-acquisition | shared | [Open guide](../run-paid-acquisition/guide.md) |

@@ -14,8 +14,4 @@ For external research, follow [Apify research and sign-in](../research-coordinat
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | find-niche | ios | [Open guide](../find-niche/guide.md) |
-| find-niche-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/find-niche-android/guide.md) |
 | market-validation | shared | [Open guide](../market-validation/guide.md) |
-| market-validation-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/market-validation-android/guide.md) |
-| mine-reddit-android-pain-points | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/mine-reddit-android-pain-points/guide.md) |
-| mine-reddit-pain-points | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/mine-reddit-pain-points/guide.md) |

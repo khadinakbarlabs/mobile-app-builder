@@ -11,6 +11,5 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| add-foundation-models | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-foundation-models/guide.md) |
-| add-gemini-nano | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-gemini-nano/guide.md) |
-| add-openai-streaming-rn | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-openai-streaming-rn/guide.md) |
+| add-foundation-models | ios | [Open guide](../add-foundation-models/guide.md) |
+| add-openai-streaming-rn | shared | [Open guide](../add-openai-streaming-rn/guide.md) |

@@ -11,8 +11,6 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| add-drizzle-sqlite | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-drizzle-sqlite/guide.md) |
 | add-expo-secure-store | ios | [Open guide](../add-expo-secure-store/guide.md) |
-| add-expo-secure-store-keystore | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-expo-secure-store-keystore/guide.md) |
 | add-tanstack-query | shared | [Open guide](../add-tanstack-query/guide.md) |
 | add-zustand | shared | [Open guide](../add-zustand/guide.md) |

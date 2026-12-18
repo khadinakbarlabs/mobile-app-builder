@@ -12,8 +12,3 @@ For a focused defect, inspect the failing source path and existing checks first.
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | add-sentry-rn | shared | [Open guide](../add-sentry-rn/guide.md) |
-| add-sentry-rn-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/add-sentry-rn-android/guide.md) |
-| enable-r8-proguard | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/enable-r8-proguard/guide.md) |
-| handle-anr-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/handle-anr-android/guide.md) |
-| optimize-aab-size | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/optimize-aab-size/guide.md) |
-| optimize-bundle-size | ios | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/optimize-bundle-size/guide.md) |

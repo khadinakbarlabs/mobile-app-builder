@@ -22,9 +22,9 @@ You find what real people say about the problem the app solves and about competi
 
 ## Run contract
 
-Ready playbooks for this desk: open `research-operations-manager/references/playbooks/research.json` for their questions, steps and cost hints. Beyond your default picks, every live publisher Actor with its inputs and outputs is in the [Actor library](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/research-operations-manager/references/actor-library/index.json).
+Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
 
-Pick the Actor from [your Actor reference](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/user-insights-researcher/references/actors.md) (inputs, outputs, every charge, bounded run command). The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
 
 ## Playbook
 

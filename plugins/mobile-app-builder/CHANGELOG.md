@@ -1,3 +1,9 @@
+## 2.5.8 — 2026-12-18
+
+- The edition is self-contained: guides, playbooks and Actor references are no longer linked on GitHub. The research desk works from the bundled Actor map and the live Apify schema.
+- Restored 17 guides for naming, positioning, user interviews, widgets and Live Activities, paid acquisition, analytics, A/B tests and AI features, so every entry skill has its guides.
+- Counts in the README match this edition: 31 skills, 91 guides, 8 leads, 8 commands.
+
 ## 2.5.7 — 2026-12-18
 
 - Icon saved as a flat 16-shade image (11 KB, same design).

@@ -3,7 +3,7 @@
  "publisher": "khadinakbar",
  "verifiedAt": "2026-12-17T07:23:49+00:00",
  "verification": "Public Store metadata and latest-build schemas. Not a run receipt.",
- "howToUse": "Pick the role, then the Actor whose pickWhen matches the question. Open its detail section for inputs, outputs and every charge. Confirm live schema and price with the Apify CLI before any run.",
+ "howToUse": "Pick the role, then the Actor whose pickWhen matches the question. Confirm inputs, outputs, live schema and every charge with the Apify CLI before any run.",
  "roles": {
   "app-store-analyst": "skills/app-store-analyst/guide.md",
   "user-insights-researcher": "skills/user-insights-researcher/guide.md",
@@ -51,8 +51,7 @@
     "event": "app-result",
     "usd": 0.002,
     "usdPer1000": 2.0
-   },
-   "detail": "skills/app-store-analyst/references/actors.md#apple-app-store-all-in-one-scraper"
+   }
   },
   {
    "actor": "khadinakbar/google-play-all-in-one-scraper",
@@ -90,8 +89,7 @@
     "event": "result-scraped",
     "usd": 0.0006,
     "usdPer1000": 0.6
-   },
-   "detail": "skills/app-store-analyst/references/actors.md#google-play-all-in-one-scraper"
+   }
   },
   {
    "actor": "khadinakbar/appstore-reviews-scraper",
@@ -128,8 +126,7 @@
     "event": "review-returned",
     "usd": 0.00015,
     "usdPer1000": 0.15
-   },
-   "detail": "skills/app-store-analyst/references/actors.md#appstore-reviews-scraper"
+   }
   },
   {
    "actor": "khadinakbar/app-store-aso-keyword-scraper",
@@ -164,8 +161,7 @@
     "event": "ranking-row",
     "usd": 0.001,
     "usdPer1000": 1.0
-   },
-   "detail": "skills/app-store-analyst/references/actors.md#app-store-aso-keyword-scraper"
+   }
   },
   {
    "actor": "khadinakbar/reddit-search-scraper",
@@ -200,8 +196,7 @@
     "event": "search-result-found",
     "usd": 0.00099,
     "usdPer1000": 0.99
-   },
-   "detail": "skills/user-insights-researcher/references/actors.md#reddit-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/reddit-comments-search-scraper",
@@ -236,8 +231,7 @@
     "event": "comment-found",
     "usd": 0.0024,
     "usdPer1000": 2.4
-   },
-   "detail": "skills/user-insights-researcher/references/actors.md#reddit-comments-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/reddit-trends-scraper",
@@ -271,8 +265,7 @@
     "event": "reddit-post",
     "usd": 0.0015,
     "usdPer1000": 1.5
-   },
-   "detail": "skills/user-insights-researcher/references/actors.md#reddit-trends-scraper"
+   }
   },
   {
    "actor": "khadinakbar/trustpilot-reviews-scraper",
@@ -308,8 +301,7 @@
     "event": "review-scraped",
     "usd": 0.0005,
     "usdPer1000": 0.5
-   },
-   "detail": "skills/user-insights-researcher/references/actors.md#trustpilot-reviews-scraper"
+   }
   },
   {
    "actor": "khadinakbar/g2-product-reviews-scraper",
@@ -343,8 +335,7 @@
     "event": "review-scraped",
     "usd": 0.007,
     "usdPer1000": 7.0
-   },
-   "detail": "skills/user-insights-researcher/references/actors.md#g2-product-reviews-scraper"
+   }
   },
   {
    "actor": "khadinakbar/google-trends-scraper",
@@ -379,8 +370,7 @@
     "event": "result-item",
     "usd": 0.003,
     "usdPer1000": 3.0
-   },
-   "detail": "skills/market-trends-analyst/references/actors.md#google-trends-scraper"
+   }
   },
   {
    "actor": "khadinakbar/google-autocomplete-api",
@@ -417,8 +407,7 @@
     "event": "autocomplete-lookup",
     "usd": 0.0009,
     "usdPer1000": 0.9
-   },
-   "detail": "skills/market-trends-analyst/references/actors.md#google-autocomplete-api"
+   }
   },
   {
    "actor": "khadinakbar/keyword-search-volume-api",
@@ -454,8 +443,7 @@
     "event": "keyword-metric",
     "usd": 0.0013,
     "usdPer1000": 1.3
-   },
-   "detail": "skills/market-trends-analyst/references/actors.md#keyword-search-volume-api"
+   }
   },
   {
    "actor": "khadinakbar/keyword-fanout-longtail",
@@ -491,8 +479,7 @@
     "event": "keyword-discovered",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/market-trends-analyst/references/actors.md#keyword-fanout-longtail"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-trending-videos-scraper",
@@ -526,8 +513,7 @@
     "event": "trending-video",
     "usd": 0.002,
     "usdPer1000": 2.0
-   },
-   "detail": "skills/market-trends-analyst/references/actors.md#tiktok-trending-videos-scraper"
+   }
   },
   {
    "actor": "khadinakbar/google-serp-all-in-one-scraper",
@@ -564,8 +550,7 @@
     "event": "serp-page-managed",
     "usd": 0.006,
     "usdPer1000": 6.0
-   },
-   "detail": "skills/seo-specialist/references/actors.md#google-serp-all-in-one-scraper"
+   }
   },
   {
    "actor": "khadinakbar/keyword-rank-tracker",
@@ -602,8 +587,7 @@
     "event": "keyword-rank",
     "usd": 0.012,
     "usdPer1000": 12.0
-   },
-   "detail": "skills/seo-specialist/references/actors.md#keyword-rank-tracker"
+   }
   },
   {
    "actor": "khadinakbar/complete-seo-audit",
@@ -639,8 +623,7 @@
     "event": "seo-audit-completed",
     "usd": 0.09,
     "usdPer1000": 90.0
-   },
-   "detail": "skills/seo-specialist/references/actors.md#complete-seo-audit"
+   }
   },
   {
    "actor": "khadinakbar/website-seo-spider",
@@ -674,8 +657,7 @@
     "event": "page-crawled",
     "usd": 0.0009,
     "usdPer1000": 0.9
-   },
-   "detail": "skills/seo-specialist/references/actors.md#website-seo-spider"
+   }
   },
   {
    "actor": "khadinakbar/semrush-domain-authority-scraper",
@@ -711,8 +693,7 @@
     "event": "domain-authority-record",
     "usd": 0.00012,
     "usdPer1000": 0.12
-   },
-   "detail": "skills/seo-specialist/references/actors.md#semrush-domain-authority-scraper"
+   }
   },
   {
    "actor": "khadinakbar/backlink-opportunity-finder",
@@ -748,8 +729,7 @@
     "event": "apify-default-dataset-item",
     "usd": 0.006,
     "usdPer1000": 6.0
-   },
-   "detail": "skills/seo-specialist/references/actors.md#backlink-opportunity-finder"
+   }
   },
   {
    "actor": "khadinakbar/similarweb-traffic-rank-scraper",
@@ -784,8 +764,7 @@
     "event": "domain-overview",
     "usd": 0.025,
     "usdPer1000": 25.0
-   },
-   "detail": "skills/seo-specialist/references/actors.md#similarweb-traffic-rank-scraper"
+   }
   },
   {
    "actor": "khadinakbar/llm-visibility-tracker",
@@ -821,8 +800,7 @@
     "event": "keyword-visibility-check",
     "usd": 0.09,
     "usdPer1000": 90.0
-   },
-   "detail": "skills/ai-search-specialist/references/actors.md#llm-visibility-tracker"
+   }
   },
   {
    "actor": "khadinakbar/ai-citations-tracker",
@@ -858,8 +836,7 @@
     "event": "citation-scan",
     "usd": 0.06,
     "usdPer1000": 60.0
-   },
-   "detail": "skills/ai-search-specialist/references/actors.md#ai-citations-tracker"
+   }
   },
   {
    "actor": "khadinakbar/google-ai-overviews-scraper",
@@ -894,8 +871,7 @@
     "event": "ai-overview-query",
     "usd": 0.004,
     "usdPer1000": 4.0
-   },
-   "detail": "skills/ai-search-specialist/references/actors.md#google-ai-overviews-scraper"
+   }
   },
   {
    "actor": "khadinakbar/ai-search-brand-monitor",
@@ -931,8 +907,7 @@
     "event": "brand-query-checked",
     "usd": 0.08,
     "usdPer1000": 80.0
-   },
-   "detail": "skills/ai-search-specialist/references/actors.md#ai-search-brand-monitor"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-profile-videos-scraper",
@@ -966,8 +941,7 @@
     "event": "video-scraped",
     "usd": 0.00072,
     "usdPer1000": 0.72
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#tiktok-profile-videos-scraper"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-search-scraper",
@@ -1001,8 +975,7 @@
     "event": "search-result-scraped",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#tiktok-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-hashtag-scraper",
@@ -1036,8 +1009,7 @@
     "event": "hashtag-video-found",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#tiktok-hashtag-scraper"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-comments-scraper",
@@ -1071,8 +1043,7 @@
     "event": "comment",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#tiktok-comments-scraper"
+   }
   },
   {
    "actor": "khadinakbar/instagram-posts-scraper",
@@ -1106,8 +1077,7 @@
     "event": "scraped-post",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#instagram-posts-scraper"
+   }
   },
   {
    "actor": "khadinakbar/instagram-hashtag-scraper",
@@ -1141,8 +1111,7 @@
     "event": "apify-default-dataset-item",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#instagram-hashtag-scraper"
+   }
   },
   {
    "actor": "khadinakbar/instagram-reels-search-scraper",
@@ -1176,8 +1145,7 @@
     "event": "apify-default-dataset-item",
     "usd": 0.0015,
     "usdPer1000": 1.5
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#instagram-reels-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/youtube-channel-scraper",
@@ -1213,8 +1181,7 @@
     "event": "channel-profile",
     "usd": 0.006,
     "usdPer1000": 6.0
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#youtube-channel-scraper"
+   }
   },
   {
    "actor": "khadinakbar/youtube-comments-scraper",
@@ -1248,8 +1215,7 @@
     "event": "scraped-comment",
     "usd": 0.0006,
     "usdPer1000": 0.6
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#youtube-comments-scraper"
+   }
   },
   {
    "actor": "khadinakbar/x-twitter-search-scraper",
@@ -1283,8 +1249,7 @@
     "event": "x-search-result",
     "usd": 0.002,
     "usdPer1000": 2.0
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#x-twitter-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/threads-search-scraper",
@@ -1312,8 +1277,7 @@
     "event": "post-scraped",
     "usd": 0.0022,
     "usdPer1000": 2.2
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#threads-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/social-media-sentiment-analyzer",
@@ -1347,8 +1311,7 @@
     "event": "sentiment-analyzed",
     "usd": 0.003,
     "usdPer1000": 3.0
-   },
-   "detail": "skills/social-media-analyst/references/actors.md#social-media-sentiment-analyzer"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-user-search-scraper",
@@ -1384,8 +1347,7 @@
     "event": "profile-scraped",
     "usd": 0.002,
     "usdPer1000": 2.0
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#tiktok-user-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/youtube-search-scraper",
@@ -1421,8 +1383,7 @@
     "event": "result",
     "usd": 0.002,
     "usdPer1000": 2.0
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#youtube-search-scraper"
+   }
   },
   {
    "actor": "khadinakbar/influencer-marketing-intelligence-scraper",
@@ -1455,8 +1416,7 @@
     "event": "creator-intelligence-report",
     "usd": 0.04,
     "usdPer1000": 40.0
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#influencer-marketing-intelligence-scraper"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-profile-scraper",
@@ -1490,8 +1450,7 @@
     "event": "scraped-profile",
     "usd": 0.003,
     "usdPer1000": 3.0
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#tiktok-profile-scraper"
+   }
   },
   {
    "actor": "khadinakbar/instagram-profile-stats-scraper",
@@ -1526,8 +1485,7 @@
     "event": "profile-stats-scraped",
     "usd": 0.0035,
     "usdPer1000": 3.5
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#instagram-profile-stats-scraper"
+   }
   },
   {
    "actor": "khadinakbar/meta-ad-library-scraper",
@@ -1561,8 +1519,7 @@
     "event": "ad-result",
     "usd": 0.001,
     "usdPer1000": 1.0
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#meta-ad-library-scraper"
+   }
   },
   {
    "actor": "khadinakbar/facebook-ads-library-scraper",
@@ -1596,8 +1553,7 @@
     "event": "ad-scraped",
     "usd": 0.001,
     "usdPer1000": 1.0
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#facebook-ads-library-scraper"
+   }
   },
   {
    "actor": "khadinakbar/tiktok-ads-library-scraper",
@@ -1631,8 +1587,7 @@
     "event": "ad-scraped",
     "usd": 0.0009,
     "usdPer1000": 0.9
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#tiktok-ads-library-scraper"
+   }
   },
   {
    "actor": "khadinakbar/google-ads-transparency-scraper",
@@ -1666,8 +1621,7 @@
     "event": "scraped-ad",
     "usd": 0.0009,
     "usdPer1000": 0.9
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#google-ads-transparency-scraper"
+   }
   },
   {
    "actor": "khadinakbar/linkedin-ads-scraper",
@@ -1701,8 +1655,7 @@
     "event": "ad-found",
     "usd": 0.0012,
     "usdPer1000": 1.2
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#linkedin-ads-scraper"
+   }
   },
   {
    "actor": "khadinakbar/pinterest-ads-library-scraper",
@@ -1736,8 +1689,7 @@
     "event": "ad-scraped",
     "usd": 0.00012,
     "usdPer1000": 0.12
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#pinterest-ads-library-scraper"
+   }
   },
   {
    "actor": "khadinakbar/snapchat-ads-scraper",
@@ -1771,8 +1723,7 @@
     "event": "ad-scraped",
     "usd": 0.002,
     "usdPer1000": 2.0
-   },
-   "detail": "skills/ad-intelligence-analyst/references/actors.md#snapchat-ads-scraper"
+   }
   }
  ]
 }

@@ -11,7 +11,7 @@ Start from the user's outcome and the current project. Select only the relevant 
 
 ## Specialist roles
 
-- [product-strategist](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/product-strategist.md): Convert market evidence into a focused mobile product brief, first useful journey, priorities, and measurable acceptance.
+- product-strategist: Convert market evidence into a focused mobile product brief, first useful journey, priorities, and measurable acceptance.
 
 ## Entry skills
 

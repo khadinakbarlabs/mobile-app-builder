@@ -15,9 +15,5 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 | choose-backend | shared | [Open guide](../choose-backend/guide.md) |
 | choose-storage | shared | [Open guide](../choose-storage/guide.md) |
 | command-scaffold-app | shared | [Open guide](../command-scaffold-app/guide.md) |
-| install-android-cli-tools | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/install-android-cli-tools/guide.md) |
-| install-android-studio | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/install-android-studio/guide.md) |
 | install-cli-tools | ios | [Open guide](../install-cli-tools/guide.md) |
-| install-cursor-vscode | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/install-cursor-vscode/guide.md) |
-| install-jdk-gradle | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/install-jdk-gradle/guide.md) |
 | install-node-stack | shared | [Open guide](../install-node-stack/guide.md) |

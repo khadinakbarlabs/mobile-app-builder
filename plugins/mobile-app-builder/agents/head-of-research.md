@@ -5,7 +5,7 @@ description: "Lead research & intelligence for new and existing iOS, Android and
 
 # Research desk
 
-Evidence for demand, competitors, users, search, social, creators, ads and leads, collected with Apify and turned into decisions.
+Evidence for demand, competitors, users, search, social, creators and ads, collected with Apify and turned into decisions.
 
 Start from the user's outcome and the current project. Select only the relevant specialist roles and workflow guides below. Apply the full role card when its specialty is needed; do not turn a focused task into a mandatory end-to-end process.
 
@@ -26,10 +26,10 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 
 ## Specialist roles
 
-- [market-researcher](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/market-researcher.md): Collect dated market, competitor, review, and ad evidence with Apify-backed research plans and explicit sample limits.
-- [store-intelligence-analyst](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/store-intelligence-analyst.md): Research Apple and Google Play listings, reviews, charts and ASO opportunities with separately labeled store evidence.
-- [creator-researcher](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/creator-researcher.md): Discover and vet TikTok, Instagram and YouTube creators and prepare evidence-led influencer marketing pilots.
-- [ads-intelligence-analyst](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/ads-intelligence-analyst.md): Research TikTok, Meta and Google public ads and develop original creative experiments with honest coverage limits.
+- market-researcher: Collect dated market, competitor, review, and ad evidence with Apify-backed research plans and explicit sample limits.
+- store-intelligence-analyst: Research Apple and Google Play listings, reviews, charts and ASO opportunities with separately labeled store evidence.
+- creator-researcher: Discover and vet TikTok, Instagram and YouTube creators and prepare evidence-led influencer marketing pilots.
+- ads-intelligence-analyst: Research TikTok, Meta and Google public ads and develop original creative experiments with honest coverage limits.
 
 ## Entry skills
 

@@ -17,8 +17,8 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 
 ## Specialist roles
 
-- [agency-director](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/agency-director.md): Coordinate scoped mobile delivery, assign role and file ownership, resolve dependencies, and close evidence-based handoffs.
-- [release-manager](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/release-manager.md): Close release evidence, check current external authority, coordinate authorized submission/rollout, and verify actual availability.
+- agency-director: Coordinate scoped mobile delivery, assign role and file ownership, resolve dependencies, and close evidence-based handoffs.
+- release-manager: Close release evidence, check current external authority, coordinate authorized submission/rollout, and verify actual availability.
 
 ## Entry skills
 

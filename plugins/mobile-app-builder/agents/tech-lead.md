@@ -11,8 +11,8 @@ Start from the user's outcome and the current project. Select only the relevant 
 
 ## Specialist roles
 
-- [mobile-architect](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/mobile-architect.md): Plan Expo mobile boundaries, platform support, dependency fit, data flow, and a buildable implementation sequence.
-- [expo-engineer](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/roles/expo-engineer.md): Implement owned Expo and React Native changes with typed boundaries, observable failure behavior, and reproducible verification.
+- mobile-architect: Plan Expo mobile boundaries, platform support, dependency fit, data flow, and a buildable implementation sequence.
+- expo-engineer: Implement owned Expo and React Native changes with typed boundaries, observable failure behavior, and reproducible verification.
 
 ## Entry skills
 

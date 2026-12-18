@@ -13,6 +13,3 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 | --- | --- | --- |
 | apply-hig | ios | [Open guide](../apply-hig/guide.md) |
 | apply-liquid-glass | ios | [Open guide](../apply-liquid-glass/guide.md) |
-| apply-material-you-dynamic-colors | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/apply-material-you-dynamic-colors/guide.md) |
-| apply-material3 | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/apply-material3/guide.md) |
-| mobile-design-references | shared | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/mobile-design-references/guide.md) |

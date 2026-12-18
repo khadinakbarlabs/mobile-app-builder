@@ -36,4 +36,4 @@ An ad swipe file records hook, problem, promise, format, visual device, offer, C
 
 ## Source pointers
 
-Checked 2026-12-16: [Actor runs and builds](https://docs.apify.com/actors/running/runs-and-builds), [usage and resources](https://docs.apify.com/actors/running/usage-and-resources), [CLI reference](https://docs.apify.com/cli/docs/reference). Re-check prices, schemas and limits on each collection date. The [Actor map](actor-map.json) and each specialist's Actor reference (references/actors.md) are dated discovery snapshots, not run receipts.
+Checked 2026-12-16: [Actor runs and builds](https://docs.apify.com/actors/running/runs-and-builds), [usage and resources](https://docs.apify.com/actors/running/usage-and-resources), [CLI reference](https://docs.apify.com/cli/docs/reference). Re-check prices, schemas and limits on each collection date. The [Actor map](actor-map.json) is a dated discovery snapshot, not run receipts.

@@ -24,7 +24,7 @@ The roles describe responsibilities. A host can use them as a workflow in one ch
 | Prepare a store release | Launch reviews the intended build, listing, screenshots, and rollout. QA verifies available evidence. Growth proposes one listing test when useful. |
 | Grow an app | Growth and Launch choose a channel based on the user's goal and current funnel. Research joins if a decision needs more data. |
 
-Keep each handoff short. Carry the current goal, agreed scope, evidence links, the draft or change, and the next check. Report the work actually completed in this chat. Use [the workflow index](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/agency/INDEX.md) for specialist guides.
+Keep each handoff short. Carry the current goal, agreed scope, evidence links, the draft or change, and the next check. Report the work actually completed in this chat. Use the specialist guides bundled in this plugin.
 
 ## Pick a growth job
 

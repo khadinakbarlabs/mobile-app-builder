@@ -12,4 +12,3 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | accessibility-audit | ios | [Open guide](../accessibility-audit/guide.md) |
-| accessibility-audit-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/accessibility-audit-android/guide.md) |

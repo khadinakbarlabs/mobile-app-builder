@@ -11,9 +11,6 @@ Keep observed evidence separate from assumptions. Verify affected behavior and r
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
-| command-audit-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/command-audit-android/guide.md) |
 | command-audit-rn | shared | [Open guide](../command-audit-rn/guide.md) |
 | e2e-checklist | ios | [Open guide](../e2e-checklist/guide.md) |
-| e2e-checklist-android | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/e2e-checklist-android/guide.md) |
-| pair-android-device | android | [Open guide](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/plugins/mobile-app-builder/skills/pair-android-device/guide.md) |
 | pair-physical-device | ios | [Open guide](../pair-physical-device/guide.md) |
