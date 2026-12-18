@@ -27,7 +27,7 @@ The written wordmark is “Mobile App Builder”, set in a system sans-serif wit
 - Short title: **Mobile App Builder**.
 - Existing subtitle: **Develop Android & iOS Apps**.
 - Native description: **Research, design, build and grow iOS, Android and web apps**.
-- Supporting copy: **31 focused skills, eight specialist leads and eight commands covering research, product strategy, design, app engineering, QA/security, store production, release and growth, with 91 detailed workflow guides in this edition.**
+- Supporting copy: **31 focused skills, eight specialist leads and eight commands covering research, product strategy, design, app engineering, QA/security, store production, release and growth, with 89 detailed workflow guides in this edition.**
 - Boundary: **Skills guide work in the user's authorized environment. CLI, device, paid research and publication tasks require the relevant tools and authorization.**
 
 The owner keeps the exact listing links and evidence gates in a separate review brief. Future artwork/metadata creation follows the standalone Anthropic preparation skill rather than changing the identity of an existing listing.

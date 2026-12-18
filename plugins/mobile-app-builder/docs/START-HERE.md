@@ -8,7 +8,7 @@ The [mobile app team](APP-TEAM.md) picks the right lead for the job and brings i
 | --- | --- | --- |
 | Plan a new app | Who it helps and the problem you want to solve | One first feature, a small build plan, and a way to test demand |
 | Review an existing app | A repo you want reviewed, screenshots, build logs, or a description of the issue | The highest-priority fix with evidence and a way to check it |
-| Research a market | An app category, competitor links, target market, or an Apify Actor export | A comparison with source links, recurring problems, and a feature or change to test |
+| Research a market | An app category, competitor links, target market, or an export from a tool you already use | A comparison with source links, recurring problems, and a feature or change to test |
 | Launch or grow an app | Your store listing or website, active channels, and a result you want | One release priority or growth test with an owner and evidence |
 
 Use the material already in the conversation. Ask one focused question only when the answer changes the next step. Give the user a useful first result even if some facts are missing. Label assumptions and give one next action.
@@ -23,7 +23,7 @@ Say:
 
 > I want to build an app for [audience] that helps with [problem]. Start by researching the opportunity before choosing features. My target market is [country/language].
 
-External research starts with [the publisher's Apify Actors](../skills/research-coordinator/references/apify-research.md). Sign in once with the Apify CLI (`apify login`) in a terminal; a research desk of eight specialists then picks the right Actor and previews the cost. Without a terminal, run the suggested commands yourself or share a matching Actor export. Expect a scoped plan first and an evidence brief once data is available.
+External research starts from [what you share](../skills/research-coordinator/references/research-sources.md): links, screenshots and exports. A research desk of eight specialists picks the right one for your question. Expect a scoped plan first and an evidence brief once evidence is available.
 
 Keep the first feature platform-neutral while the platform is open. Choose a platform once the user goal or implementation requires it. For a demand check, use [market research](../skills/research-coordinator/SKILL.md) to connect the evidence to one feature or change the user can test.
 

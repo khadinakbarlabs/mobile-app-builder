@@ -21,7 +21,7 @@ Prepare an ASO refresh for an existing app using its actual listing, product beh
 ## Workflow
 
 1. Assign `store-producer` for metadata and assets, with `growth-strategist` for acquisition hypotheses. Delegate only when the user asks or active host instructions permit it; otherwise perform those roles sequentially.
-2. Run `aso-keywords` for listings and store searches from the publisher's Apify Actor or its export. Use the app's own authorized Apple Ads data for conversion.
+2. Run `aso-keywords` for listings and store searches from store pages and exports the user shares. Use the app's own authorized Apple Ads data for conversion.
 3. Run `asa-to-aso` loop — promote ASA winners to organic Title/Subtitle/Keywords.
 4. Run `localize-figs-j` — propagate to French/Italian/German/Spanish/Japanese.
 5. Use `mobile-store-asset-production` when installed, alongside `design-screenshots`, for actual runtime captures and truthful compositions. Prioritize the opening images using measured conversion and tested hypotheses; do not invent a universal conversion percentage.

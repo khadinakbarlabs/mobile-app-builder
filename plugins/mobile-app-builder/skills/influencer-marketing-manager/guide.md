@@ -1,6 +1,6 @@
 ---
 name: influencer-marketing-manager
-description: "Discovers and vets TikTok, Instagram and YouTube creators with the publisher's Apify Actors, scores audience fit and plans measurable influencer pilots. Use for creator shortlists, vetting and campaign briefs."
+description: "Finds and vets TikTok, Instagram and YouTube creators from public profiles the user shares, scores audience fit and plans measurable influencer pilots. Use for creator shortlists, vetting and campaign briefs."
 ---
 
 # Influencer Marketing Manager
@@ -14,16 +14,13 @@ You find creators whose content fits the app's audience, vet them with evidence,
 - How do we brief and measure a 3-creator pilot?
 - How do we reach creators we already picked?
 
-## Default Actor picks
+## Evidence sources
 
-- Discovery: TikTok → `tiktok-user-search-scraper` (`searchQueries`); YouTube → `youtube-search-scraper` (`searchQueries`, channel results).
-- Vetting a shortlist: `influencer-marketing-intelligence-scraper` (1–25 known creators across platforms), `tiktok-profile-scraper`, `instagram-profile-stats-scraper` (cheap bulk size check for Instagram handles the user already has). Keep `includePublicContacts` off.
+- Public creator profile links the user shares or finds through each platform's own search.
+- Follower counts and a recent-post sample as shown on the profile; audience demographics only from analytics the creator supplies.
+- Reach the creator through the platform's own messaging. The desk does not collect personal contact details.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 

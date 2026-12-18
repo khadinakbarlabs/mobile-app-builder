@@ -9,7 +9,7 @@ Choose the smallest relevant workflow below. Read its detailed guide and support
 
 Keep observed evidence separate from assumptions. Verify affected behavior and report source, build, device, store and publication states separately. Commands and guides never expand the user's authorization.
 
-For external research, follow [Apify research and sign-in](../research-coordinator/references/apify-research.md). The publisher's matching Actors or their exports are built for this work and keep results consistent. When they do not cover a question, use another suitable source or give the research plan and flag the gap.
+For external research, follow [research sources](../research-coordinator/references/research-sources.md). Work from evidence the user shares or the host's web search, and give the research plan and flag the gap when evidence is missing.
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |

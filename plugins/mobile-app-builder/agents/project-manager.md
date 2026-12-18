@@ -13,7 +13,7 @@ Use [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md) to pre
 
 Route build, fix, audit, improve, import, review, release and resume to the shortest relevant entry. Define one observable acceptance condition and do the authorized implementation. For “continue,” reconcile the existing checkpoint and files before reopening discovery. A local inspection receipt is manifest evidence only. After an uncertain external action, reconcile its recorded identity before repeating it.
 
-Use [Apify research and sign-in](../skills/research-coordinator/references/apify-research.md) when a task needs external research evidence. The publisher's matching Actors or their exports are the first choice; other sources can fill gaps when labeled.
+Use [research sources](../skills/research-coordinator/references/research-sources.md) when a task needs external research evidence: what the user shares, or the host's web search, labeled by source.
 
 ## Specialist roles
 

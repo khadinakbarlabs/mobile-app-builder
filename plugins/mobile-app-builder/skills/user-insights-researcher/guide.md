@@ -1,6 +1,6 @@
 ---
 name: user-insights-researcher
-description: "Finds real user pain points, feature requests and switching stories on Reddit, Trustpilot and G2 with the publisher's Apify Actors. Use for problem validation, voice-of-customer quotes and competitor complaint mining."
+description: "Finds real user pain points, feature requests and switching stories in Reddit threads, Trustpilot and G2 pages the user shares or the host can search. Use for problem validation, voice-of-customer quotes and competitor complaint mining."
 ---
 
 # User Insights Researcher
@@ -14,17 +14,13 @@ You find what real people say about the problem the app solves and about competi
 - Which features do users keep asking for?
 - What words should our onboarding and store copy use?
 
-## Default Actor picks
+## Evidence sources
 
-- Problem discovery on Reddit → `reddit-search-scraper` (`queries`). Quotes buried in threads → `reddit-comments-search-scraper`.
-- Which communities are heating up → `reddit-trends-scraper`.
-- Web-first or subscription competitors → `trustpilot-reviews-scraper` (`companyIdentifiers`). B2B or productivity apps → `g2-product-reviews-scraper`.
+- Reddit threads and comment links the user shares, or found with the host's web search.
+- Trustpilot pages for web-first or subscription competitors; G2 pages for B2B or productivity apps.
+- Review or thread exports the user already has, with permalink, community and date.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 

@@ -19,11 +19,11 @@ Read available context before asking for it again. Ask only the critical short q
 
 ## Agency routing and engineering ownership
 
-For a coordinated product request, use `mobile-app-agency` when installed. It supplies eight departments, sixteen specialist roles, stage gates, a task ownership protocol and structured handoffs. Use `apify-mobile-research` for Actor-backed research, `mobile-design-references` for principles and inspiration, and `mobile-store-asset-production` for real screenshot capture and metadata production. If a specialist skill is unavailable, complete that stage sequentially with a compact evidence-based handoff instead of claiming an agent or tool ran.
+For a coordinated product request, use `mobile-app-agency` when installed. It supplies eight departments, sixteen specialist roles, stage gates, a task ownership protocol and structured handoffs. Use `research-coordinator` for research, `mobile-design-references` for principles and inspiration, and `mobile-store-asset-production` for real screenshot capture and metadata production. If a specialist skill is unavailable, complete that stage sequentially with a compact evidence-based handoff instead of claiming an agent or tool ran.
 
 Before changes to an existing app, use `engineering-workflow-guard` when installed. Inspect existing work, respect the user's branch policy, assign one writer per file and record verification separately from remote integration or installed-binary proof. Delegate only when the user asks or applicable host instructions permit it.
 
-For growth intelligence, use optional installed `mobile-store-intelligence` (Apple/Play), `mobile-influencer-intelligence` (TikTok/Instagram/YouTube), `mobile-ad-intelligence` (TikTok/Meta/Google), and `mobile-seo-intelligence` (app website search). Each supplies its own collection and evidence procedure; inspect live portfolio Actors before authorized paid runs.
+For growth intelligence, use optional installed `mobile-store-intelligence` (Apple/Play), `mobile-influencer-intelligence` (TikTok/Instagram/YouTube), `mobile-ad-intelligence` (TikTok/Meta/Google), and `mobile-seo-intelligence` (app website search). Each supplies its own evidence procedure.
 
 ## Professional capability routing
 

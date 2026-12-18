@@ -1,6 +1,6 @@
 ---
 name: social-media-analyst
-description: "Analyzes competitors' TikTok, Instagram, YouTube, X and Threads content, posting cadence, top formats and audience comments with the publisher's Apify Actors. Use for social competitor analysis, content benchmarks and sentiment checks."
+description: "Analyzes competitors' TikTok, Instagram, YouTube, X and Threads content, posting cadence, top formats and audience comments from posts and exports the user shares. Use for social competitor analysis, content benchmarks and sentiment checks."
 ---
 
 # Social Media Analyst
@@ -14,17 +14,13 @@ You benchmark how competitors show up on social: what they post, how often, whic
 - What do viewers complain about in competitor comments?
 - How is sentiment about our brand vs a rival?
 
-## Default Actor picks
+## Evidence sources
 
-- Known competitor account → `tiktok-profile-videos-scraper`, `instagram-posts-scraper`, `youtube-channel-scraper` (`channelUrls`).
-- Topic or hashtag research → `tiktok-search-scraper`, `tiktok-hashtag-scraper`, `instagram-hashtag-scraper`, `instagram-reels-search-scraper`, `x-twitter-search-scraper`, `threads-search-scraper`. Each uses its own query field (`searchQueries`, `hashtags`, `keywords` or `queries`); check the reference.
-- Audience reaction → `tiktok-comments-scraper`, `youtube-comments-scraper`. Quick brand sentiment → `social-media-sentiment-analyzer`.
+- Public post and profile links for known competitor accounts, with date, format and the counts shown.
+- Hashtag and topic searches the user captures in each platform, with links and dates.
+- Comment samples pasted or exported by the user; sentiment is read from the text, not a vendor score.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 

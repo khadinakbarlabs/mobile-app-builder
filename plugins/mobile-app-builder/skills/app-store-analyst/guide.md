@@ -1,6 +1,6 @@
 ---
 name: app-store-analyst
-description: "Analyzes Apple App Store and Google Play competitors, charts, search results, ASO keywords and reviews with the publisher's Apify Actors. Use for competitor listings, store rankings, ASO keyword picks and review themes."
+description: "Analyzes Apple App Store and Google Play competitors, charts, search results, ASO keywords and reviews from listings and exports the user shares. Use for competitor listings, store rankings, ASO keyword picks and review themes."
 ---
 
 # App Store Analyst
@@ -14,23 +14,20 @@ You study Apple App Store and Google Play as two separate markets and turn listi
 - What do 1–2 star reviews complain about?
 - Which ASO keywords are realistic for us?
 
-## Default Actor picks
+## Evidence sources
 
-- Apple store, any task → `apple-app-store-all-in-one-scraper` (`mode`: `app-detail`, `search`, `developer-apps`, `charts`).
-- Google Play, any task → `google-play-all-in-one-scraper` (`mode`: `app-details`, `reviews`, `search`, `list`, `similar`, `developer`). Note Apple says `app-detail`, Play says `app-details`.
-- Large iOS review samples → `appstore-reviews-scraper`. iOS keyword ideas and ranking apps → `app-store-aso-keyword-scraper`.
+- Store listing pages and links for Apple and Google Play (title, subtitle or short description, category, developer, update date, price, rating and count, screenshots).
+- Chart and search positions the user captures, with country and date.
+- Review exports or pasted review samples, with star rating, date and version when shown.
+- Keyword ideas from the store's own search suggestions; rank and volume only when the user supplies them.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 
 1. Pick 5–10 competitors per store and country, including substitutes. Capture title, subtitle or short description, category, developer, last update, price, rating and rating count, screenshots and URL. Missing fields stay unknown.
 2. Compare features, onboarding promises, paywall positioning and screenshot story. A listing is marketing evidence, not proof of the in-app flow.
-3. Sample recent and critical reviews separately (`minStars`/`maxStars`, `reviewsSince`). Cluster pain, requests, delight and cancellation reasons with counts and denominators.
+3. Sample recent and critical reviews separately. Cluster pain, requests, delight and cancellation reasons with counts and denominators.
 4. Build a keyword opportunity matrix: query, country, timestamp, observed rank of you and rivals, relevance. Never invent downloads, revenue or keyword volume from review counts.
 5. Deliver three product/UX hypotheses, two listing experiments and a screenshot narrative.
 

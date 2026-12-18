@@ -5,7 +5,7 @@ description: "Plan and write copy for App Store screenshots that maximize tap-to
 
 # Design Screenshots
 
-Give the first images clear jobs and measure the actual store page's conversion. When reviewing competitors, use [the publisher's App Store or Play Actor](../research-coordinator/references/apify-research.md) or its export.
+Give the first images clear jobs and measure the actual store page's conversion. When reviewing competitors, work from store pages and screenshots the user shares ([research sources](../research-coordinator/references/research-sources.md)).
 
 ## Apple specs
 - 6.5"/6.9" iPhone (required min) + 13" iPad (if iPad supported)

@@ -21,7 +21,7 @@ Apply only gates needed by the current request. Small bug fixes may enter at eng
 - Navigation/layout change: test smallest supported viewport, keyboard, screen reader order, back behavior, and relevant deep link/resume state.
 - New native capability: verify SDK support and Expo Go/development-build requirements before promising a preview; test permission refusal and both supported platforms.
 - Screenshot change: capture the intended current build, verify content and locale, export dimensions, and inspect legibility at listing size. Mockups should be labeled as concepts when shown before implementation.
-- Research change: a successful Actor run needs the exact run and output inspection; an empty dataset or a process exit code alone cannot establish a competitor finding.
+- Research change: a competitor finding needs the dated source and sample it rests on; an empty sample cannot establish it.
 
 ## Handling blocked gates
 

@@ -1,22 +1,21 @@
 ---
 name: research-coordinator
-description: "Run the app team's research desk: compare store competitors, mine reviews and Reddit, check demand trends, benchmark competitor social posts, find creators, or collect competitor ads with the publisher's Apify Actors via Apify CLI sign-in."
+description: "Run the app team's research desk: compare store competitors, mine reviews and Reddit, check demand trends, benchmark competitor social posts, find creators, or study competitor ads from evidence the user shares."
 ---
 
-# Research desk: market, store, social, creator, ad and lead intelligence
+# Research desk: market, store, social, creator and ad intelligence
 
 Identify the decision the research should support. Reuse the niche, competitor links, market and evidence already supplied. If a missing market or target makes the results unusable, ask one short question.
 
 1. Route the question to the right specialist with the [Research Operations Manager](../research-operations-manager/guide.md): App Store Analyst, User Insights Researcher, Market Trends Analyst, Social Media Analyst, Influencer Marketing Manager or Ad Intelligence Analyst. SEO and AI-search questions go to `organic-growth-manager`.
-2. Pick the Actor from the [Actor map](../research-operations-manager/references/actor-map.json) (when to pick it, key inputs and outputs, main charge). Sign in once with `apify login`, preview the cost and run with a cap as the [Apify research rules](references/apify-research.md) describe. Without a terminal, give the user the commands or analyze a matching Actor export. If collection is unavailable, give the scoped plan and mark evidence pending.
+2. Gather evidence the user shares (links, screenshots, exports) or the host's web search when it is on, following the [research sources](references/research-sources.md). If nothing can be gathered, give the scoped plan and mark evidence pending.
 3. Return dated findings with source links, sample size, coverage and the decision they support. Keep the prior sample comparable for a refresh.
 
-Use the detailed guides below for the selected outcome. Use the central workflow for sign-in, source selection and billing controls before following detailed collection steps.
+Use the detailed guides below for the selected outcome.
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |
 | ad-intelligence-analyst | shared | [Open guide](../ad-intelligence-analyst/guide.md) |
-| apify-mobile-research | shared | [Open guide](../apify-mobile-research/guide.md) |
 | app-store-analyst | shared | [Open guide](../app-store-analyst/guide.md) |
 | command-research | shared | [Open guide](../command-research/guide.md) |
 | influencer-marketing-manager | shared | [Open guide](../influencer-marketing-manager/guide.md) |

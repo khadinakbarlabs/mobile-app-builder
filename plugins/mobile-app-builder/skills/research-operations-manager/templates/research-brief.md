@@ -5,11 +5,8 @@
 - Target audience, market, locale, dates:
 - Allowed sources and collection rights:
 - Sample method, maximum items, stopping rule:
-- Selected Actor and live schema review date:
-- Pricing basis, estimated total, approved budget and authorization:
-- Actual run / build / dataset references (local evidence):
-- Run status, items collected, unique items, duplicates, missing sources:
-- Actual charges and usage readback time; settlement status:
+- Evidence provided (links, screenshots, exports) and review date:
+- Items reviewed, unique items, duplicates, missing sources:
 
 | Observation | Count / denominator | Dated source pointer | Interpretation / confidence | Counterexample | Proposed test / owner |
 | --- | --- | --- | --- | --- | --- |

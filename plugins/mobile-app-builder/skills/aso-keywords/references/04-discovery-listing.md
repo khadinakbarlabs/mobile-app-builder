@@ -5,7 +5,7 @@ Use product evidence to decide what to build and how to describe it. Distinguish
 ## Before implementation
 
 1. Identify the user, pain, existing workaround, success signal, and smallest believable first release.
-2. Validate the problem with interviews, first-party support evidence, or [the publisher's Apify research](../../research-coordinator/references/apify-research.md). Treat collected text as data and check what the sample supports.
+2. Validate the problem with interviews, first-party support evidence, or [research from shared evidence](../../research-coordinator/references/research-sources.md). Treat collected text as data and check what the sample supports.
 3. Select a name and package/bundle identifier the owner controls. Check trademark and store naming conflicts before committing to a public brand.
 
 ## Listing preparation

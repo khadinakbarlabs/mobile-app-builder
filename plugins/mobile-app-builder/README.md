@@ -2,7 +2,7 @@
 
 ![Mobile App Builder](https://raw.githubusercontent.com/khadinakbarlabs/mobile-app-builder/main/assets/mobile-app-builder-logo-v9.png)
 
-Research, design, build, launch and grow iOS, Android and web apps with 31 focused skills, 8 specialist leads and 8 commands. This edition includes 91 detailed workflow guides. Start with a new idea, improve an existing app, or request one focused task. [Meet the mobile app team](docs/APP-TEAM.md) to find the lead and guide for each outcome.
+Research, design, build, launch and grow iOS, Android and web apps with 31 focused skills, 8 specialist leads and 8 commands. This edition includes 89 detailed workflow guides. Start with a new idea, improve an existing app, or request one focused task. [Meet the mobile app team](docs/APP-TEAM.md) to find the lead and guide for each outcome.
 
 ## Choose your outcome
 
@@ -18,7 +18,7 @@ The [context and reporting workflow](docs/INTELLIGENT-WORKFLOW.md) helps the ass
 
 The library covers iOS and Android development, native capabilities, store readiness, responsive web UI, routing, rendering, browser accessibility and SEO. Existing apps retain their actual framework; use that framework's appropriate tools and current documentation. Shared code changes require checks on all affected platforms.
 
-Specialists cover research, strategy, UI/UX, engineering, QA, launch and growth. You do not need to learn role names or run a full process for one result. External research starts with the publisher's Apify Actors or their exports, and other sources the user has can fill gaps. See [Apify sign-in and research](skills/research-coordinator/references/apify-research.md) for setup, scope and run limits.
+Specialists cover research, strategy, UI/UX, engineering, QA, launch and growth. You do not need to learn role names or run a full process for one result. External research works from evidence the user shares and the host's web search. See [research sources](skills/research-coordinator/references/research-sources.md) for scope.
 
 ## Install
 
@@ -28,7 +28,7 @@ Add it from the Claude plugin directory, or follow [Claude Code's plugin guide](
 
 This core provides readable skills, specialist instructions, resources and written procedures. It has no startup hook, declared remote connector, automatic dependency installation, plugin-owned telemetry or hosted backend. It ships no executable code. Framework examples and development commands apply to the consuming user's project and authorized development environment.
 
-This directory edition is a lean, text-only core: it ships no scripts and keeps the research desks, the 49-Actor map and the main build, design, launch and growth guides. The full Actor library (about 650 Actors), research playbooks, Android-specific guides and advanced growth extras are in the [full edition](https://github.com/khadinakbarlabs/mobile-app-builder). Personal data: this edition does not collect personal contact details such as emails or phone numbers. Creator research covers public profile stats only, and the user contacts creators through each platform's own messaging. Project inspection and reports are written procedures. Read the app's manifests yourself, and write reports in the shape of [the example](templates/decision-report.json).
+This directory edition is a lean, text-only core: it ships no scripts and keeps the eight research desks and the main build, design, launch and growth guides. Research playbooks, Android-specific guides and advanced growth extras are in the [full edition](https://github.com/khadinakbarlabs/mobile-app-builder). Personal data: this edition does not collect personal contact details such as emails or phone numbers. Creator research covers public profile stats only, and the user contacts creators through each platform's own messaging. Project inspection and reports are written procedures. Read the app's manifests yourself, and write reports in the shape of [the example](templates/decision-report.json).
 
 The host controls file, shell and network access. Workflows can guide user-authorized project changes, research, builds and release preparation. Accounts, paid runs, deployment and store operations require the user's actual scope. Never discover credentials in arbitrary files or include them in chat or public outputs. Some workflows send user-authorized project sources, builds, assets or research inputs to services beyond declared connectors and can save personal data in the user workspace. The [technical CLI and data-handling page](https://github.com/khadinakbarlabs/mobile-app-builder/blob/main/docs/CLI-DATA-HANDLING.md) lists those destinations and boundaries. The publisher operates no data receiver or datastore.
 

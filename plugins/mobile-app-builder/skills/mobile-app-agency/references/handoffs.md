@@ -46,4 +46,4 @@ Keep only decision-relevant information. Do not copy raw transcripts, tokens, cu
 
 ## Permission continuity
 
-Use the current session's explicit authorization for the same action and scope. A role change does not reset permission. Before an external action, check the latest scope and any repository gate; complete local preparation first so any needed approval addresses a concrete result. Research plans do not authorize paid Actor execution; release plans do not authorize upload or publication; ad drafts do not authorize spend or campaign activation.
+Use the current session's explicit authorization for the same action and scope. A role change does not reset permission. Before an external action, check the latest scope and any repository gate; complete local preparation first so any needed approval addresses a concrete result. Research plans do not authorize contacting anyone; release plans do not authorize upload or publication; ad drafts do not authorize spend or campaign activation.

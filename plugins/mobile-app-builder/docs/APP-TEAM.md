@@ -36,4 +36,4 @@ Keep each handoff short. Carry the current goal, agreed scope, evidence links, t
 | App Store and Google Play | [Store listing and ASO](../skills/aso-specialist/SKILL.md) | A listing or screenshot pack based on real app features and store research |
 | Content | [App content marketing](../skills/content-marketer/SKILL.md) | A ready-to-review brief or draft for the requested page, post, video, or email |
 
-Use your app files for project facts. For external research, the team uses [the publisher's Apify Actors](../skills/research-coordinator/references/apify-research.md) and previews the cost before a new run. Sign in once with `apify login` in a terminal; the [Research Operations Manager](../skills/research-operations-manager/guide.md) routes each question to a specialist. You can also share a matching Actor export.
+Use your app files for project facts. For external research, the team uses [what you share](../skills/research-coordinator/references/research-sources.md): links, screenshots and exports. The [Research Operations Manager](../skills/research-operations-manager/guide.md) routes each question to a specialist.

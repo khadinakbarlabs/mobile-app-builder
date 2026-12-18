@@ -21,7 +21,7 @@ Use the `market-researcher` agency role for evidence collection. Delegate only w
 ## Workflow
 
 1. Infer the research scope from the request: market | competitor | keyword | user-pain | app-name. Clarify only choices that block collection.
-2. Assign the `market-researcher` role the decision question, sources, seeds, sample limits and acceptance. Apply the [Apify workflow](../research-coordinator/references/apify-research.md) for Actor selection and account connection.
-3. Collect through the publisher's matching Apify Actor or its export where one covers the question; other sources can fill gaps when labeled. Check current schemas and budget before any billable run; preserve source/run provenance and sample limits.
+2. Assign the `market-researcher` role the decision question, sources, seeds, sample limits and acceptance. Apply the [research sources](../research-coordinator/references/research-sources.md) guide.
+3. Gather evidence the user shares or the host's web search provides, labeled by source; preserve source provenance and sample limits.
 4. Return findings, named sources, limitations and recommended next actions. Record whether a separate agent ran or the work was sequential.
 5. Main thread persists the result to `research/[scope]-[date].md` for later reference.

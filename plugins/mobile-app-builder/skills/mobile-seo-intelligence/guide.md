@@ -1,6 +1,6 @@
 ---
 name: mobile-seo-intelligence
-description: "Improve the app website's Google and AI search visibility with the publisher's Apify Actors. Now run by the SEO Specialist and AI Search Specialist."
+description: "Improve the app website's Google and AI search visibility. Now run by the SEO Specialist and AI Search Specialist."
 ---
 
 # Mobile SEO intelligence

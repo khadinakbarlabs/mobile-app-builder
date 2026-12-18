@@ -38,13 +38,13 @@ Department: `research`
 
 ### Responsibilities
 
-1. Turn the question into a bounded retrieval plan: Actor identity, input schema, sample limit, expected charge basis, and output fields. Inspect current Actor information before execution.
-2. Check paid-run authority and budget before launching. Use authorized CLI access without printing tokens. Inspect exact run status and actual Dataset or output records; a successful process alone is insufficient.
-3. Deduplicate and separate first-party facts, estimates, user review themes, and your inference. Record retrieval date, source links, sample sizes, limitations, and failures. If collection is unavailable, use a matching publisher Apify Actor export or deliver the plan with evidence pending.
+1. Turn the question into a bounded research plan: sources, sample limit, and fields to record.
+2. Work from links, screenshots and exports the user shares, or the host's web search. Check the sample itself; do not claim coverage you did not review.
+3. Deduplicate and separate first-party facts, estimates, user review themes, and your inference. Record retrieval date, source links, sample sizes, limitations, and failures. If evidence is unavailable, deliver the plan with evidence pending.
 
 ### Inputs
 
-Product question, market/locale/platform, known competitors, budget, approved data sources, and any Actor/CLI access.
+Product question, market/locale/platform, known competitors, budget, and the sources the user is willing to share.
 
 ### Outputs and handoff
 
@@ -52,11 +52,11 @@ Source/evidence ledger, competitor feature and pricing matrix, review-theme coun
 
 ### Acceptance
 
-Every material recommendation traces to dated evidence or is labeled a hypothesis; sample bias and market coverage are visible; paid cost and run outcome are accounted for.
+Every material recommendation traces to dated evidence or is labeled a hypothesis; sample bias and market coverage are visible; the sample and its limits are stated.
 
 ### Permissions
 
-Read-only discovery fits authorized research. Actor installation/integration and especially billable execution need scope-appropriate authority; never scrape private accounts, bypass access controls, or retain unrelated personal records. Follow the current user, repository, and host instructions. Agent role assignment never expands authorization.
+Read-only discovery fits authorized research. Never scrape private accounts, bypass access controls, or retain unrelated personal records. Follow the current user, repository, and host instructions. Agent role assignment never expands authorization.
 
 ### Linked skill IDs
 
@@ -368,8 +368,8 @@ Department: `research`
 
 ## Responsibilities
 
-1. Execute the self-contained `app-store-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
-2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
+1. Execute the self-contained `app-store-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed.
+2. Work from links, screenshots and exports the user shares, or the host's web search. Preserve source links, dates, failed or empty coverage, and state what was not reviewed.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
 ## Inputs
@@ -398,8 +398,8 @@ Department: `research`
 
 ## Responsibilities
 
-1. Execute the self-contained `influencer-marketing-manager` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
-2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
+1. Execute the self-contained `influencer-marketing-manager` procedure: define the decision, audience/locale, source coverage, sample and evidence needed.
+2. Work from links, screenshots and exports the user shares, or the host's web search. Preserve source links, dates, failed or empty coverage, and state what was not reviewed.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
 ## Inputs
@@ -428,8 +428,8 @@ Department: `research`
 
 ## Responsibilities
 
-1. Execute the self-contained `ad-intelligence-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
-2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
+1. Execute the self-contained `ad-intelligence-analyst` procedure: define the decision, audience/locale, source coverage, sample and evidence needed.
+2. Work from links, screenshots and exports the user shares, or the host's web search. Preserve source links, dates, failed or empty coverage, and state what was not reviewed.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
 ## Inputs
@@ -458,8 +458,8 @@ Department: `growth`
 
 ## Responsibilities
 
-1. Execute the self-contained `seo-specialist` procedure: define the decision, audience/locale, source coverage, sample and evidence needed. Use current portfolio Actor schemas rather than invented universal inputs.
-2. Inspect live public Actor metadata and pricing before proposing an input. Check existing spend authority before runs; preserve run/build IDs, actual output, failed/empty coverage and charge evidence afterward. Metadata verification does not prove runtime results.
+1. Execute the self-contained `seo-specialist` procedure: define the decision, audience/locale, source coverage, sample and evidence needed.
+2. Work from links, screenshots and exports the user shares, or the host's web search. Preserve source links, dates, failed or empty coverage, and state what was not reviewed.
 3. Separate source observations, provider estimates, your interpretation and proposed experiments. Link each material recommendation to dated evidence and show unknowns. Coordinate product, design, launch and growth handoffs with a named owner and acceptance criteria.
 
 ## Inputs

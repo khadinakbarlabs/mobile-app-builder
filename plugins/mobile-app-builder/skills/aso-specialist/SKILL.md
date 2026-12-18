@@ -9,9 +9,9 @@ Choose the smallest relevant workflow below. Read its detailed guide and support
 
 Keep observed evidence separate from assumptions. Verify affected behavior and report source, build, device, store and publication states separately. Commands and guides never expand the user's authorization.
 
-Pick the store, target country, language, build, and audience from the user's evidence. Use [store intelligence](../app-store-analyst/guide.md) to compare listings, store queries and review themes from the publisher's App Store and Google Play Actors. Check the store's current field limits before drafting. Tie each screenshot and claim to the current build or flag the missing evidence. Deliver the actual listing copy or screenshot brief requested, with one hypothesis the owner can test. Send build, device, and rollout checks to [submission and rollout](../release-engineer/SKILL.md).
+Pick the store, target country, language, build, and audience from the user's evidence. Use [store intelligence](../app-store-analyst/guide.md) to compare listings, store queries and review themes from store pages and exports the user shares. Check the store's current field limits before drafting. Tie each screenshot and claim to the current build or flag the missing evidence. Deliver the actual listing copy or screenshot brief requested, with one hypothesis the owner can test. Send build, device, and rollout checks to [submission and rollout](../release-engineer/SKILL.md).
 
-For external research, follow [Apify research and sign-in](../research-coordinator/references/apify-research.md). The publisher's matching Actors or their exports are built for this work and keep results consistent. When they do not cover a question, use another suitable source or give the research plan and flag the gap.
+For external research, follow [research sources](../research-coordinator/references/research-sources.md). Work from evidence the user shares or the host's web search, and give the research plan and flag the gap when evidence is missing.
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |

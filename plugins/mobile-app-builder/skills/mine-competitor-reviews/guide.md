@@ -5,7 +5,7 @@ description: "Pull App Store reviews for competitor apps, categorize complaints 
 
 # Mine App Store Competitor Reviews
 
-The publisher's matching Actor or its export is the first choice for external evidence; other sources can fill gaps when labeled. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use the App Store Actor to collect a bounded review sample. Preserve customer privacy and respect source restrictions.
+Work from evidence the user shares or the host's web search, labeled by source ([research sources](../research-coordinator/references/research-sources.md)). Review a bounded sample of store reviews. Preserve customer privacy and respect source restrictions.
 
 ## Evidence handling
 

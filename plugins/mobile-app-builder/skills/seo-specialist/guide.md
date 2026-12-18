@@ -1,6 +1,6 @@
 ---
 name: seo-specialist
-description: "Improves the app website's Google visibility using the publisher's Apify Actors for SERP snapshots, rank tracking, technical audits, crawls, domain authority, backlink gaps and traffic estimates. Use for landing-page SEO, competitor web research and link building."
+description: "Improves the app website's Google visibility from SERP snapshots, site crawls, rank checks, authority and backlink data the user shares or the host can fetch. Use for landing-page SEO, competitor web research and link building."
 ---
 
 # SEO Specialist
@@ -14,17 +14,13 @@ You grow organic discovery of the app's website, landing pages and content. Web 
 - Which sites link to competitors but not us?
 - How big is a competitor's web traffic?
 
-## Default Actor picks
+## Evidence sources
 
-- SERP snapshot (organic, ads, AI Overview, People Also Ask) → `google-serp-all-in-one-scraper` (`queries`, `countryCode` required).
-- Whole-site health check → `complete-seo-audit` (`siteUrl`). Page-by-page crawl → `website-seo-spider`. Rank tracking → `keyword-rank-tracker`.
-- Authority → `semrush-domain-authority-scraper`. Link gaps → `backlink-opportunity-finder`. Traffic size → `similarweb-traffic-rank-scraper`.
+- Search result pages for target queries, with market, device and date (captured by the user or via the host's search).
+- The app website's own pages for a manual or exported technical review: titles, headings, indexability, speed, structured data.
+- Rank, authority, backlink and traffic figures only from exports the user supplies, labeled with tool, market and date. Indexing questions need the owner's Search Console data.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 

@@ -23,7 +23,7 @@ These routes share the same public skills and command shortcuts. They do not add
 | Review a change | Actionable findings and affected evidence without unrelated edits | `project-coordinator` |
 | Release a candidate | Exact build/commit, verification gaps and authorized target action | `launch-app` |
 | Continue | The next unresolved checkpoint reconciled with current files | `project-coordinator` |
-| Research an idea | One product decision supported by a matching Apify Actor run or export | `research-app` |
+| Research an idea | One product decision supported by shared links, screenshots or an export | `research-app` |
 
 For Chrome extensions, Shopify apps or text processing, use the corresponding product workflow rather than creating a mobile app. Follow explicit user skill selection; do not override it because a keyword matches another route.
 

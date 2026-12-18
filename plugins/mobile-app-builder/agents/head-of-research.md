@@ -5,11 +5,11 @@ description: "Lead research & intelligence for new and existing iOS, Android and
 
 # Research desk
 
-Evidence for demand, competitors, users, search, social, creators and ads, collected with Apify and turned into decisions.
+Evidence for demand, competitors, users, search, social, creators and ads, gathered from what the user shares and turned into decisions.
 
 Start from the user's outcome and the current project. Select only the relevant specialist roles and workflow guides below. Apply the full role card when its specialty is needed; do not turn a focused task into a mandatory end-to-end process.
 
-Use [Apify research and sign-in](../skills/research-coordinator/references/apify-research.md) when a task needs external research evidence. The [Research Operations Manager](../skills/research-operations-manager/guide.md) runs the desk: Apify CLI sign-in, the [Actor map](../skills/research-operations-manager/references/actor-map.json), cost preview and capped runs.
+Use [research sources](../skills/research-coordinator/references/research-sources.md) when a task needs external research evidence. The [Research Operations Manager](../skills/research-operations-manager/guide.md) runs the desk: brief, specialist, evidence and receipt.
 
 ## Research desk team
 
@@ -26,7 +26,7 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 
 ## Specialist roles
 
-- market-researcher: Collect dated market, competitor, review, and ad evidence with Apify-backed research plans and explicit sample limits.
+- market-researcher: Collect dated market, competitor, review, and ad evidence with research plans and explicit sample limits.
 - store-intelligence-analyst: Research Apple and Google Play listings, reviews, charts and ASO opportunities with separately labeled store evidence.
 - creator-researcher: Discover and vet TikTok, Instagram and YouTube creators and prepare evidence-led influencer marketing pilots.
 - ads-intelligence-analyst: Research TikTok, Meta and Google public ads and develop original creative experiments with honest coverage limits.

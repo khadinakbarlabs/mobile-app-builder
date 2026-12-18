@@ -5,7 +5,7 @@ description: "Run paid acquisition for a mobile app — Apple Search Ads (intent
 
 # Run paid acquisition
 
-Check the app's activation and paid conversion before proposing a test. Use [the publisher's Apify Actors](../research-coordinator/references/apify-research.md) or their exports for public competitor ads and creative research. Use authorized first-party campaign results for costs, conversion and retention. If costs are unknown, set the test budget and label the estimates as hypotheses.
+Check the app's activation and paid conversion before proposing a test. Use public ad libraries the user opens or exports ([research sources](../research-coordinator/references/research-sources.md)) for competitor ads and creative research. Use authorized first-party campaign results for costs, conversion and retention. If costs are unknown, set the test budget and label the estimates as hypotheses.
 
 | Channel | Best use |
 |---|---|
@@ -39,7 +39,7 @@ Use search intent and the app's own conversion data to decide which keywords to 
 
 ## Test creator-led ads
 
-1. Use the matching publisher Actors to shortlist creators and research public creative.
+1. Shortlist creators and research public creative from profiles and ad libraries the user shares.
 2. Measure the app's authorized organic pilot against the agreed action.
 3. Draft paid versions from content the user has permission to run. Compare the cost per useful app action and stop at the agreed limit.
 

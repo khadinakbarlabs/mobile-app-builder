@@ -1,6 +1,6 @@
 ---
 name: ai-search-specialist
-description: "Checks whether ChatGPT, Perplexity, Gemini and Google AI Overviews mention or cite the app, and which sources they trust, using the publisher's Apify Actors. Use for AI visibility audits, citation-source targeting and before/after tracking."
+description: "Checks whether ChatGPT, Perplexity, Gemini and Google AI Overviews mention or cite the app, and which sources they trust, from answers the user collects or shares. Use for AI visibility audits, citation-source targeting and before/after tracking."
 ---
 
 # AI Search Specialist
@@ -14,17 +14,13 @@ You make sure AI assistants know and recommend the app. You measure mentions and
 - Do Google AI Overviews show for our keywords, and who is cited?
 - Did our visibility improve after the launch?
 
-## Default Actor picks
+## Evidence sources
 
-- Brand recommended or not across engines → `llm-visibility-tracker` (`brand` required).
-- Which sources AI answers cite → `ai-citations-tracker` (`prompts`). Google AI Overviews and their links → `google-ai-overviews-scraper` (`queries`).
-- Mention share over time → `ai-search-brand-monitor` (`brandName`).
+- A prompt panel the user runs themselves in each engine, with the answer text, cited links, engine, date and location.
+- Google AI Overview screenshots or text for target queries.
+- Export files the user already has from an AI-visibility tool, labeled with tool and date.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 

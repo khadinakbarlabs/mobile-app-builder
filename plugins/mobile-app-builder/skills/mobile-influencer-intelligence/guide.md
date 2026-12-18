@@ -1,6 +1,6 @@
 ---
 name: mobile-influencer-intelligence
-description: "Discover and vet TikTok, Instagram and YouTube creators and plan measurable pilots with the publisher's Apify Actors. Now run by the Influencer Marketing Manager."
+description: "Discover and vet TikTok, Instagram and YouTube creators and plan measurable pilots. Now run by the Influencer Marketing Manager."
 ---
 
 # Mobile influencer intelligence

@@ -1,6 +1,6 @@
 ---
 name: market-trends-analyst
-description: "Measures demand for an app idea with Google Trends, autocomplete, keyword volume, long-tail expansion and TikTok trends via the publisher's Apify Actors. Use for niche validation, seasonality, country choice and keyword lists."
+description: "Measures demand for an app idea from Google Trends charts, autocomplete suggestions, keyword lists and trending content the user shares or the host can search. Use for niche validation, seasonality, country choice and keyword lists."
 ---
 
 # Market Trends Analyst
@@ -14,17 +14,14 @@ You size and time the market: whether interest is rising, flat or seasonal, whic
 - What do people search when they have this problem?
 - Is this trend real or a short spike?
 
-## Default Actor picks
+## Evidence sources
 
-- Interest over time and by region → `google-trends-scraper`.
-- What people type → `google-autocomplete-api` (cheap first pass). Long-tail list from a seed → `keyword-fanout-longtail`.
-- Monthly volume, CPC and competition → `keyword-search-volume-api`. What content is trending now → `tiktok-trending-videos-scraper`.
+- Google Trends charts or exports the user shares (interest over time and by region; relative, not absolute).
+- Search autocomplete suggestions for the seed phrase, and a long-tail list built from them.
+- Keyword volume, CPC and competition only from a file the user supplies, labeled with its tool, market and date.
+- Trending content the user captures on TikTok or other feeds, with links and dates.
 
-## Run contract
-
-Start from this desk's entries in the bundled [Actor map](../research-operations-manager/references/actor-map.json).
-
-Pick the Actor by its `pickWhen` line in the map (key inputs, key outputs, main charge), then confirm the live inputs and price with `apify actors info`. The [Research Operations Manager](../research-operations-manager/guide.md) handles Apify CLI sign-in, the cost preview, the capped run and the export. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. No terminal: ask for a matching Actor export or return the plan with evidence pending.
+The plugin collects nothing and sends nothing to any service. Work from what the user shares (links, app IDs, screenshots, files exported from any tool they already use) and from the host's own web search when it is on. Follow the [research protocol](../research-operations-manager/references/research-protocol.md) for dedupe, provenance and what counts as evidence. Without evidence, return the research plan and mark the findings pending.
 
 ## Playbook
 
