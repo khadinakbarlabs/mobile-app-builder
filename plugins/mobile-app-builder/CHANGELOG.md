@@ -1,3 +1,7 @@
+## 2.5.7 — 2026-12-18
+
+- Icon saved as a flat 16-shade image (11 KB, same design).
+
 ## 2.5.6 — 2026-12-18
 
 - README install steps link to Claude Code's plugin guide. Icon re-saved with identical pixels.
