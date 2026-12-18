@@ -36,4 +36,4 @@ A keyword and intent map, dated SERP evidence, verified technical backlog, 4–6
 
 ## Hand off to
 
-`ai-search-specialist` for AI answers, `app-store-analyst` for ASO, `instrument-growth-funnel` for measurement, engineering for site fixes. Search Console data is the only proof of indexing and clicks.
+`ai-search-specialist` for AI answers, `app-store-analyst` for ASO, engineering for site fixes. Search Console data is the only proof of indexing and clicks.

@@ -36,4 +36,4 @@ Use this host-agnostic workflow to implement native review requests without sati
 
 Report the eligible milestone, cooldown policy, removed gating, verification results and any unverified platform behavior. Separate request attempts from confirmed store-side outcomes. Store submission and publication follow the user's external-action authority; this workflow does not grant it.
 
-Pair with `build-review-routing`, `instrument-growth-funnel`, `mine-competitor-reviews` and `mine-play-reviews`.
+Pair with `build-review-routing`, `mine-competitor-reviews` and `mine-play-reviews`.

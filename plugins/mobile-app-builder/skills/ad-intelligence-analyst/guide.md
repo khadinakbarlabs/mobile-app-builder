@@ -36,4 +36,4 @@ A dated ad swipe file with links and coverage notes, creative and landing teardo
 
 ## Hand off to
 
-`run-paid-acquisition`, `asa-to-aso`, `instrument-growth-funnel`, `produce-app-content`. Real spend and results come only from the user's own ad accounts.
+`run-paid-acquisition`, `asa-to-aso`, `produce-app-content`. Real spend and results come only from the user's own ad accounts.

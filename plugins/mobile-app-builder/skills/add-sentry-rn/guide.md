@@ -139,6 +139,5 @@ Auto-enabled with `replaysOnErrorSampleRate`. Privacy: by default Sentry masks a
 - Init MUST be the first thing in your entry file or you'll miss early errors
 
 ## Pair with
-- `add-posthog-rn` for product analytics (different concern, complementary)
 - `privacy-manifest-rn` to disclose Sentry properly
 - `versioning-fingerprint` so source maps match release versions

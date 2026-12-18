@@ -75,7 +75,6 @@ The health metric is **CAC:LTV** — if you pay more to acquire a user than they
 
 ## Pair with
 
-- `instrument-growth-funnel` — CAC/LTV and funnel measurement paid depends on.
 - `build-creator-program` — feeds Spark Ads creative (the Cal AI loop).
 - `design-onboarding-funnel`, `pricing-strategy` — the funnel paid traffic lands in.
 - `custom-product-pages`, `asa-to-aso` — Apple Ads + ASO interlock.

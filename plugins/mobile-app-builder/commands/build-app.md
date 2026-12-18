@@ -7,7 +7,7 @@ argument-hint: "feature and platform"
 
 Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). Identify the first observable result, inspect the current stack and report what behavior is actually verified.
 
-Read only the entry skills relevant to the request: [solutions-architect](../skills/solutions-architect/SKILL.md), [mobile-ui-engineer](../skills/mobile-ui-engineer/SKILL.md), [backend-engineer](../skills/backend-engineer/SKILL.md), [mobile-data-engineer](../skills/mobile-data-engineer/SKILL.md), [native-platform-engineer](../skills/native-platform-engineer/SKILL.md).
+Read only the entry skills relevant to the request: [solutions-architect](../skills/solutions-architect/SKILL.md), [mobile-ui-engineer](../skills/mobile-ui-engineer/SKILL.md), [backend-engineer](../skills/backend-engineer/SKILL.md), [mobile-data-engineer](../skills/mobile-data-engineer/SKILL.md).
 
 Inspect the real stack and constraints; select only relevant implementation guides; implement one vertical slice; test its affected behavior on all affected platforms.
 

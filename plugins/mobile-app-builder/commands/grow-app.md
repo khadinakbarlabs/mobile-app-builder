@@ -7,7 +7,7 @@ argument-hint: "app and growth goal"
 
 Apply [the context and reporting workflow](../docs/INTELLIGENT-WORKFLOW.md). Distinguish installs, first useful result and repeat value. If the user wants continuing monitoring, agree a bounded schedule and a stop condition with the user.
 
-Read the [growth jobs in the team guide](../docs/APP-TEAM.md#pick-a-growth-job) and open the entry skill for the requested outcome. For activation, retention, and measurement, use [lifecycle](../skills/lifecycle-marketer/SKILL.md) or [experiments](../skills/product-analyst/SKILL.md).
+Read the [growth jobs in the team guide](../docs/APP-TEAM.md#pick-a-growth-job) and open the entry skill for the requested outcome. For activation, retention, and measurement, use [lifecycle](../skills/lifecycle-marketer/SKILL.md).
 
 Review the app's own analytics and current distribution. For external research, use [the research sources](../skills/research-coordinator/references/research-sources.md). Propose a measurable experiment, creative or SEO improvement and separate observed performance from forecasts.
 

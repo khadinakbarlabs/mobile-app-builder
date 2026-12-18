@@ -36,4 +36,4 @@ A source-linked creator shortlist with fit scores and missing-data notes, a camp
 
 ## Hand off to
 
-`build-creator-program`, `build-affiliate-program`, `instrument-growth-funnel`, `social-media-analyst` for content benchmarks. Contacting creators needs the user's yes.
+`build-creator-program`, `build-affiliate-program`, `social-media-analyst` for content benchmarks. Contacting creators needs the user's yes.

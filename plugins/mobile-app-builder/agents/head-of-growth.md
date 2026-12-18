@@ -21,7 +21,6 @@ Use [research sources](../skills/research-coordinator/references/research-source
 - [Advertising & acquisition](../skills/paid-acquisition-manager/SKILL.md)
 - [Organic, creators & referrals](../skills/organic-growth-manager/SKILL.md)
 - [Retention & lifecycle](../skills/lifecycle-marketer/SKILL.md)
-- [Analytics & experiments](../skills/product-analyst/SKILL.md)
 - [App content marketing](../skills/content-marketer/SKILL.md)
 - [Store listing and ASO](../skills/aso-specialist/SKILL.md) with the release director
 

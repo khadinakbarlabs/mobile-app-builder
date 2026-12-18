@@ -20,8 +20,6 @@ Start from the user's outcome and the current project. Select only the relevant 
 - [State, queries & storage](../skills/mobile-data-engineer/SKILL.md)
 - [Authentication & backend](../skills/backend-engineer/SKILL.md)
 - [UI, media & navigation](../skills/mobile-ui-engineer/SKILL.md)
-- [Native platform extensions](../skills/native-platform-engineer/SKILL.md)
-- [AI integrations](../skills/ai-engineer/SKILL.md)
 - [Notifications & subscriptions](../skills/notifications-billing-engineer/SKILL.md)
 
 ## Handoff

@@ -1,3 +1,8 @@
+## 2.5.10 — 2026-12-18
+
+- Removed the guides that add third-party SDKs or native code (widgets, watch app, app clips, Live Activities, Apple targets, on-device and hosted AI, product analytics, A/B testing) and the three entry skills that only listed them. The text-only guides restored in 2.5.8 stay.
+- Counts: 28 skills, 79 guides, 8 leads, 8 commands.
+
 ## 2.5.9 — 2026-12-18
 
 - The research desk no longer runs any outside collection service. The plugin has no code and makes no network requests. Research works from links, screenshots and exports you share, and from the host's web search.

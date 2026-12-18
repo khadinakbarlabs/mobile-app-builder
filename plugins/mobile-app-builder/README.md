@@ -2,7 +2,7 @@
 
 ![Mobile App Builder](https://raw.githubusercontent.com/khadinakbarlabs/mobile-app-builder/main/assets/mobile-app-builder-logo-v9.png)
 
-Research, design, build, launch and grow iOS, Android and web apps with 31 focused skills, 8 specialist leads and 8 commands. This edition includes 89 detailed workflow guides. Start with a new idea, improve an existing app, or request one focused task. [Meet the mobile app team](docs/APP-TEAM.md) to find the lead and guide for each outcome.
+Research, design, build, launch and grow iOS, Android and web apps with 28 focused skills, 8 specialist leads and 8 commands. This edition includes 79 detailed workflow guides. Start with a new idea, improve an existing app, or request one focused task. [Meet the mobile app team](docs/APP-TEAM.md) to find the lead and guide for each outcome.
 
 ## Choose your outcome
 

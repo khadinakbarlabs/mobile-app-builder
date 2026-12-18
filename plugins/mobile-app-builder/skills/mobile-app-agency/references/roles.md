@@ -330,7 +330,7 @@ Research and draft experiments locally. Activate campaigns, spend, publish conte
 
 ### Linked skill IDs
 
-`run-paid-acquisition`, `instrument-growth-funnel`, `design-retention-loop`, `design-lifecycle-messaging`, `design-viral-loop`, `asa-to-aso`, `play-listing-experiments`. Load only relevant installed skills. When unavailable, follow this role card and verify technical or store requirements with current official sources.
+`run-paid-acquisition`, `design-retention-loop`, `design-lifecycle-messaging`, `design-viral-loop`, `asa-to-aso`, `play-listing-experiments`. Load only relevant installed skills. When unavailable, follow this role card and verify technical or store requirements with current official sources.
 
 ## release-manager
 

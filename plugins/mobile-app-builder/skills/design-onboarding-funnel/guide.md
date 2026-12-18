@@ -119,5 +119,3 @@ RevenueCat 2025 medians to beat: trial-start **6.2% median / 20.3% p90**; hard-p
 
 - `design-onboarding-quiz` — the activation-first alternative; read both before choosing.
 - `pricing-strategy`, `design-paywall`, `paywall-compliance` — the monetization handoff.
-- `instrument-growth-funnel` — measuring the funnel.
-- `set-up-ab-testing` — Cal AI ran 5 real experiments/month; this archetype assumes ongoing testing.
