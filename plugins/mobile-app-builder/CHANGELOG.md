@@ -1,7 +1,8 @@
-## 2.5.4 — 2026-12-18
+## 2.5.5 — 2026-12-18
 
 - Removed the Lead Generation desk and the creator email tools. This edition no longer collects personal contact details; creator research covers public profile stats only. The Actor map now lists 49 Actors across eight roles.
 - Icon metadata removed; the image is unchanged.
+- Research commands and guides name the publisher's Actors as the main source, and other sources can fill gaps.
 
 ## 2.5.3 — 2026-12-17
 
