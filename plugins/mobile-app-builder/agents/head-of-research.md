@@ -23,7 +23,6 @@ Use [Apify research and sign-in](../skills/research-coordinator/references/apify
 | [Social Media Analyst](../skills/social-media-analyst/guide.md) | Competitor TikTok, Instagram, YouTube, X and Threads |
 | [Influencer Marketing Manager](../skills/influencer-marketing-manager/guide.md) | Creator discovery, vetting and pilots |
 | [Ad Intelligence Analyst](../skills/ad-intelligence-analyst/guide.md) | Competitor ads across six ad libraries |
-| [Lead Generation Specialist](../skills/lead-generation-specialist/guide.md) | B2B prospects, partners, journalists |
 
 ## Specialist roles
 

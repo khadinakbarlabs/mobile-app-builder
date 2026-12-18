@@ -12,9 +12,8 @@ Every specialist on the research team follows this protocol. The [Research Opera
 | SEO Specialist | SERP rank by query, market, device and date; crawl findings on real URLs; authority and traffic estimates | Estimates are vendor models; indexing needs owner Search Console evidence |
 | AI Search Specialist | Prompt, engine, date, whether the brand was mentioned, cited URLs | AI answers vary by run, account and location; sample several prompts |
 | Social Media Analyst | Post URL, date, format, views/likes/comments as shown, comment text | Public counts can be hidden or delayed; engagement formulas differ by platform |
-| Influencer Marketing Manager | Profile URL, follower count, recent-post sample, sponsored cues, public contact route | Audience demographics need creator-supplied analytics |
+| Influencer Marketing Manager | Profile URL, follower count, recent-post sample, sponsored cues | Audience demographics need creator-supplied analytics |
 | Ad Intelligence Analyst | Ad ID, library URL, advertiser, run dates, market, creative and landing URL | A running ad is not proof of profit; library coverage differs by country |
-| Lead Generation Specialist | Company, website, public business contact, source URL, validation status | Only public business contacts; validation is a point-in-time check |
 
 ## Collection and quality contract
 

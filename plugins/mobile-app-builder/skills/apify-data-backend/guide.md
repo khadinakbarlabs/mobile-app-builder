@@ -17,7 +17,7 @@ Mobile or web app  ->  app's own server (API route or function)  ->  Apify Actor
 
 - The app never talks to Apify directly and never holds an Apify key. The key lives in the server's secret store, owned by the app owner. Keep it out of the bundle, the repository, logs, URLs and chat.
 - The app owner's Apify account pays for every run the app starts, including runs its users trigger. Design limits before launch.
-- One feature maps to one Actor, or to one playbook when it needs several steps (find businesses, then enrich contacts, then check emails).
+- One feature maps to one Actor, or to one playbook when it needs several steps (find businesses, then pull their reviews, then score them).
 
 ## Build steps
 
@@ -25,7 +25,7 @@ Mobile or web app  ->  app's own server (API route or function)  ->  Apify Actor
 2. **Write the contract.** From the category file copy `requiredInput`, `keyInput`, `exampleInput` and `keyOutput`. Define the app's own request type (only fields users may set) and response type (only the output fields the screen needs). Map user input to Actor input on the server; never pass raw user JSON to the Actor.
 3. **Cap every run.** Pass a row cap and a spend cap on each run (`maxItems` and `maxTotalChargeUsd`) plus the Actor's own limit field (for example `maxResults`). Size them from the main price: rows × price per row, rounded up a little.
 4. **Short or long job.** Small lookups (under about a minute) can wait for the run and return rows. Bigger jobs start the run, return a job id, finish through an Apify webhook or polling, then notify the user.
-5. **Clean and store.** Keep only needed output fields, dedupe on a stable key (place id, profile URL, domain, email), stamp source Actor, run id and collected date, and cache results so repeat requests do not start new paid runs.
+5. **Clean and store.** Keep only needed output fields, dedupe on a stable key (place id, profile URL, domain), stamp source Actor, run id and collected date, and cache results so repeat requests do not start new paid runs.
 6. **Protect the wallet.** Require sign-in for any feature that starts a run, add per-user daily limits and a monthly budget, block runs when the budget is spent, and show a clear searching state and result count.
 7. **Respect the data.** Show only public business data the feature needs. Skip personal data nobody asked for, honor opt-outs, and check the target site's terms for the app's use. Actor inputs that ask for cookies, sessions, passwords or third-party keys stay empty unless the app owner supplies their own and accepts that site's terms.
 
@@ -43,7 +43,7 @@ export async function findLocalLeads(req: LeadSearch) {
   const limit = Math.min(Math.max(Math.trunc(req.limit), 1), 100);
   const client = new ApifyClient({ token: await loadServerSecret('apify') });
   const run = await client.actor('khadinakbar/google-maps-leads-scraper').call(
-    { searchQuery: req.niche, location: req.city, maxResults: limit, enrichEmails: false },
+    { searchQuery: req.niche, location: req.city, maxResults: limit },
     { maxItems: limit, maxTotalChargeUsd: 1 },
   );
   if (run.status !== 'SUCCEEDED') throw new Error(`Lead search ${run.status.toLowerCase()}`);
@@ -65,15 +65,12 @@ Field names come from the library snapshot. Confirm them against the first row o
 
 | App feature | Start with |
 | --- | --- |
-| Local lead finder | `local-business-leads` playbook |
-| B2B prospect list with checked emails | `b2b-company-list-with-verified-contacts` playbook |
-| Email checker | email validator in the contact-enrichment library |
-| Creator search for brands | `instagram-creator-discovery`, `youtube-creator-discovery` playbooks |
+| Creator search for brands | `tiktok-creator-discovery`, `youtube-creator-discovery` playbooks |
 | SEO audit or backlink tool | `site-seo-audit`, `competitor-backlink-gap` playbooks |
 | AI search visibility checker | `ai-visibility-baseline` playbook |
 | Review and reputation monitor | reviews library |
 | Price or listing tracker | ecommerce and real-estate-travel libraries |
-| Job board or hiring signals | jobs library, `hiring-signal-leads` playbook |
+| Job board or hiring signals | jobs library |
 
 ## Done when
 

@@ -40,4 +40,4 @@ An AI visibility scorecard (prompt × engine), cited-source target list, gap ana
 
 ## Hand off to
 
-`seo-specialist` for pages and links, `lead-generation-specialist` for journalist and listicle outreach, `produce-app-content` for comparison content.
+`seo-specialist` for pages and links, `produce-app-content` for comparison content.

@@ -15,9 +15,9 @@ Use the [SEO Specialist](../seo-specialist/guide.md) for SERPs, site audits, cra
 
 ## Influencer marketing
 
-Define the app's audience, the market, the platform, and a reasonable pilot. Use creator evidence from the publisher's Apify Actors or an export from those runs. Deduplicate by platform and handle. For each shortlisted creator, provide a current profile link, a relevant public post with its date, the reason their audience could use the app, available performance evidence, and one unknown. Keep followers, views, estimated audience, and actual results distinct. Suggest a collaboration that gives both sides a clear benefit, with a disclosure plan and one measurable result. Include a public business contact route when the user asks and the source verifies it.
+Define the app's audience, the market, the platform, and a reasonable pilot. Use creator evidence from the publisher's Apify Actors or an export from those runs. Deduplicate by platform and handle. For each shortlisted creator, provide a current profile link, a relevant public post with its date, the reason their audience could use the app, available performance evidence, and one unknown. Keep followers, views, estimated audience, and actual results distinct. Suggest a collaboration that gives both sides a clear benefit, with a disclosure plan and one measurable result. The user reaches creators through each platform's own messaging; do not collect personal emails or phone numbers.
 
-Use the [Influencer Marketing Manager](../influencer-marketing-manager/guide.md) for the shortlist, the [Social Media Analyst](../social-media-analyst/guide.md) for competitor content benchmarks, the [Lead Generation Specialist](../lead-generation-specialist/guide.md) for partner lists, and [app content marketing](../content-marketer/SKILL.md) for a script or brief. A pilot may include a draft message for review when requested.
+Use the [Influencer Marketing Manager](../influencer-marketing-manager/guide.md) for the shortlist, the [Social Media Analyst](../social-media-analyst/guide.md) for competitor content benchmarks, and [app content marketing](../content-marketer/SKILL.md) for a script or brief. A pilot may include a draft message for review when requested.
 
 | Workflow | Platform | Detailed guide |
 | --- | --- | --- |

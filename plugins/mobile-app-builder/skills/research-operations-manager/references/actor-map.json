@@ -12,8 +12,7 @@
   "ai-search-specialist": "skills/ai-search-specialist/guide.md",
   "social-media-analyst": "skills/social-media-analyst/guide.md",
   "influencer-marketing-manager": "skills/influencer-marketing-manager/guide.md",
-  "ad-intelligence-analyst": "skills/ad-intelligence-analyst/guide.md",
-  "lead-generation-specialist": "skills/lead-generation-specialist/guide.md"
+  "ad-intelligence-analyst": "skills/ad-intelligence-analyst/guide.md"
  },
  "actors": [
   {
@@ -1352,41 +1351,6 @@
    "detail": "skills/social-media-analyst/references/actors.md#social-media-sentiment-analyzer"
   },
   {
-   "actor": "khadinakbar/instagram-niche-influencer-finder",
-   "role": "influencer-marketing-manager",
-   "title": "Instagram Influencer Finder — Niche Search, Engagement & Emails",
-   "pickWhen": "Default discovery on Instagram.",
-   "useCases": [
-    "Ranked Instagram creator shortlist for a niche with engagement and contact routes"
-   ],
-   "requiredInput": [],
-   "keyInput": [
-    "topics",
-    "hashtags",
-    "usernames",
-    "similarToUsernames",
-    "excludeUsernames",
-    "bioKeywords"
-   ],
-   "keyOutput": [
-    "username",
-    "fullName",
-    "profileUrl",
-    "profilePicUrl",
-    "biography",
-    "categoryName",
-    "isVerified",
-    "isBusinessAccount"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "influencer-analyzed",
-    "usd": 0.013,
-    "usdPer1000": 13.0
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#instagram-niche-influencer-finder"
-  },
-  {
    "actor": "khadinakbar/tiktok-user-search-scraper",
    "role": "influencer-marketing-manager",
    "title": "TikTok User Search Scraper - Creator Profiles",
@@ -1464,7 +1428,7 @@
    "actor": "khadinakbar/influencer-marketing-intelligence-scraper",
    "role": "influencer-marketing-manager",
    "title": "Influencer Analytics Report: Instagram, TikTok, YouTube",
-   "pickWhen": "Use after discovery to vet a shortlist.",
+   "pickWhen": "Use after discovery to vet a shortlist. Keep includePublicContacts off.",
    "useCases": [
     "Vet known creators: recent content, engagement, sponsorship cues"
    ],
@@ -1473,7 +1437,6 @@
     "creators",
     "defaultPlatform",
     "maxRecentPosts",
-    "includePublicContacts",
     "maxRunSeconds",
     "creatorTargets"
    ],
@@ -1565,41 +1528,6 @@
     "usdPer1000": 3.5
    },
    "detail": "skills/influencer-marketing-manager/references/actors.md#instagram-profile-stats-scraper"
-  },
-  {
-   "actor": "khadinakbar/youtube-channel-email-extractor",
-   "role": "influencer-marketing-manager",
-   "title": "YouTube Channel Email Scraper — Emails, Phones & Socials",
-   "pickWhen": "Use only for creators already qualified.",
-   "useCases": [
-    "Public business contact routes for YouTube channels"
-   ],
-   "requiredInput": [],
-   "keyInput": [
-    "channelUrls",
-    "searchQueries",
-    "nichePreset",
-    "similarToChannels",
-    "searchCountry",
-    "expandSearch"
-   ],
-   "keyOutput": [
-    "channel_name",
-    "channel_handle",
-    "channel_url",
-    "channel_id",
-    "subscriber_count",
-    "subscriber_count_number",
-    "video_count",
-    "total_views"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "result-found",
-    "usd": 0.02,
-    "usdPer1000": 20.0
-   },
-   "detail": "skills/influencer-marketing-manager/references/actors.md#youtube-channel-email-extractor"
   },
   {
    "actor": "khadinakbar/meta-ad-library-scraper",
@@ -1845,182 +1773,6 @@
     "usdPer1000": 2.0
    },
    "detail": "skills/ad-intelligence-analyst/references/actors.md#snapchat-ads-scraper"
-  },
-  {
-   "actor": "khadinakbar/universal-lead-finder",
-   "role": "lead-generation-specialist",
-   "title": "B2B Lead Finder — Emails, Phones & Contacts",
-   "pickWhen": "Default lead discovery.",
-   "useCases": [
-    "Find businesses for a B2B app, partnership or reseller list"
-   ],
-   "requiredInput": [],
-   "keyInput": [
-    "searchQuery",
-    "location",
-    "countryCode",
-    "startUrls",
-    "maxResults",
-    "crawlWebsites"
-   ],
-   "keyOutput": [
-    "business_name",
-    "category",
-    "address",
-    "city",
-    "state",
-    "zip",
-    "phone",
-    "website"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "lead-found",
-    "usd": 0.003,
-    "usdPer1000": 3.0
-   },
-   "detail": "skills/lead-generation-specialist/references/actors.md#universal-lead-finder"
-  },
-  {
-   "actor": "khadinakbar/b2b-lead-finder-enrichment",
-   "role": "lead-generation-specialist",
-   "title": "CRM-Ready B2B Lead File from Google Maps",
-   "pickWhen": "Use after you have target companies.",
-   "useCases": [
-    "Enrich a company list with firmographics and contacts"
-   ],
-   "requiredInput": [],
-   "keyInput": [
-    "searchQueries",
-    "searchQuery",
-    "location",
-    "maxResults",
-    "enableEnrichment",
-    "language"
-   ],
-   "keyOutput": [
-    "business_name",
-    "email",
-    "emails",
-    "email_type",
-    "phone",
-    "website",
-    "address",
-    "category"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "lead-basic",
-    "usd": 0.004,
-    "usdPer1000": 4.0
-   },
-   "detail": "skills/lead-generation-specialist/references/actors.md#b2b-lead-finder-enrichment"
-  },
-  {
-   "actor": "khadinakbar/contact-details-scraper",
-   "role": "lead-generation-specialist",
-   "title": "Contact Details Scraper: Emails, Phones & Socials",
-   "pickWhen": "Use to find contact routes for known sites.",
-   "useCases": [
-    "Public emails, phones and social links from company websites"
-   ],
-   "requiredInput": [],
-   "keyInput": [
-    "startUrls",
-    "domains",
-    "inputDatasetId",
-    "inputDatasetField",
-    "searchQueries",
-    "maxPagesPerDomain"
-   ],
-   "keyOutput": [
-    "domain",
-    "company_name",
-    "emails",
-    "email_details",
-    "phones",
-    "phones_e164",
-    "whatsapp",
-    "social_links"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "domain-result",
-    "usd": 0.0025,
-    "usdPer1000": 2.5
-   },
-   "detail": "skills/lead-generation-specialist/references/actors.md#contact-details-scraper"
-  },
-  {
-   "actor": "khadinakbar/email-address-validator",
-   "role": "lead-generation-specialist",
-   "title": "Email Address Validator — Bulk MX, Disposable, Role, Score",
-   "pickWhen": "Always run before sending outreach.",
-   "useCases": [
-    "Check emails before outreach: syntax, MX, mailbox"
-   ],
-   "requiredInput": [
-    "emails"
-   ],
-   "keyInput": [
-    "emails",
-    "checkSmtp",
-    "checkCatchAll",
-    "concurrency",
-    "timeoutMs"
-   ],
-   "keyOutput": [
-    "email",
-    "normalizedEmail",
-    "status",
-    "score",
-    "primaryReason",
-    "reasons",
-    "isValidSyntax",
-    "hasMxRecord"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "email-validated",
-    "usd": 0.0009,
-    "usdPer1000": 0.9
-   },
-   "detail": "skills/lead-generation-specialist/references/actors.md#email-address-validator"
-  },
-  {
-   "actor": "khadinakbar/journalist-request-finder",
-   "role": "lead-generation-specialist",
-   "title": "Journalist Request Finder: #JournoRequest & HARO",
-   "pickWhen": "Use for press and launch coverage.",
-   "useCases": [
-    "Journalist and media requests looking for sources"
-   ],
-   "requiredInput": [],
-   "keyInput": [
-    "topics",
-    "postedWithinHours",
-    "maxItems",
-    "sources",
-    "sourceBottleEditions",
-    "excludeWords"
-   ],
-   "keyOutput": [
-    "id",
-    "type",
-    "source",
-    "url",
-    "title",
-    "text",
-    "outlet",
-    "requesterName"
-   ],
-   "pricingModel": "PAY_PER_EVENT",
-   "mainCharge": {
-    "event": "journalist-request",
-    "usd": 0.0016,
-    "usdPer1000": 1.6
-   },
-   "detail": "skills/lead-generation-specialist/references/actors.md#journalist-request-finder"
   }
  ]
 }

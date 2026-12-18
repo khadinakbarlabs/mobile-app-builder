@@ -26,9 +26,8 @@ The [Research Operations Manager](../../research-operations-manager/guide.md) ru
 | [Social Media Analyst](../../social-media-analyst/guide.md) | Competitor social content and audience reaction | TikTok, Instagram, YouTube, X, Threads, comments, sentiment |
 | [Influencer Marketing Manager](../../influencer-marketing-manager/guide.md) | Creator discovery, vetting, pilots | Instagram finder, TikTok and YouTube search, creator intelligence |
 | [Ad Intelligence Analyst](../../ad-intelligence-analyst/guide.md) | Competitor ads and creative angles | Meta, TikTok, Google, LinkedIn, Pinterest, Snapchat ad libraries |
-| [Lead Generation Specialist](../../lead-generation-specialist/guide.md) | B2B prospects, partners, journalists | Lead finder, B2B enrichment, contact details, email validator, press requests |
 
-The [Actor map](../../research-operations-manager/references/actor-map.json) lists all 56 Actors with `pickWhen`, required input, key output fields and main charge. Each specialist's Actor reference (references/actors.md) has the full input table, output fields, every charge event and a capped run command.
+The [Actor map](../../research-operations-manager/references/actor-map.json) lists all 49 Actors with `pickWhen`, required input, key output fields and main charge. Each specialist's Actor reference (references/actors.md) has the full input table, output fields, every charge event and a capped run command.
 
 ## Preview, collect and report
 

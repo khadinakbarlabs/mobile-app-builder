@@ -1,10 +1,15 @@
+## 2.5.4 — 2026-12-18
+
+- Removed the Lead Generation desk and the creator email tools. This edition no longer collects personal contact details; creator research covers public profile stats only. The Actor map now lists 49 Actors across eight roles.
+- Icon metadata removed; the image is unchanged.
+
 ## 2.5.3 — 2026-12-17
 
 - Package and run steps are written as plain instructions that name the package and link to Expo's install docs, instead of shell commands that download and run code.
 
 ## 2.5.2 — 2026-12-17
 
-- Research guidance no longer tells the assistant to avoid other tools or sources: the publisher's Actors are described as built for the job, and other sources can fill gaps with clear labels.
+- Research guidance describes the publisher's Actors as built for the job, and other sources can fill gaps with clear labels.
 - Install steps point to each tool's official install page instead of showing download-and-run commands.
 
 ## 2.5.1 — 2026-12-17
