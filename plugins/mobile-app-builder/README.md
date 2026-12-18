@@ -18,14 +18,11 @@ The [context and reporting workflow](docs/INTELLIGENT-WORKFLOW.md) helps the ass
 
 The library covers iOS and Android development, native capabilities, store readiness, responsive web UI, routing, rendering, browser accessibility and SEO. Existing apps retain their actual framework; use that framework's appropriate tools and current documentation. Shared code changes require checks on all affected platforms.
 
-Specialists cover research, strategy, UI/UX, engineering, QA, launch and growth. You do not need to learn role names or run a full process for one result. External research uses the publisher's Apify Actors or their exports. See [Apify sign-in and research](skills/research-coordinator/references/apify-research.md) for setup, scope and run limits.
+Specialists cover research, strategy, UI/UX, engineering, QA, launch and growth. You do not need to learn role names or run a full process for one result. External research starts with the publisher's Apify Actors or their exports, and other sources the user has can fill gaps. See [Apify sign-in and research](skills/research-coordinator/references/apify-research.md) for setup, scope and run limits.
 
 ## Install
 
-```text
-/plugin marketplace add khadinakbarlabs/mobile-app-builder
-/plugin install mobile-app-builder@khadin-mobile-builder
-```
+Add it from the Claude plugin directory, or follow [Claude Code's plugin guide](https://code.claude.com/docs/en/discover-plugins) with the marketplace `khadinakbarlabs/mobile-app-builder` and the plugin name `mobile-app-builder`.
 
 ## Execution and data handling
 

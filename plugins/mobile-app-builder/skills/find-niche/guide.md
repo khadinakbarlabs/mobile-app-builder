@@ -7,7 +7,7 @@ description: "Find profitable underserved iOS App Store niches by analyzing comp
 
 Identify profitable, underserved iOS niches. Returns ranked opportunities with TAM, competition density, first-mover assessment.
 
-Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md).
+The publisher's matching Actor or its export is the first choice for external evidence; other sources can fill gaps when labeled. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md).
 
 ## Method
 1. Pick seed surface: AI wrapper niches | Apple Intelligence-native | indie utility | Apple ecosystem (widgets/Watch) | recently-disrupted-by-Apple

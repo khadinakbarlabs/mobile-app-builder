@@ -15,7 +15,7 @@ Use the material already in the conversation. Ask one focused question only when
 
 The assistant can keep a small, user-owned project context card so later tasks reuse your goals, stack and accepted decisions. For a repository, the local manifest snapshot provides safe starting clues; it does not replace reading the actual app. See [how context and reporting work](INTELLIGENT-WORKFLOW.md).
 
-In ChatGPT, describe the goal in plain language. Hosts that support native commands also offer `/mobile-app-builder:new-app` for an idea and `/mobile-app-builder:improve-app` for an existing project. Related shortcuts cover research, design, building, testing, launch, and growth.
+In Claude, describe the goal in plain language. Hosts that support native commands also offer `/mobile-app-builder:new-app` for an idea and `/mobile-app-builder:improve-app` for an existing project. Related shortcuts cover research, design, building, testing, launch, and growth.
 
 ## I have an idea or want to research an opportunity
 
@@ -23,7 +23,7 @@ Say:
 
 > I want to build an app for [audience] that helps with [problem]. Start by researching the opportunity before choosing features. My target market is [country/language].
 
-External research uses [the publisher's Apify Actors](../skills/research-coordinator/references/apify-research.md). Sign in once with the Apify CLI (`apify login`) in a terminal; a research desk of eight specialists then picks the right Actor and previews the cost. Without a terminal, run the suggested commands yourself or share a matching Actor export. Expect a scoped plan first and an evidence brief once data is available.
+External research starts with [the publisher's Apify Actors](../skills/research-coordinator/references/apify-research.md). Sign in once with the Apify CLI (`apify login`) in a terminal; a research desk of eight specialists then picks the right Actor and previews the cost. Without a terminal, run the suggested commands yourself or share a matching Actor export. Expect a scoped plan first and an evidence brief once data is available.
 
 Keep the first feature platform-neutral while the platform is open. Choose a platform once the user goal or implementation requires it. For a demand check, use [market research](../skills/research-coordinator/SKILL.md) to connect the evidence to one feature or change the user can test.
 

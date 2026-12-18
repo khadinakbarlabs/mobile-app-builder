@@ -1,6 +1,6 @@
 ---
 name: research-operations-manager
-description: "Runs the mobile app team's research desk on all of the publisher's Apify Actors: goal menu, ready playbooks for research, influencer marketing, SEO, AI search and ads, Apify CLI sign-in, Actor input and output mapping, cost preview, capped runs, clean exports and receipts. Start here for any external research or web data."
+description: "Runs the mobile app team's research desk on all of the publisher's Apify Actors: goal menu, ready playbooks for research, influencer marketing, SEO, AI search and ads, Apify CLI sign-in, Actor input and output mapping, cost preview, capped runs, clean exports and receipts. Start here for app research the publisher's Actors cover."
 ---
 
 # Research Operations Manager
@@ -50,7 +50,7 @@ The curated [Actor map](references/actor-map.json) lists 49 hand-picked defaults
 2. The user runs `apify login` in their own terminal and approves the sign-in in the browser. The CLI stores the session. Never ask for, paste or print an API token.
 3. Confirm with `apify info`. Report only whether sign-in worked and which account name is active.
 
-Running without a terminal (ChatGPT on web or mobile): give the user the exact commands from the [CLI workflow](references/cli-workflow.md) to run in their own terminal, or ask for a CSV/JSON export of a matching Actor run with its Actor name, run ID and date. Without either, return the research plan and mark the evidence pending.
+Running without a terminal (Claude on web or mobile): give the user the exact commands from the [CLI workflow](references/cli-workflow.md) to run in their own terminal, or ask for a CSV/JSON export of a matching Actor run with its Actor name, run ID and date. Without either, return the research plan and mark the evidence pending.
 
 ## Desk procedure
 

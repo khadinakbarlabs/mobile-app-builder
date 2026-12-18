@@ -17,7 +17,7 @@ Your entire search surface lives in **160 indexed characters per locale**: 30 (N
 
 ## Keyword research
 
-Use the publisher's matching Actor or its export for external evidence. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use App Store search results for observed positions, the Reddit Actor for audience wording, and the Google keyword Actor for web demand estimates. Report a store term's volume only when store-specific evidence supports it. Keep authorized first-party campaign reports for evaluating the app's own ads.
+The publisher's matching Actor or its export is the first choice for external evidence; other sources can fill gaps when labeled. Follow [Apify sign-in and run limits](../research-coordinator/references/apify-research.md). Use App Store search results for observed positions, the Reddit Actor for audience wording, and the Google keyword Actor for web demand estimates. Report a store term's volume only when store-specific evidence supports it. Keep authorized first-party campaign reports for evaluating the app's own ads.
 
 ## Distribution example
 Bad (repetition wastes slots):

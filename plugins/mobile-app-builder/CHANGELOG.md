@@ -1,3 +1,7 @@
+## 2.5.6 — 2026-12-18
+
+- README install steps link to Claude Code's plugin guide. Icon re-saved with identical pixels.
+
 ## 2.5.5 — 2026-12-18
 
 - Removed the Lead Generation desk and the creator email tools. This edition no longer collects personal contact details; creator research covers public profile stats only. The Actor map now lists 49 Actors across eight roles.

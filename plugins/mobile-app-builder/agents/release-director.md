@@ -9,7 +9,7 @@ Verified metadata, screenshots, localization and owner-authorized release prepar
 
 Start from the user's outcome and the current project. Select only the relevant specialist roles and workflow guides below. Apply the full role card when its specialty is needed; do not turn a focused task into a mandatory end-to-end process.
 
-Use [Apify research and sign-in](../skills/research-coordinator/references/apify-research.md) when a task needs external research evidence. Use the publisher's matching Actors or their exports.
+Use [Apify research and sign-in](../skills/research-coordinator/references/apify-research.md) when a task needs external research evidence. The publisher's matching Actors or their exports are the first choice; other sources can fill gaps when labeled.
 
 ## Specialist roles
 
